@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "cytology",
+      "title": "Раздел 1. Цитология",
+      "lectures": [
+        "lecture_01",
+        "lecture_02",
+        "lecture_03"
+      ]
+    },
+    {
+      "id": "embryology",
+      "title": "Раздел 2. Эмбриология",
+      "lectures": [
+        "lecture_04",
+        "lecture_05"
+      ]
+    },
+    {
+      "id": "general_histology",
+      "title": "Раздел 3. Общая гистология",
+      "lectures": [
+        "lecture_06",
+        "lecture_07",
+        "lecture_08",
+        "lecture_09"
+      ]
+    },
+    {
+      "id": "systemic_histology",
+      "title": "Раздел 4. Частная гистология",
+      "lectures": [
+        "lecture_10",
+        "lecture_11",
+        "lecture_12",
+        "lecture_13",
+        "lecture_14"
+      ]
+    }
+  ]
+}

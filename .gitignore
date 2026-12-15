@@ -1,0 +1,49 @@
+# ===== БИЛДЫ =====
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# ===== APK / AAB =====
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ===== OUTPUTS =====
+app/build/
+build/
+
+# ===== КЛЮЧИ И СЕКРЕТЫ =====
+*.jks
+*.keystore
+gradle.properties
+histology-release.jks
+
+# ===== ANDROID STUDIO =====
+.idea/
+*.iws
+*.iml
+*.ipr
+.navigation/
+captures/
+
+# ===== LOGS =====
+*.log
+
+# ===== HEAP DUMPS =====
+*.hprof
+
+# ===== OS =====
+Thumbs.db
+.DS_Store
+
+# ===== TEMP =====
+*.tmp
+*.bak

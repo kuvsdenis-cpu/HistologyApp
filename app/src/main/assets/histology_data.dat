@@ -1,0 +1,1300 @@
+{
+  "sections": [
+    {
+      "id": "cytology",
+      "title": "Цитология",
+      "subsections": [
+        {
+          "id": "cytology_cell",
+          "title": "Клетка и неклеточные структуры",
+          "slides": [
+            {
+              "id": "slide_1",
+              "title": "№ 1 Клетка печени",
+              "images": [
+                {
+                  "url": "liver_cell.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_2",
+              "title": "№ 29 Мышечное волокно скелетной мускулатуры",
+              "images": [
+                {
+                  "url": "muscle_fiber.jpg",
+                  "annotations": [
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "slide_3",
+              "title": "№10 Рыхлая соединительная ткань",
+              "images": [
+                {
+                  "url": "loose_connective.jpg",
+                  "annotations": [
+                    ]
+                },
+                {
+                  "url": "loose_connective_1.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cytology_organelles",
+          "title": "Органоиды и включения",
+          "slides": [
+            {
+              "id": "slide_4",
+              "title": "№ 7 Митохондрии в клетках эпителия кишечника",
+              "images": [
+                {
+                  "url": "mitochondria.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_5",
+              "title": "№ 9 Аппарат Гольджи в нервных клетках спинального ганглия",
+              "images": [
+                {
+                  "url": "golgi.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_6",
+              "title": "№ 41 Центросома и ахроматиновое веретено деления",
+              "images": [
+                {
+                  "url": "centrosome.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_7",
+              "title": "№13 Включения гликогена в клетках печени",
+              "images": [
+                {
+                  "url": "glycogen.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cytology_division",
+          "title": "Деление клетки",
+          "slides": [
+            {
+              "id": "slide_8",
+              "title": "№ 2 Митоз в растительной клетке",
+              "images": [
+                {
+                  "url": "mitosis_plant.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_9",
+              "title": "№ 3 Митоз в животной клетке",
+              "images": [
+                {
+                  "url": "mitosis_animal.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_10",
+              "title": "№ 5 Амитотическое деление в клетках эпителия мочевого пузыря",
+              "images": [
+                {
+                  "url": "amitosis.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "embryology",
+      "title": "Эмбриология",
+      "subsections": [
+        {
+          "id": "embryo_germ_cells",
+          "title": "Половые клетки",
+          "slides": [
+            {
+              "id": "slide_11",
+              "title": "№ 3 Яйцеклетка кошки",
+              "images": [
+                {
+                  "url": "cat_ovum.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_12",
+              "title": "№ 5 Сперматозоиды морской свинки",
+              "images": [
+                {
+                  "url": "sperm.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_13",
+              "title": "№ 9 Дробление яйцеклетки аскариды",
+              "images": [
+                {
+                  "url": "cleavage_ascaris.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_14",
+              "title": "Схема дробления яйцеклетки птиц",
+              "images": [
+                {
+                  "url": "cleavage_bird.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "embryo_gastrulation",
+          "title": "Гаструляция",
+          "slides": [
+            {
+              "id": "slide_15",
+              "title": "№ 14 Первичная полоска зародыша курицы",
+              "images": [
+                {
+                  "url": "primitive_streak.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_16",
+              "title": "№ 15 Сомиты, хорда, нервная трубка",
+              "images": [
+                {
+                  "url": "somites_notochord.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_17",
+              "title": "Схема гаструляции птиц",
+              "images": [
+                {
+                  "url": "gastrulation_bird.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_18",
+              "title": "Схема гаструляции ланцетника",
+              "images": [
+                {
+                  "url": "gastrulation_amphioxus.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "embryo_membranes",
+          "title": "Образование плодных оболочек",
+          "slides": [
+            {
+              "id": "slide_19",
+              "title": "№ 16 Туловищная и амниотическая складка",
+              "images": [
+                {
+                  "url": "amniotic_fold.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_20",
+              "title": "№ 24 Ворсинка хориона",
+              "images": [
+                {
+                  "url": "chorionic_villus.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_21",
+              "title": "Схема образования плодных оболочек у птиц",
+              "images": [
+                {
+                  "url": "membranes_bird.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epithelial_tissues",
+      "title": "Эпителиальные ткани",
+      "subsections": [
+        {
+          "id": "epithelium",
+          "title": "Эпителиальные ткани",
+          "slides": [
+            {
+              "id": "slide_22",
+              "title": "№ 1 Многослойный плоский неороговевающий эпителий",
+              "images": [
+                {
+                  "url": "stratified_squamous.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_23",
+              "title": "№5 Переходный эпителий (мочевой пузырь)",
+              "images": [
+                {
+                  "url": "transitional_epithelium.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_24",
+              "title": "№ 6 Однослойный многорядный мерцательный эпителий",
+              "images": [
+                {
+                  "url": "ciliated_epithelium.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_25",
+              "title": "№ 11 Простая альвеолярная железа",
+              "images": [
+                {
+                  "url": "alveolar_gland.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "connective_tissues",
+      "title": "Опорно-трофические ткани",
+      "subsections": [
+        {
+          "id": "connective_mesenchyme",
+          "title": "Мезенхима, ретикулярная ткань, кровь",
+          "slides": [
+            {
+              "id": "slide_26",
+              "title": "№ 8 Мезенхима зародыша цыплёнка",
+              "images": [
+                {
+                  "url": "mesenchyme_chick.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_27",
+              "title": "№9 Ретикулярная ткань лимфатического узла кошки",
+              "images": [
+                {
+                  "url": "reticular_tissue.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_28",
+              "title": "№13 Кровь млекопитающих (мазок)",
+              "images": [
+                {
+                  "url": "blood_mammal.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_29",
+              "title": "№12 Кровь лягушки",
+              "images": [
+                {
+                  "url": "blood_frog.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "connective_loose_dense",
+          "title": "Рыхлая соединительная ткань. Плотная оформленная соединительная ткань",
+          "slides": [
+            {
+              "id": "slide_30",
+              "title": "№10 Рыхлая соединительная ткань подкожной клетчатки",
+              "images": [
+                {
+                  "url": "loose_connective_fat.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_31",
+              "title": "№14 Жировая ткань",
+              "images": [
+                {
+                  "url": "adipose_tissue.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_32",
+              "title": "№16, 17 Плотная оформленная соединительная ткань",
+              "images": [
+                {
+                  "url": "dense_connective.jpg",
+                  "annotations": [
+                    ]
+                },
+                {
+                  "url": "dense_connective_1.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "connective_cartilage",
+          "title": "Гиалиновый хрящ ребра. Эластический хрящ ушной раковины. Волокнистый хрящ",
+          "slides": [
+            {
+              "id": "slide_33",
+              "title": "№20 Хрящ гиалиновый",
+              "images": [
+                {
+                  "url": "hyaline_cartilage.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_34",
+              "title": "№21 Хрящ эластический",
+              "images": [
+                {
+                  "url": "elastic_cartilage.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_35",
+              "title": "№22 Волокнистый хрящ",
+              "images": [
+                {
+                  "url": "fibrous_cartilage.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "connective_bone",
+          "title": "Костная ткань",
+          "slides": [
+            {
+              "id": "slide_36",
+              "title": "№25 Костные клетки",
+              "images": [
+                {
+                  "url": "bone_cells.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_37",
+              "title": "№26 Компактное вещество кости в поперечном разрезе",
+              "images": [
+                {
+                  "url": "compact_bone.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "muscle_tissues",
+      "title": "Мышечные ткани",
+      "subsections": [
+        {
+          "id": "muscle",
+          "title": "Мышечные ткани",
+          "slides": [
+            {
+              "id": "slide_38",
+              "title": "№28 Гладкая мышечная ткань",
+              "images": [
+                {
+                  "url": "smooth_muscle.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_39",
+              "title": "№29 Поперечно-полосатая мышечная ткань",
+              "images": [
+                {
+                  "url": "striated_muscle.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_40",
+              "title": "№5 (частная гистология) Сердце (продольный разрез)",
+              "images": [
+                {
+                  "url": "heart_muscle.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nervous_tissue",
+      "title": "Нервная ткань",
+      "subsections": [
+        {
+          "id": "nervous",
+          "title": "Нервная ткань",
+          "slides": [
+            {
+              "id": "slide_41",
+              "title": "№31 Нервные клетки",
+              "images": [
+                {
+                  "url": "nerve_cells.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_42",
+              "title": "№32 Тигроид в нервных клетках",
+              "images": [
+                {
+                  "url": "tigroid.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_43",
+              "title": "№33 Мякотные нервные волокна",
+              "images": [
+                {
+                  "url": "myelinated_fibers.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_44",
+              "title": "№35 Безмякотные нервные волокна",
+              "images": [
+                {
+                  "url": "unmyelinated_fibers.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "private_histology",
+      "title": "Частная гистология",
+      "subsections": [
+        {
+          "id": "private_cardiovascular",
+          "title": "Органы сердечно-сосудистой системы",
+          "slides": [
+            {
+              "id": "slide_45",
+              "title": "№ 1 Артериолы, венулы, капилляры",
+              "images": [
+                {
+                  "url": "arterioles_venules_capillaries.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_46",
+              "title": "№2 Артерия мышечного типа. Бедренная артерия кошки",
+              "images": [
+                {
+                  "url": "muscular_artery.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_47",
+              "title": "№4 Бедренная вена кошки",
+              "images": [
+                {
+                  "url": "femoral_vein.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_48",
+              "title": "№6 Волокна Пуркине. Сердце быка",
+              "images": [
+                {
+                  "url": "purkinje_fibers.jpg",
+                  "annotations": [
+                    {"id": "a1", "label": "Волокна Пуркине", "xPercent": 0.5, "yPercent": 0.5}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "private_hematopoietic",
+          "title": "Кроветворные органы",
+          "slides": [
+            {
+              "id": "slide_49",
+              "title": "№7 Лимфатический узел",
+              "images": [
+                {
+                  "url": "lymph_node.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_50",
+              "title": "№9 Селезенка",
+              "images": [
+                {
+                  "url": "spleen.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_51",
+              "title": "№49 Тимус",
+              "images": [
+                {
+                  "url": "thymus.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_52",
+              "title": "№10 Мазок красного костного мозга",
+              "images": [
+                {
+                  "url": "bone_marrow_smear.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "private_endocrine",
+          "title": "Железы внутренней секреции",
+          "slides": [
+            {
+              "id": "slide_53",
+              "title": "№47 Щитовидная железа",
+              "images": [
+                {
+                  "url": "thyroid_gland.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_54",
+              "title": "№5 Надпочечники",
+              "images": [
+                {
+                  "url": "adrenal_gland.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_55",
+              "title": "№46 Гипофиз",
+              "images": [
+                {
+                  "url": "pituitary_gland.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "private_digestive_1",
+          "title": "Органы пищеварения. Ротовая полость",
+          "slides": [
+            {
+              "id": "slide_56",
+              "title": "№14 Развитие зуба",
+              "images": [
+                {
+                  "url": "tooth_development_1.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_57",
+              "title": "№15 Развитие зуба. Образование дентина и эмали",
+              "images": [
+                {
+                  "url": "tooth_development_2.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_58",
+              "title": "№11 Язык",
+              "images": [
+                {
+                  "url": "tongue.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_59",
+              "title": "№13 Небная миндалина",
+              "images": [
+                {
+                  "url": "palatine_tonsil.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "private_digestive_2",
+          "title": "Органы пищеварения. Желудок и пищевод",
+          "slides": [
+            {
+              "id": "slide_60",
+              "title": "№19 Пилорическая часть желудка собаки",
+              "images": [
+                {
+                  "url": "pyloric_stomach.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_61",
+              "title": "№16 Пищевод",
+              "images": [
+                {
+                  "url": "esophagus.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_62",
+              "title": "№18 Дно желудка",
+              "images": [
+                {
+                  "url": "fundus_stomach.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "private_digestive_3",
+          "title": "Органы пищеварения. Кишечник",
+          "slides": [
+            {
+              "id": "slide_63",
+              "title": "№20 Двенадцатиперстная кишка",
+              "images": [
+                {
+                  "url": "duodenum.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_64",
+              "title": "№21 Тонкая кишка",
+              "images": [
+                {
+                  "url": "small_intestine.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_65",
+              "title": "№22 Толстая кишка",
+              "images": [
+                {
+                  "url": "large_intestine.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "private_digestive_glands",
+          "title": "Застенные железы пищеварительной трубки",
+          "slides": [
+            {
+              "id": "slide_66",
+              "title": "№24 Подъязычная железа",
+              "images": [
+                {
+                  "url": "sublingual_gland.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_67",
+              "title": "№25 Поджелудочная железа",
+              "images": [
+                {
+                  "url": "pancreas.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_68",
+              "title": "№26 Печень свиньи",
+              "images": [
+                {
+                  "url": "pig_liver.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "private_respiratory",
+          "title": "Органы дыхания",
+          "slides": [
+            {
+              "id": "slide_69",
+              "title": "№30 Лёгкое",
+              "images": [
+                {
+                  "url": "lung.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_70",
+              "title": "№29 Трахея",
+              "images": [
+                {
+                  "url": "trachea.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "private_urinary",
+          "title": "Органы мочевыделения",
+          "slides": [
+            {
+              "id": "slide_71",
+              "title": "№37 Мочеточник",
+              "images": [
+                {
+                  "url": "ureter.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_72",
+              "title": "№34 Почка",
+              "images": [
+                {
+                  "url": "kidney.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_73",
+              "title": "№36 Мочевой пузырь",
+              "images": [
+                {
+                  "url": "urinary_bladder.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "private_male_reproductive",
+          "title": "Органы размножения самцов",
+          "slides": [
+            {
+              "id": "slide_74",
+              "title": "№38 Семенник",
+              "images": [
+                {
+                  "url": "testis.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_75",
+              "title": "№39 Придаток семенника",
+              "images": [
+                {
+                  "url": "epididymis.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "private_female_reproductive",
+          "title": "Органы размножения самок",
+          "slides": [
+            {
+              "id": "slide_76",
+              "title": "№41 Яичник",
+              "images": [
+                {
+                  "url": "ovary.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_77",
+              "title": "№43 Матка",
+              "images": [
+                {
+                  "url": "uterus.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "private_skin",
+          "title": "Кожа и её производные",
+          "slides": [
+            {
+              "id": "slide_78",
+              "title": "№32 Кожа с волосом",
+              "images": [
+                {
+                  "url": "skin_hair.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_79",
+              "title": "№33 Молочная железа",
+              "images": [
+                {
+                  "url": "mammary_gland.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "private_nervous_1",
+          "title": "Органы нервной системы. Центральная нервная система",
+          "slides": [
+            {
+              "id": "slide_80",
+              "title": "№54 Мозжечок",
+              "images": [
+                {
+                  "url": "cerebellum.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_81",
+              "title": "№51 Спинальный ганглий собаки",
+              "images": [
+                {
+                  "url": "spinal_ganglion_dog.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "private_nervous_2",
+          "title": "Органы нервной системы. Спинной мозг и нервы",
+          "slides": [
+            {
+              "id": "slide_82",
+              "title": "№52 Спинной мозг",
+              "images": [
+                {
+                  "url": "spinal_cord.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_83",
+              "title": "№34 Нерв в поперечном разрезе",
+              "images": [
+                {
+                  "url": "nerve_cross_section.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "private_sense_organs",
+          "title": "Органы чувств",
+          "slides": [
+            {
+              "id": "slide_84",
+              "title": "№55 Задняя стенка глаза",
+              "images": [
+                {
+                  "url": "posterior_eye.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_85",
+              "title": "№56 Кортиев орган",
+              "images": [
+                {
+                  "url": "organ_of_corti.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            },
+            {
+              "id": "slide_86",
+              "title": "№12 Листовидные вкусовые сосочки языка",
+              "images": [
+                {
+                  "url": "foliate_papillae.jpg",
+                  "annotations": [
+                    ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "additional_materials",
+      "title": "Дополнительные материалы",
+      "subsections": [
+        {
+          "id": "microscope_structure",
+          "title": "🔬 Устройство микроскопа",
+          "slides": [
+            {
+              "id": "microscope_structure_intro",
+              "title": "Общее устройство микроскопа",
+              "images": []
+            },
+            {
+              "id": "microscope_mechanical",
+              "title": "Механическая часть микроскопа",
+              "images": []
+            },
+            {
+              "id": "microscope_optical",
+              "title": "Оптическая часть микроскопа",
+              "images": []
+            }
+          ]
+        },
+        {
+          "id": "microscope_rules_slide",
+          "title": "📋 Правила работы с микроскопом",
+          "slides": [
+            {
+              "id": "microscope_rules_slide",
+              "title": "📋 Правила работы с микроскопом",
+              "images": []
+            }
+          ]
+        },
+        {
+          "id": "microscope_algorithm_slide",
+          "title": "📋 Алгоритм работы с микроскопом",
+          "slides": [
+            {
+              "id": "microscope_algorithm_slide",
+              "title": "📋 Алгоритм работы с микроскопом",
+              "videoUrl": "videos/biolam_workflow.mp4",
+              "images": []
+            }
+          ]
+        },
+        {
+          "id": "histotechnique",
+          "title": "🧪 Гистотехника",
+          "slides": [
+            {
+              "id": "histotechnique_intro",
+              "title": "Введение в гистотехнику. Основные этапы",
+              "images": []
+            },
+            {
+              "id": "histotechnique_fixation",
+              "title": "Взятие материала, фиксация, промывка",
+              "images": []
+            },
+            {
+              "id": "histotechnique_dehydration",
+              "title": "Обезвоживание, уплотнение и заливка",
+              "images": []
+            },
+            {
+              "id": "histotechnique_sectioning",
+              "title": "Приготовление срезов, окрашивание, заключение",
+              "images": []
+            }
+          ]
+        },
+        {
+          "id": "staining_methods_slide",
+          "title": "🎨 Основные методы окраски препаратов и красители",
+          "slides": [
+            {
+              "id": "staining_methods_slide",
+              "title": "🎨 Основные методы окраски и красители",
+              "images": []
+            }
+          ]
+        },
+        {
+          "id": "microscopy_types",
+          "title": "🔬 Виды микроскопии",
+          "slides": [
+            {
+              "id": "microscopy_immersion",
+              "title": "Световой микроскоп с иммерсионной системой",
+              "images": []
+            },
+            {
+              "id": "microscopy_darkfield",
+              "title": "Темнопольный микроскоп (ультрамикроскоп)",
+              "images": []
+            },
+            {
+              "id": "microscopy_phase",
+              "title": "Фазово-контрастный микроскоп",
+              "images": []
+            },
+            {
+              "id": "microscopy_fluorescent",
+              "title": "Люминесцентный микроскоп",
+              "images": []
+            },
+            {
+              "id": "microscopy_electron",
+              "title": "Электронный микроскоп",
+              "images": []
+            }
+          ]
+        },
+        {
+          "id": "glossary_launcher",
+          "title": "📖 Словарь терминов",
+          "slides": [
+            {
+              "id": "glossary_launcher_slide",
+              "title": "📖 Открыть словарь терминов",
+              "images": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

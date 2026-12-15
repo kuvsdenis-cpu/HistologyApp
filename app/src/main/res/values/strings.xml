@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HistoMentor</string>
+
+    <!-- ========================================================= -->
+    <!-- ГЛАВНЫЙ ЭКРАН (MainScreen) -->
+    <!-- ========================================================= -->
+    <string name="main_section_training">📚 Обучение</string>
+    <string name="main_section_testing">🧠 Проверка знаний</string>
+    <string name="main_section_progress">📈 Прогресс и настройки</string>
+    <string name="main_progress_label">Изучено: %1$d из %2$d слайдов</string>
+    <string name="main_error_loading">Ошибка загрузки данных</string>
+    <string name="main_retry">Повторить</string>
+    <string name="main_button_atlas">📖 Атлас</string>
+    <string name="main_button_quiz">🧪 Тесты</string>
+    <string name="main_button_colloquium">🎯 Коллоквиум</string>
+    <string name="main_button_history">📊 История</string>
+    <string name="main_button_favorites">⭐ Избранное</string>
+    <string name="main_button_certificates">📜 Мои сертификаты</string>
+    <string name="main_button_statistics">📈 Статистика</string>
+    <string name="main_button_achievements">🏅 Достижения</string>
+    <string name="main_button_settings">⚙️ Настройки</string>
+    <string name="main_button_concept_map">🧩 Карта разделов</string>
+    <string name="main_button_glossary">📖 Словарь терминов</string>
+    <string name="search_description">Поиск</string>
+
+    <!-- ========================================================= -->
+    <!-- НАВИГАЦИЯ И ЭКРАНЫ (Screen.kt / NavGraph.kt) -->
+    <!-- ========================================================= -->
+    <string name="screen_atlas">Атлас</string>
+    <string name="screen_favorites">Избранное</string>
+    <string name="screen_quiz">Тесты</string>
+    <string name="screen_colloquium">Коллоквиум</string>
+    <string name="screen_statistics">Статистика</string>
+    <string name="screen_achievements">Достижения</string>
+    <string name="screen_certificates">Сертификаты</string>
+    <string name="screen_history">История</string>
+    <string name="screen_search">Поиск</string>
+    <string name="screen_glossary">Словарь терминов</string>
+    <string name="screen_settings">Настройки</string>
+    <string name="screen_profile">Профиль</string>
+    <string name="screen_about">О приложении</string>
+    <string name="screen_instructions">Инструкция</string>
+    <string name="screen_concept_map">Карта разделов</string>
+
+    <!-- ========================================================= -->
+    <!-- АТЛАС (AtlasScreen / SectionList / SearchScreen) -->
+    <!-- ========================================================= -->
+    <string name="atlas_title">Атлас</string>
+    <string name="atlas_search_hint">Поиск по названиям, описаниям и заметкам</string>
+    <string name="atlas_voice_search">Голосовой поиск</string>
+    <string name="atlas_clear_search">Очистить</string>
+    <string name="atlas_no_data">Нет данных. Проверьте файл histology_data.json</string>
+    <string name="atlas_no_results">Ничего не найдено</string>
+    <string name="atlas_section_completed">Раздел изучен</string>
+    <string name="atlas_loading_data">Загрузка данных…</string>
+    <string name="atlas_error_loading">Ошибка загрузки данных</string>
+    <string name="atlas_note_label">Заметка</string>
+    <string name="atlas_match_title">Название</string>
+    <string name="atlas_match_description">Описание</string>
+
+    <!-- SearchScreen дополнительные -->
+    <string name="atlas_search_results_label">Результаты (%1$d)</string>
+    <string name="atlas_try_again">Попробуйте изменить запрос</string>
+    <string name="atlas_recent_queries">Недавние запросы</string>
+    <string name="atlas_clear_history">Очистить историю</string>
+    <string name="atlas_start_search">Начните поиск</string>
+    <string name="atlas_start_search_hint">Введите запрос или используйте голосовой поиск</string>
+
+    <!-- ========================================================= -->
+    <!-- ДЕТАЛИ СЛАЙДА (SlideDetailScreen) -->
+    <!-- ========================================================= -->
+    <string name="slide_detail_note_title">Заметка к слайду</string>
+    <string name="slide_detail_note_hint">Введите вашу заметку…</string>
+    <string name="slide_detail_save_note">Сохранить</string>
+    <string name="slide_detail_cancel">Отмена</string>
+    <string name="slide_detail_no_description">Описание отсутствует</string>
+    <string name="slide_detail_fullscreen">Полноэкранный режим</string>
+    <string name="watch_video">Смотреть видео</string>
+    <string name="close_video">Закрыть видео</string>
+    <string name="add_photo">Добавить фото</string>
+    <string name="exit_fullscreen">Выйти из полноэкранного режима</string>
+
+    <!-- ========================================================= -->
+    <!-- ВИДЕО (VideoDetailScreen) -->
+    <!-- ========================================================= -->
+    <string name="video_detail_title">Видео</string>
+    <string name="video_upload">Загрузить своё видео</string>
+    <string name="your_videos_label">Ваши видео:</string>
+    <string name="video_position_label">Позиция: %1$d сек.</string>
+    <string name="video_play">▶ Воспроизвести</string>
+    <string name="video_pause">⏸ Пауза</string>
+    <string name="video_fullscreen">Полный экран</string>
+    <string name="video_mute">Выключить звук</string>
+    <string name="video_unmute">Включить звук</string>
+    <string name="video_loading">Загрузка видео…</string>
+    <string name="video_no_description">Описание отсутствует</string>
+    <string name="video_select_error">Не удалось выбрать видео</string>
+    <string name="video_save_error">Ошибка сохранения видео</string>
+    <string name="video_materials_title">Видеоматериалы</string>
+
+    <!-- ========================================================= -->
+    <!-- ТЕРМИНЫ И ГЛОССАРИЙ (TermText / Glossary) -->
+    <!-- ========================================================= -->
+    <string name="term_not_found">Термин «%1$s» не найден</string>
+    <string name="term_definition_loading">Загрузка определения…</string>
+
+    <!-- ========================================================= -->
+    <!-- ИЗОБРАЖЕНИЯ И ГАЛЕРЕЯ -->
+    <!-- ========================================================= -->
+    <string name="image_gallery_empty">Нет изображений</string>
+    <string name="image_added">Изображение добавлено</string>
+    <string name="image_save_error">Ошибка сохранения изображения</string>
+    <string name="image_share_error">Не удалось загрузить изображение для отправки</string>
+    <string name="image_zoom">Увеличить</string>
+
+    <!-- ========================================================= -->
+    <!-- ВИКТОРИНА (QuizScreen) -->
+    <!-- ========================================================= -->
+    <string name="quiz_title">Викторина</string>
+    <string name="quiz_select_section">Выберите раздел:</string>
+    <string name="quiz_select_subsection">Выберите подраздел:</string>
+    <string name="quiz_select_difficulty">Выберите уровень сложности:</string>
+    <string name="quiz_difficulty_easy">🟢 Лёгкий</string>
+    <string name="quiz_difficulty_medium">🟡 Средний</string>
+    <string name="quiz_difficulty_hard">🔴 Сложный</string>
+    <string name="quiz_question_progress">Вопрос %1$d из %2$d</string>
+    <string name="quiz_next_question">Следующий вопрос</string>
+    <string name="quiz_finish">Завершить тест</string>
+    <string name="quiz_no_questions">Нет вопросов для выбранного раздела и уровня сложности</string>
+    <string name="quiz_restart">Начать заново</string>
+    <string name="quiz_back_section">← Назад к выбору раздела</string>
+    <string name="quiz_back_subsection">← Назад к выбору подраздела</string>
+    <string name="quiz_result_title">🎉 Результат</string>
+    <string name="quiz_result_score">%1$d из %2$d</string>
+    <string name="quiz_result_percent">%1$d%% — %2$s</string>
+    <string name="quiz_result_grade_excellent">Отлично!</string>
+    <string name="quiz_result_grade_good">Хорошо!</string>
+    <string name="quiz_result_grade_satisfactory">Удовлетворительно</string>
+    <string name="quiz_result_grade_bad">Попробуйте ещё раз</string>
+    <string name="quiz_confirm_multi">Подтвердить выбор</string>
+    <string name="quiz_confirm_order">Подтвердить порядок</string>
+    <string name="quiz_go_home">На главную</string>
+    <string name="quiz_certificate_action">🎓 Получить сертификат</string>
+
+    <!-- ========================================================= -->
+    <!-- ЗАМЕТКИ (Notes) -->
+    <!-- ========================================================= -->
+    <string name="note_saved">Заметка сохранена</string>
+    <string name="note_deleted">Заметка удалена</string>
+    <string name="note_empty">Заметка пуста</string>
+
+    <!-- ========================================================= -->
+    <!-- ДИАЛОГИ (AlertDialog / BottomSheet) -->
+    <!-- ========================================================= -->
+    <string name="dialog_confirm">Подтвердить</string>
+    <string name="dialog_cancel">Отмена</string>
+    <string name="dialog_ok">ОК</string>
+    <string name="dialog_close">Закрыть</string>
+    <string name="dialog_yes">Да</string>
+    <string name="dialog_no">Нет</string>
+    <string name="back">Назад</string>
+    <string name="loading">Загрузка…</string>
+    <string name="continue_label">Продолжить</string>
+
+    <!-- ========================================================= -->
+    <!-- ОШИБКИ И УВЕДОМЛЕНИЯ (Toast / Common) -->
+    <!-- ========================================================= -->
+    <string name="error_unknown">Произошла неизвестная ошибка</string>
+    <string name="error_connection">Проверьте подключение к интернету</string>
+    <string name="success_saved">Сохранено</string>
+    <string name="action_undo">Отменить</string>
+
+    <!-- ========================================================= -->
+    <!-- СЕРТИФИКАТЫ (CertificateScreen) -->
+    <!-- ========================================================= -->
+    <string name="certificate_title">Сертификат</string>
+    <string name="certificate_creating_title">Создание сертификата</string>
+    <string name="certificate_section">Раздел: %1$s</string>
+    <string name="certificate_score">Результат: %1$d из %2$d</string>
+    <string name="certificate_name_label">ФИО (изменение запрещено)</string>
+    <string name="certificate_generate">Создать сертификат</string>
+    <string name="certificate_generating">Генерация…</string>
+    <string name="certificate_info">Сертификат будет сохранён во внутреннем хранилище</string>
+    <string name="certificate_share">Поделиться</string>
+    <string name="certificate_share_title">Поделиться сертификатом</string>
+    <string name="certificate_saved_info">Файл сохранён: %1$s</string>
+    <string name="certificate_open_pdf">Открыть PDF</string>
+
+    <!-- ========================================================= -->
+    <!-- МОИ СЕРТИФИКАТЫ (CertificatesListScreen) -->
+    <!-- ========================================================= -->
+    <string name="certificates_list_title">Мои сертификаты</string>
+    <string name="certificates_empty">Нет сохранённых сертификатов</string>
+    <string name="certificates_empty_hint">Пройдите тест или коллоквиум, чтобы получить сертификат.</string>
+    <string name="certificate_file_not_found">Файл не найден</string>
+
+    <!-- ========================================================= -->
+    <!-- ИСТОРИЯ (HistoryScreen) -->
+    <!-- ========================================================= -->
+    <string name="history_title">История</string>
+    <string name="history_tab_colloquiums">Коллоквиумы</string>
+    <string name="history_tab_tests">Тесты</string>
+    <string name="history_empty_colloquiums">Нет сохранённых результатов коллоквиумов</string>
+    <string name="history_empty_tests">Нет сохранённых результатов тестов</string>
+    <string name="history_grade_excellent">Отлично ⭐</string>
+    <string name="history_grade_good">Хорошо 👍</string>
+    <string name="history_grade_satisfactory">Удовлетворительно 👌</string>
+    <string name="history_grade_bad">Попробуйте ещё раз 💪</string>
+
+    <!-- ========================================================= -->
+    <!-- ДОСТИЖЕНИЯ (AchievementsScreen) -->
+    <!-- ========================================================= -->
+    <string name="achievements_title">Достижения</string>
+    <string name="achievements_progress">Заработано: %1$d из %2$d</string>
+
+    <!-- ========================================================= -->
+    <!-- КОЛЛОКВИУМ (ColloquiumScreen) -->
+    <!-- ========================================================= -->
+    <string name="colloquium_title">Подготовка к коллоквиуму</string>
+    <string name="colloquium_questions_not_found">Вопросы не найдены</string>
+
+    <!-- ========================================================= -->
+    <!-- ИЗБРАННОЕ (FavoritesScreen) -->
+    <!-- ========================================================= -->
+    <string name="favorites_title">Избранное</string>
+    <string name="favorites_empty">Нет избранных слайдов</string>
+
+    <!-- ========================================================= -->
+    <!-- СТАТИСТИКА (StatisticsScreen) -->
+    <!-- ========================================================= -->
+    <string name="statistics_title">Статистика</string>
+    <string name="statistics_overall">Общий прогресс</string>
+    <string name="statistics_progress">Прогресс по разделам</string>
+
+    <!-- ========================================================= -->
+    <!-- НАСТРОЙКИ (SettingsScreen) -->
+    <!-- ========================================================= -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_dark_theme">Тёмная тема</string>
+    <string name="settings_name">ФИО</string>
+    <string name="settings_name_not_specified">Не указано</string>
+    <string name="settings_widget">Настройки виджета</string>
+    <string name="settings_clear_progress">Сброс прогресса</string>
+    <string name="settings_clear_progress_desc">Очистить все данные: просмотренные слайды, избранное, заметки, результаты тестов.</string>
+    <string name="settings_clear_progress_button">Сбросить прогресс</string>
+    <string name="settings_about">О приложении</string>
+    <string name="settings_clear_dialog_title">Подтверждение</string>
+    <string name="settings_clear_dialog_message">Вы уверены, что хотите сбросить весь прогресс? Это действие необратимо.</string>
+    <string name="settings_clear_dialog_confirm">Сбросить</string>
+    <string name="settings_clear_dialog_cancel">Отмена</string>
+    <string name="settings_progress_cleared">Прогресс сброшен</string>
+    <string name="settings_font_size">Размер шрифта</string>
+    <string name="settings_font_small">Маленький</string>
+    <string name="settings_font_medium">Средний</string>
+    <string name="settings_font_large">Большой</string>
+    <string name="settings_font_current">Текущий: %s</string>
+    <string name="settings_sound">Звуковые эффекты</string>
+    <string name="settings_vibration">Вибрация</string>
+    <string name="settings_sound_desc">Воспроизводить звук при нажатии</string>
+    <string name="settings_vibration_desc">Вибрировать при нажатии</string>
+    <string name="settings_sound_effects">Звуковые эффекты</string>
+
+    <!-- SettingsScreen дополнительные -->
+    <string name="settings_appearance">Внешний вид</string>
+    <string name="settings_theme_scheme">Тема оформления</string>
+    <string name="settings_theme_scheme_desc">Выберите цветовую схему</string>
+    <string name="settings_notifications">Уведомления</string>
+    <string name="settings_reminders">Напоминания об обучении</string>
+    <string name="settings_reminders_desc">Ежедневное напоминание о необходимости заниматься</string>
+    <string name="settings_achievements_notifications">Достижения</string>
+    <string name="settings_achievements_desc">Уведомления при разблокировке новых достижений</string>
+    <string name="settings_updates_notifications">Обновления</string>
+    <string name="settings_updates_desc">Уведомления о новых разделах и функциях</string>
+    <string name="settings_profile_data">Профиль и данные</string>
+    <string name="settings_sync_profile">Профиль (синхронизация)</string>
+    <string name="settings_login_yandex">Войти через Яндекс</string>
+    <string name="settings_sync_active">Активна</string>
+    <string name="settings_login_desc">Для синхронизации данных</string>
+    <string name="settings_help">Помощь</string>
+    <string name="settings_instructions">Как работать с приложением</string>
+    <string name="settings_instructions_desc">Инструкция по всем функциям</string>
+    <string name="settings_version">Версия: %1$s</string>
+    <string name="settings_dangerous_actions">Опасные действия</string>
+    <string name="settings_clear_dialog_select">Выберите данные для удаления:</string>
+    <string name="settings_clear_viewed">Просмотренные слайды</string>
+    <string name="settings_clear_favorites">Избранное</string>
+    <string name="settings_clear_notes">Заметки</string>
+    <string name="settings_clear_quiz">Результаты тестов</string>
+    <string name="settings_clear_colloquium">Результаты коллоквиумов</string>
+
+    <!-- ========================================================= -->
+    <!-- ПРОФИЛЬ (ProfileScreen / NameInput) -->
+    <!-- ========================================================= -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_name_label">Ваше имя</string>
+    <string name="profile_save_button">Сохранить</string>
+    <string name="profile_name_saved">Имя сохранено</string>
+    <string name="profile_name_empty">Введите имя</string>
+    <string name="enter_full_name_hint">Введите ваше ФИО для сертификатов</string>
+    <string name="full_name_label">Фамилия Имя Отчество</string>
+    <string name="name_change_warning">После сохранения изменить ФИО будет невозможно</string>
+
+    <!-- ========================================================= -->
+    <!-- ВИДЖЕТ (WidgetSettingsScreen) -->
+    <!-- ========================================================= -->
+    <string name="widget_settings_title">Настройки виджета</string>
+    <string name="widget_settings_help">Выберите раздел, слайды которого будут отображаться на виджете</string>
+    <string name="widget_settings_saved">Настройки виджета сохранены</string>
+    <string name="widget_settings_select_section">Выберите раздел для виджета</string>
+    <string name="widget_settings_desc">Будут показываться случайные слайды из выбранного раздела</string>
+    <string name="widget_settings_all_sections">Все разделы</string>
+    <string name="widget_settings_refresh_interval">Частота обновления</string>
+    <string name="widget_settings_refresh_desc">Как часто виджет будет обновлять изображение</string>
+    <string name="widget_settings_interval_hourly">Каждый час</string>
+    <string name="widget_settings_interval_3h">Каждые 3 часа</string>
+    <string name="widget_settings_interval_6h">Каждые 6 часов</string>
+    <string name="widget_settings_interval_12h">Каждые 12 часов</string>
+    <string name="widget_settings_interval_daily">Каждый день</string>
+    <string name="widget_settings_interval_2days">Каждые 2 дня</string>
+    <string name="widget_settings_apply">Применить</string>
+
+    <!-- ========================================================= -->
+    <!-- О ПРИЛОЖЕНИИ (AboutScreen) -->
+    <!-- ========================================================= -->
+    <string name="about_title">О приложении</string>
+    <string name="about_version">Версия: %1$s</string>
+    <string name="about_app_name">HistoMentor</string>
+    <string name="about_short_description">Интерактивный ветеринарный атлас гистологии с тестами, коллоквиумами и системой достижений</string>
+    <string name="about_full_description">HistoMentor — это современный интерактивный атлас для студентов-ветеринаров. Приложение содержит десятки гистологических препаратов с подробными описаниями, аннотированными изображениями и возможностью добавлять собственные заметки. Включает тесты с разными типами вопросов, коллоквиумы по разделам, систему достижений, статистику прогресса и генерацию PDF-сертификатов. Идеально подходит для подготовки к экзаменам и коллоквиумам по гистологии.</string>
+
+    <string name="about_features_title">Основные возможности приложения:</string>
+    <string name="about_feature_atlas">📖 Атлас – просмотр разделов и слайдов с поиском по названиям, описаниям и заметкам, голосовой поиск</string>
+    <string name="about_feature_quiz">🧪 Тесты – проверка знаний с выбором сложности (лёгкий, средний, сложный), типы вопросов: одиночный, множественный выбор, упорядочивание</string>
+    <string name="about_feature_colloquium">🎯 Коллоквиумы – симуляция устного опроса по разделам с генерацией вопросов по слайдам</string>
+    <string name="about_feature_progress">📊 Прогресс – отслеживание изученных слайдов и статистика по разделам</string>
+    <string name="about_feature_favorites">⭐ Избранное – сохранение важных слайдов для быстрого доступа</string>
+    <string name="about_feature_certificates">📜 Сертификаты – генерация PDF-сертификатов с результатами тестов и коллоквиумов</string>
+    <string name="about_feature_notes">✏️ Заметки – возможность добавлять личные комментарии к каждому слайду</string>
+    <string name="about_feature_achievements">🏅 Достижения – игровая мотивация с открытием бейджей за прогресс</string>
+
+    <string name="about_developer_label">Разработчик</string>
+    <string name="about_developer_name">HistoMentor Team</string>
+    <string name="about_email_label">Email для связи</string>
+    <string name="about_email_value">support@histomentor.com</string>
+    <string name="about_license_label">Лицензия</string>
+    <string name="about_license_value">MIT License</string>
+    <string name="about_copyright">© 2025 HistoMentor. Все права защищены.</string>
+
+    <!-- ========================================================= -->
+    <!-- ПОДЕЛИТЬСЯ СЛАЙДОМ -->
+    <!-- ========================================================= -->
+    <string name="share_slide">Поделиться слайдом</string>
+    <string name="share_slide_title">Поделиться препаратом</string>
+
+    <!-- ========================================================= -->
+    <!-- ОНБОРДИНГ (OnboardingScreen) -->
+    <!-- ========================================================= -->
+    <string name="onboarding_skip">Пропустить</string>
+
+    <string name="onboarding_title_1_new">Добро пожаловать в HistoMentor!</string>
+    <string name="onboarding_desc_1_new">Интерактивный ветеринарный атлас гистологии. Изучайте препараты, проверяйте знания и отслеживайте свой прогресс.</string>
+
+    <string name="onboarding_title_2_new">Атлас препаратов</string>
+    <string name="onboarding_desc_2_new">Просматривайте гистологические препараты с высоким разрешением. Увеличивайте, изучайте аннотации и сравнивайте образцы. Добавляйте заметки и сохраняйте избранное.</string>
+
+    <string name="onboarding_title_3_new">Тесты и коллоквиумы</string>
+    <string name="onboarding_desc_3_new">Проверяйте свои знания с помощью тестов разных типов. Сдавайте коллоквиумы с вопросами по изображениям. Результаты сохраняются в истории.</string>
+
+    <string name="onboarding_title_4_new">Достижения и сертификаты</string>
+    <string name="onboarding_desc_4_new">Получайте достижения за успехи в учёбе. Генерируйте PDF-сертификаты с результатами тестов и коллоквиумов. Делитесь результатами!</string>
+
+    <string name="onboarding_next">Далее</string>
+    <string name="onboarding_start">Начать</string>
+
+    <!-- ========================================================= -->
+    <!-- РАЗДЕЛЫ (Sections) -->
+    <!-- ========================================================= -->
+    <string name="section_cytology">Цитология</string>
+    <string name="section_embryology">Эмбриология</string>
+    <string name="section_epithelial_tissues">Эпителиальные ткани</string>
+    <string name="section_connective_tissues">Опорно-трофические ткани</string>
+    <string name="section_muscle_tissues">Мышечные ткани</string>
+    <string name="section_nervous_tissue">Нервная ткань</string>
+    <string name="section_private_histology">Частная гистология</string>
+    <string name="section_unknown">Неизвестный раздел</string>
+
+    <!-- ========================================================= -->
+    <!-- КАРТА РАЗДЕЛОВ -->
+    <!-- ========================================================= -->
+    <string name="concept_map_title">🗺️ Карта разделов</string>
+    <string name="concept_map_hint">Нажмите на узел, чтобы перейти к разделу</string>
+
+    <!-- ========================================================= -->
+    <!-- ПРОЧЕЕ (Общее) -->
+    <!-- ========================================================= -->
+    <string name="subsection_not_found">Подраздел не найден</string>
+    <string name="section_not_found">Раздел не найден</string>
+    <string name="welcome">Добро пожаловать!</string>
+    <string name="saving">Сохранение…</string>
+    <string name="search_clear_history">Очистить историю</string>
+    <string name="slide_progress">Просмотрено: %1$d из %2$d</string>
+    <string name="widget_image_desc">Изображение слайда</string>
+
+    <!-- ========================================================= -->
+    <!-- ИНСТРУКЦИЯ (InstructionsScreen) -->
+    <!-- ========================================================= -->
+    <string name="instructions_title">📖 Как работать с приложением</string>
+    <string name="instructions_welcome">📚 Добро пожаловать в HistoMentor!</string>
+    <string name="instructions_welcome_desc">Это интерактивный атлас гистологии для студентов-ветеринаров. Вот как работать с основными функциями:</string>
+
+    <string name="instructions_atlas_title">1. 📖 Изучайте атлас</string>
+    <string name="instructions_atlas_desc">Просматривайте разделы, подразделы и слайды. Каждый слайд содержит микроскопическое описание и изображения препаратов с аннотациями. Вы можете добавлять заметки к слайдам и сохранять их в избранное.</string>
+
+    <string name="instructions_quiz_title">2. 🧪 Проверяйте знания (Тесты)</string>
+    <string name="instructions_quiz_desc">Проходите тесты по разделам с выбором сложности (лёгкий, средний, сложный). Доступны вопросы с одиночным выбором, множественным выбором и на упорядочивание. Результаты сохраняются в истории.</string>
+
+    <string name="instructions_colloquium_title">3. 🎯 Сдавайте коллоквиумы</string>
+    <string name="instructions_colloquium_desc">Симуляция устного опроса. Вам генерируются вопросы по слайдам выбранного раздела. Это отличный способ подготовиться к экзамену по гистологии.</string>
+
+    <string name="instructions_progress_title">4. 📊 Отслеживайте прогресс</string>
+    <string name="instructions_progress_desc">Раздел «Статистика» показывает, сколько слайдов вы изучили по каждому разделу. Раздел «Достижения» открывает бейджи за ваши успехи в обучении.</string>
+
+    <string name="instructions_favorites_title">5. ⭐ Избранное и заметки</string>
+    <string name="instructions_favorites_desc">Сохраняйте важные слайды в избранное для быстрого доступа. В заметках можно оставлять личные комментарии к каждому препарату.</string>
+
+    <string name="instructions_certificates_title">6. 📜 Получайте сертификаты</string>
+    <string name="instructions_certificates_desc">После успешной сдачи теста или коллоквиума вы можете сгенерировать PDF-сертификат с вашим именем и результатом. Сертификаты сохраняются в разделе «Мои сертификаты».</string>
+
+    <string name="instructions_tips_title">💡 Советы</string>
+    <string name="instructions_tips_desc">• Используйте поиск на главном экране для быстрого доступа к слайдам.\n• Сохраняйте важные слайды в избранное.\n• Регулярно проверяйте статистику, чтобы видеть свой прогресс.</string>
+</resources>

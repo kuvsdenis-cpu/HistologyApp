@@ -1,0 +1,64 @@
+{
+  "facts": [
+    {
+      "id": "fact_1",
+      "text": "Человеческое сердце бьётся около 100 000 раз в день",
+      "source": "NCBI",
+      "sourceUrl": "https://www.ncbi.nlm.nih.gov/"
+    },
+    {
+      "id": "fact_2",
+      "text": "В теле человека около 37 триллионов клеток",
+      "source": "Nature",
+      "sourceUrl": "https://www.nature.com/"
+    },
+    {
+      "id": "fact_3",
+      "text": "Нейроны передают сигналы со скоростью до 120 м/с",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/"
+    },
+    {
+      "id": "fact_4",
+      "text": "Кожа - самый большой орган человека, её площадь около 2 м²",
+      "source": "NCBI",
+      "sourceUrl": "https://www.ncbi.nlm.nih.gov/"
+    },
+    {
+      "id": "fact_5",
+      "text": "Кости человека обновляются каждые 7-10 лет",
+      "source": "Nature",
+      "sourceUrl": "https://www.nature.com/"
+    },
+    {
+      "id": "fact_6",
+      "text": "В мозге человека около 86 миллиардов нейронов",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/"
+    },
+    {
+      "id": "fact_7",
+      "text": "Глаз человека различает около 10 миллионов цветов",
+      "source": "NCBI",
+      "sourceUrl": "https://www.ncbi.nlm.nih.gov/"
+    },
+    {
+      "id": "fact_8",
+      "text": "Скелет взрослого человека состоит из 206 костей",
+      "source": "Nature",
+      "sourceUrl": "https://www.nature.com/"
+    },
+    {
+      "id": "fact_9",
+      "text": "Кровь составляет около 7-8% от массы тела человека",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/"
+    },
+    {
+      "id": "fact_10",
+      "text": "Нервные импульсы в теле человека распространяются со скоростью до 120 м/с",
+      "source": "NCBI",
+      "sourceUrl": "https://www.ncbi.nlm.nih.gov/"
+    }
+  ]
+}

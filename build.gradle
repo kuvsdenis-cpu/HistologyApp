@@ -1,0 +1,20 @@
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:9.3.1'
+        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.10'
+        // УДАЛЯЕМ: classpath 'com.google.dagger:hilt-android-gradle-plugin:2.56'
+    }
+}
+
+tasks.register('clean', Delete) {
+    delete rootProject.layout.buildDirectory
+}
+
+tasks.register('assembleDebug') {
+    dependsOn ':app:assembleDebug'
+    description = 'Assembles debug APK (delegates to :app)'
+}

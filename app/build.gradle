@@ -1,0 +1,136 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.plugin.compose' version '2.4.10'
+}
+
+android {
+    namespace = 'com.vet.histology'
+    compileSdk = 37
+
+    defaultConfig {
+        applicationId = 'com.vet.histology'
+        minSdk = 26
+        targetSdk = 35
+
+        // === АВТОМАТИЧЕСКАЯ ВЕРСИЯ ===
+        def date = new Date()
+        def buildNumber = System.getenv("BUILD_NUMBER") ?: "0"
+        versionCode = date.format("yyyyMMdd").toInteger() * 100 + buildNumber.toInteger()
+        versionName = date.format("yyyy.MM.dd") + "-" + buildNumber
+
+        // Или если хотите по-другому:
+        // versionCode = 2  // ручной
+        // versionName = '2.0.0'  // ручной
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    kotlin {
+        jvmToolchain(21)
+    }
+
+    buildFeatures {
+        compose = true
+        buildConfig = true
+    }
+
+    lintOptions {
+        checkReleaseBuilds = false
+        abortOnError = false
+    }
+
+    signingConfigs {
+        release {
+            storeFile file(rootProject.property("HISTOLOGY_STORE_FILE"))
+            storePassword rootProject.property("HISTOLOGY_STORE_PASSWORD")
+            keyAlias rootProject.property("HISTOLOGY_KEY_ALIAS")
+            keyPassword rootProject.property("HISTOLOGY_KEY_PASSWORD")
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            signingConfig signingConfigs.release
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+}
+
+dependencies {
+// ===== COMPOSE =====
+    implementation platform('androidx.compose:compose-bom:2026.06.01')
+    implementation 'androidx.compose.animation:animation'
+    implementation 'androidx.compose.foundation:foundation'
+    implementation 'androidx.compose.foundation:foundation:1.11.4'
+    implementation 'androidx.compose.material3:material3:1.4.0'
+    implementation 'androidx.compose.ui:ui'
+    implementation 'androidx.compose.ui:ui-graphics'
+    implementation 'androidx.compose.ui:ui-tooling-preview'
+    implementation 'androidx.compose.material3:material3'
+    implementation 'androidx.compose.material3:material3-window-size-class'
+    implementation 'androidx.compose.material:material-icons-extended'
+
+    // ===== ОСНОВНЫЕ =====
+    implementation 'androidx.core:core-ktx:1.19.0'
+    implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.11.0'
+    implementation 'androidx.activity:activity-compose:1.13.0'
+    implementation 'androidx.activity:activity-ktx:1.13.0'
+
+    // ===== НАВИГАЦИЯ =====
+    implementation 'androidx.navigation:navigation-compose:2.9.8'
+
+    // ===== DATASTORE =====
+    implementation 'androidx.datastore:datastore-preferences:1.2.1'
+
+    // ===== ИЗОБРАЖЕНИЯ =====
+    implementation 'io.coil-kt:coil-compose:2.7.0'
+
+    // ===== JSON =====
+    implementation 'com.google.code.gson:gson:2.14.0'
+
+    // ===== VIEWMODEL =====
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-compose:2.11.0'
+
+    // ===== PDF =====
+    implementation 'com.itextpdf:itext7-core:9.7.1'
+
+    // ===== WORK MANAGER =====
+    implementation 'androidx.work:work-runtime-ktx:2.11.2'
+
+    // ===== SHIMMER =====
+    implementation "com.valentinilk.shimmer:compose-shimmer:1.5.0"
+
+    // ===== QR CODE =====
+    implementation 'com.google.zxing:core:3.5.3'
+
+    // ===== BROWSER =====
+    implementation 'androidx.browser:browser:1.10.0'
+
+    // ===== OKHTTP / RETROFIT =====
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'com.squareup.okhttp3:logging-interceptor:4.12.0'
+    implementation 'com.squareup.retrofit2:retrofit:2.11.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.11.0'
+
+    // ===== CHARTS =====
+    implementation 'com.patrykandpatrick.vico:compose:3.2.3'
+
+    // ===== MEDIA3 =====
+    implementation 'androidx.media3:media3-exoplayer:1.10.1'
+    implementation 'androidx.media3:media3-ui:1.10.1'
+
+    // ===== GOOGLE FONTS =====
+    implementation "androidx.compose.ui:ui-text-google-fonts"
+
+    // ===== TOOLING =====
+    debugImplementation 'androidx.compose.ui:ui-tooling'
+    // ===== LOTTIE =====
+    implementation "com.airbnb.android:lottie-compose:6.4.0"
+}

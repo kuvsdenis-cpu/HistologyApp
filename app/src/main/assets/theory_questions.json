@@ -1,0 +1,3100 @@
+[
+  {
+    "id": "cytology_MULTI_CHOICE_0",
+    "sectionId": "cytology",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "Составляющие части ядра клетки",
+    "options": [
+      ": кариолемма",
+      ": кариоплазма",
+      ": хроматин",
+      ": ядрышко",
+      ": субъединица"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "cytology_MULTI_CHOICE_1",
+    "sectionId": "cytology",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "Три основные функции ядра клетки",
+    "options": [
+      ": хранение ДНК",
+      ": передача наследственной информации",
+      ": регулировка работы органелл клетки",
+      ":  транспортировка",
+      ":  рецепторная"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "cytology_SINGLE_CHOICE_2",
+    "sectionId": "cytology",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Из хроматина построены",
+    "options": [
+      ": хромосомы",
+      ": ядерный сок"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "cytology_MULTI_CHOICE_3",
+    "sectionId": "cytology",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "Группе органелл мембранного строения соответствуют",
+    "options": [
+      ": э.п.с.",
+      ": аппарат Гольджи",
+      ": лизосомы",
+      ": митохондрии",
+      ": центросома"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "cytology_MULTI_CHOICE_4",
+    "sectionId": "cytology",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "Перенос веществ в клетку осуществляется или поступлением молекул в виде",
+    "options": [
+      ": пиноцитоз",
+      ": фагоцитоз",
+      ": кариолизис"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "cytology_SINGLE_CHOICE_5",
+    "sectionId": "cytology",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Основная функция рибосом",
+    "options": [
+      ": синтез белка",
+      ":  синтез углеводов",
+      ":  синтез липидов",
+      ":  синтез ферментов",
+      ":  синтез гликокаликса"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "cytology_MULTI_CHOICE_6",
+    "sectionId": "cytology",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "Различают два вида эндоплазматической сети:",
+    "options": [
+      ": гранулярная",
+      ": агранулярная",
+      ": сетевидная"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "cytology_ORDER_7",
+    "sectionId": "cytology",
+    "type": "ORDERING",
+    "difficulty": "hard",
+    "question": "Последовательность изменений происходящих в ядре клетки в профазу митоза",
+    "options": [
+      "хромосомы спирализуются",
+      "увеличивается количество хроматина",
+      "ядрышки исчезают",
+      "кариолемма распадается на сегменты",
+      "хромосомы перемещаются на экватор клетки"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "cytology_SINGLE_CHOICE_8",
+    "sectionId": "cytology",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "hard",
+    "question": "В результате эндомитоза получаются клетки",
+    "options": [
+      ": многояднрные",
+      ": половые",
+      ": соматические",
+      ": тетраплоидные",
+      ": октоплоидные"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "cytology_MULTI_CHOICE_9",
+    "sectionId": "cytology",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Четыре положения клеточной теории",
+    "options": [
+      ": клетка – наименьшая единица живого организма",
+      ": клетки имеют общий принцип строения",
+      ": клетки размножаются путём деления исходной",
+      ": клеткам присущи все процессы жизнедеятельности целого организма",
+      ":  клетки не образуют систем"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "embryology_MULTI_CHOICE_10",
+    "sectionId": "embryology",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "Основные этапы эмбриогенеза",
+    "options": [
+      ": оплодотворение",
+      ": дробление",
+      ": гаструляция",
+      ": закладка осевых органов",
+      ": гаметогенез"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "embryology_MULTI_CHOICE_11",
+    "sectionId": "embryology",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "Зрелым половым клеткам соответствуют свойства",
+    "options": [
+      ": низкий уровень ассимиляции",
+      ": низкий уровень диссимиляции",
+      ": неспособность к делению",
+      ": содержание гаплоидного числа хромосом",
+      ": регенерация"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "embryology_MULTI_CHOICE_12",
+    "sectionId": "embryology",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Спермий выполняет функции",
+    "options": [
+      ": передача отцовских генов",
+      ": передача центриоли",
+      ": защитная",
+      ": трофическая",
+      ": рецепторная"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "embryology_ORDER_13",
+    "sectionId": "embryology",
+    "type": "ORDERING",
+    "difficulty": "medium",
+    "question": "Последовательность расположения оболочек яйцеклетки у млекопитающих",
+    "options": [
+      "оолемма",
+      "блестящая оболочка",
+      "лучистый венец",
+      "зернистая оболочка",
+      "третичная оболочка"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "embryology_MULTI_CHOICE_14",
+    "sectionId": "embryology",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Различают три вида яйцеклеток в зависимости от количества желтка в них",
+    "options": [
+      ": олиголецитальные",
+      ": мезолецитальные",
+      ": полилецитальные",
+      ":  изолецитальные",
+      ":  телолецитальные"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "embryology_MULTI_CHOICE_15",
+    "sectionId": "embryology",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Оплодотворение протекает в четыре фазы",
+    "options": [
+      ": сближение",
+      ": проникновение",
+      ": слияние ядер",
+      ": активация цитоплазмы",
+      ": формирование"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "embryology_MULTI_CHOICE_16",
+    "sectionId": "embryology",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "Четыре основных способа гаструляции",
+    "options": [
+      ": инвагинация",
+      ": эпиболия",
+      ": иммиграция",
+      ": деляминация",
+      ": срастание"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "embryology_MULTI_CHOICE_17",
+    "sectionId": "embryology",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "Три основные функции внезародышевых органов",
+    "options": [
+      ": защитная",
+      ": дыхательная",
+      ": трофическая",
+      ": двигательная",
+      ": проникающая"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "epithelial_tissues_SINGLE_CHOICE_18",
+    "sectionId": "epithelial_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Исторически сложившаяся система клеток и неклеточных структур, характеризующаяся общим строением, функцией и происхождением называется",
+    "options": [
+      ": ткань",
+      ": симпласт"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "epithelial_tissues_SINGLE_CHOICE_19",
+    "sectionId": "epithelial_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Процесс восстановления клеток называется",
+    "options": [
+      ": регенерация",
+      ": дифференциация",
+      ": адаптация",
+      ": дезинтеграция",
+      ": интеграция"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "epithelial_tissues_MULTI_CHOICE_20",
+    "sectionId": "epithelial_tissues",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "Эпителиальные ткани выполняют функции",
+    "options": [
+      ": покровную",
+      ": секреторную",
+      ": защитную",
+      ": трофическую",
+      ": опорную"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "epithelial_tissues_MULTI_CHOICE_21",
+    "sectionId": "epithelial_tissues",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "К многослойным эпителиям относятся",
+    "options": [
+      ": неороговевающий",
+      ": ороговевающий",
+      ": переходный",
+      ": кубический",
+      ": цилиндрический мерцательный"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "epithelial_tissues_SINGLE_CHOICE_22",
+    "sectionId": "epithelial_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Полюс эпителиальной клетки, обращенный к просвету, называется",
+    "options": [
+      ": апикальный",
+      ": дистальный"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "epithelial_tissues_MULTI_CHOICE_23",
+    "sectionId": "epithelial_tissues",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Неороговевающий многослойный плоский эпителий покрывает",
+    "options": [
+      ": поверхность роговицы",
+      ": ротовая полость",
+      ": влагалище",
+      ": пищевод",
+      ": трахея"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "epithelial_tissues_ORDER_24",
+    "sectionId": "epithelial_tissues",
+    "type": "ORDERING",
+    "difficulty": "hard",
+    "question": "Правильная последовательность слоев многослойного плоского ороговевающего эпителия от периферии",
+    "options": [
+      "роговой",
+      "блестящий",
+      "зернистый",
+      "шиповатый",
+      "базальный"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "epithelial_tissues_SINGLE_CHOICE_25",
+    "sectionId": "epithelial_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "В многослойном плоском ороговевающем эпителии меланоциты находятся в",
+    "options": [
+      ": базальном слое",
+      ": шиповатом слое",
+      ": роговом слое",
+      ": зернистом слое",
+      ": блестящем слое"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "epithelial_tissues_MULTI_CHOICE_26",
+    "sectionId": "epithelial_tissues",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Переходный эпителий покрывает внутреннюю поверхность",
+    "options": [
+      ": почечной лоханки",
+      ": мочеточников",
+      ": мочевого пузыря",
+      ": влагалища",
+      ": матки"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "epithelial_tissues_MULTI_CHOICE_27",
+    "sectionId": "epithelial_tissues",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "По форме концевых отделов экзокринные железы классифицируют на",
+    "options": [
+      ": трубчатые",
+      ": альвеолярные",
+      ": альвеолярно-трубчатые",
+      ": альвеолярно-складчатые",
+      ": складчатые"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "epithelial_tissues_SINGLE_CHOICE_28",
+    "sectionId": "epithelial_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "hard",
+    "question": "Восстановление эпителиальных клеток, утраченных по причине травмы и другой патологии, называется",
+    "options": [
+      ": репаративной регенерацией",
+      "; деструктивной регенерацией"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "epithelial_tissues_MULTI_CHOICE_29",
+    "sectionId": "epithelial_tissues",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Слоями неороговевающего многослойного эпителия являются",
+    "options": [
+      ": шиповатый",
+      ": базальный",
+      ": поверхностный",
+      ": зернистый",
+      ": блестящий"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "blood_MULTI_CHOICE_30",
+    "sectionId": "blood",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Функции крови",
+    "options": [
+      ": дыхательная",
+      ": трофическая",
+      ": защитная",
+      ": регуляторная",
+      ": разграничительная"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "blood_SINGLE_CHOICE_31",
+    "sectionId": "blood",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Выход гемоглобина из эритроцитов крови называется",
+    "options": [
+      ": гемолиз",
+      "; гемопоэз"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "blood_MULTI_CHOICE_32",
+    "sectionId": "blood",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "Кислыми красителями окрашивается зернистость следующих клеток",
+    "options": [
+      ": эозинофилов",
+      ": нейтрофилов юных",
+      ": нейтрофилов палочкоядерных",
+      ": нейтрофилов сегментоядерных",
+      ": базофилов"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "blood_SINGLE_CHOICE_33",
+    "sectionId": "blood",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Клетки крови, развивающиеся из костномозговых клеток в корковой части долек тимуса называются",
+    "options": [
+      ": Т-лимфоциты",
+      ": В -лимфоциты"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "blood_SINGLE_CHOICE_34",
+    "sectionId": "blood",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "hard",
+    "question": "Небольшие цитоплазматические фрагменты, отделившиеся от мегакариоцитов красного костного мозга называются",
+    "options": [
+      ": кровяные пластинки",
+      ": ретикулоциты"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "blood_MULTI_CHOICE_35",
+    "sectionId": "blood",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Лейкоциты, выполняющие функцию фагоцитоза",
+    "options": [
+      ": нейтрофилы",
+      ": моноциты",
+      ": эозинофилы",
+      ": базофилы",
+      ": ретикулоциты"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "blood_SINGLE_CHOICE_36",
+    "sectionId": "blood",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "В системе Т-лимфоцитов клетками, выполняющими угнетающую функцию, являются",
+    "options": [
+      ": Т-супрессоры",
+      ": Т-киллеры",
+      ": Т-хелперы",
+      ": Т-регрессоры",
+      ": Т-рецессоры"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "blood_MULTI_CHOICE_37",
+    "sectionId": "blood",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "Белки плазмы крови",
+    "options": [
+      ": альбумины",
+      ": -глобулины",
+      ": -глобулины",
+      ": фибриноген",
+      ": коллаген"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "blood_SINGLE_CHOICE_38",
+    "sectionId": "blood",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "hard",
+    "question": "Хромопротеид, содержащийся в эритроцитах, в небелковой части которого имеется двухвалентное железо называется",
+    "options": [
+      ": гемоглобин",
+      ": альбумин"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "blood_SINGLE_CHOICE_39",
+    "sectionId": "blood",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "hard",
+    "question": "Непосредственные предшественники зрелых эритроцитов называются",
+    "options": [
+      ": ретикулоциты",
+      ": эритробласт"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "blood_MULTI_CHOICE_40",
+    "sectionId": "blood",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "К зернистым лейкоцитам крови относятся",
+    "options": [
+      ": нейтрофилы",
+      ": эозинофилы",
+      ": базофилы",
+      ": моноциты",
+      ": лимфоциты"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "blood_SINGLE_CHOICE_41",
+    "sectionId": "blood",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Количество эритроцитов в крови КРС составляет",
+    "options": [
+      ": 5-7,5 млн./мкл",
+      ": 6-9 млн./мкл",
+      ": 7-12 млн./мкл",
+      ": 6-7,5 млн./мкл",
+      ": 6,5-8,5 млн./мкл"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "connective_tissues_MULTI_CHOICE_42",
+    "sectionId": "connective_tissues",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Функции соединительных тканей",
+    "options": [
+      ": механическая",
+      ": формообразующая",
+      ": двигательная",
+      ": секреторная",
+      ": сенсорная"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "connective_tissues_SINGLE_CHOICE_43",
+    "sectionId": "connective_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Соединительная ткань, для которой характерно преобладание межклеточного вещества над клетками называется",
+    "options": [
+      ": рыхлая соединительная ткань",
+      ": жировая ткань"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "connective_tissues_SINGLE_CHOICE_44",
+    "sectionId": "connective_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Клетки, создающие вещества, необходимые для построения волокон в рыхлой и плотной соединительной ткани называются",
+    "options": [
+      ": фибробласты",
+      ": гистиоциты"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "connective_tissues_SINGLE_CHOICE_45",
+    "sectionId": "connective_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Основные клетки, принимающие непосредственное участие в формировании межклеточных структур",
+    "options": [
+      ": фибробласты",
+      ": адвентициальные",
+      ": гистиоциты",
+      ": плазмоциты",
+      ": липоциты"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "connective_tissues_SINGLE_CHOICE_46",
+    "sectionId": "connective_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "К системе мононуклеарных фагоцитов относятся следующие клетки рыхлой соединительной ткани",
+    "options": [
+      ": гистиоциты",
+      ": фибробласты",
+      ": плазмоциты",
+      ": липоциты",
+      ": лаброциты"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "connective_tissues_SINGLE_CHOICE_47",
+    "sectionId": "connective_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Клетки рыхлой соединительной ткани, представляющие собой конечные стадии развития стимулированных антигеном В-лимфоцитов называются",
+    "options": [
+      ": плазмоциты",
+      ": гистиоциты",
+      ": липоциты",
+      ": фиброциты",
+      ": пигментоциты"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "connective_tissues_SINGLE_CHOICE_48",
+    "sectionId": "connective_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Механическую прочность рыхлой соединительной ткани обеспечивают структуры",
+    "options": [
+      ": коллагеновые волокна",
+      ": эластические волокна",
+      ": аморфное вещество",
+      ": гистиоциты",
+      ": фиброциты"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "connective_tissues_SINGLE_CHOICE_49",
+    "sectionId": "connective_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Плотная соединительная ткань делится на оформленную и неоформленную в зависимости от следующих особенностей строения",
+    "options": [
+      ": взаимное расположение волокон и их пучков",
+      ":  процентное соотношение  коллагеновых волокон и аморфного вещества",
+      ": процентное соотношение  клеточного состава к межклеточному веществу",
+      ": процентное соотношение  эластических и коллагеновых волокон",
+      ": процентное соотношение  эластических волокон и аморфного вещества"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "connective_tissues_MULTI_CHOICE_50",
+    "sectionId": "connective_tissues",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Плотная неоформленная соединительная ткань распространена в организме в составе",
+    "options": [
+      ": кожного покрова",
+      ": оболочек органов",
+      ": капсул органов",
+      ": сухожилий",
+      ": паренхимы органов"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "connective_tissues_SINGLE_CHOICE_51",
+    "sectionId": "connective_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "hard",
+    "question": "Каждое коллагеновое волокно плотной оформленной соединительной ткани является пучком следующего порядка",
+    "options": [
+      ": пучок I порядка",
+      ": пучок II порядка",
+      ": пучок III порядка",
+      ": пучок IV порядка",
+      ": пучок X порядка"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "connective_tissues_SINGLE_CHOICE_52",
+    "sectionId": "connective_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Ретикулярная ткань является разновидностью",
+    "options": [
+      ": соединительной ткани",
+      ": хрящевой ткани",
+      ": эпителиальной ткани",
+      ": мышечной ткани",
+      ": костной ткани"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "connective_tissues_SINGLE_CHOICE_53",
+    "sectionId": "connective_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "hard",
+    "question": "Ретикулярная ткань в организме находится",
+    "options": [
+      ": паренхима кроветворных органов",
+      ": печень",
+      ": легкие",
+      ": почки",
+      ": сердце"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "cartilage_SINGLE_CHOICE_54",
+    "sectionId": "cartilage",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Хондроциты – это клетки следующей ткани",
+    "options": [
+      ": хрящевой",
+      ": костной",
+      ": мышечной",
+      ": эпителиальной",
+      ": нервной"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "cartilage_SINGLE_CHOICE_55",
+    "sectionId": "cartilage",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "В основе классификации хрящевой ткани находится характеристика строения",
+    "options": [
+      ": межклеточного вещества",
+      ": хондроцитов",
+      ": хондробластов",
+      ": надхрящницы",
+      ": зоны молодого хряща"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "cartilage_SINGLE_CHOICE_56",
+    "sectionId": "cartilage",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Надхрящница состоит из",
+    "options": [
+      ": плотная соединительная ткань",
+      ": рыхлая неоформленная соединительная ткань",
+      ": грубоволокнистая костная ткань",
+      ": компактная пластинчатая костная ткань",
+      ": хрящевая ткань"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "cartilage_MULTI_CHOICE_57",
+    "sectionId": "cartilage",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Гиалиновый хрящ встречается в организме",
+    "options": [
+      ": покрывает суставные поверхности костей",
+      ": входит в состав грудины",
+      ": образует скелет воздухоносных путей",
+      ": образует межпозвоночные диски",
+      ": образует ушные раковины"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "cartilage_SINGLE_CHOICE_58",
+    "sectionId": "cartilage",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Клеточные территории хрящевой ткани можно обнаружить в",
+    "options": [
+      ": зоне зрелого хряща",
+      ": зоне молодого хряща",
+      ": надхрящнице",
+      ": все зоны хряща",
+      ": периферическая зона хряща"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "cartilage_SINGLE_CHOICE_59",
+    "sectionId": "cartilage",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "hard",
+    "question": "Базофилия клеточных территорий вокруг изогенных групп зоны зрелого хряща обусловлены высокой концентрацией вещества -",
+    "options": [
+      ": гликозаминогликаны",
+      ": гликопротеиды",
+      ": липиды",
+      ": неколлагеновый белок",
+      ": протеогликаны"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "cartilage_MULTI_CHOICE_60",
+    "sectionId": "cartilage",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Эластический хрящ в организме образует",
+    "options": [
+      ": скелет наружного уха",
+      ": клиновидный хрящ гортани",
+      ": рожковый хрящ гортани",
+      ":  связки",
+      ": межпозвоночные диски"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "cartilage_MULTI_CHOICE_61",
+    "sectionId": "cartilage",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "В состав межклеточного вещества эластической хрящевой ткани входит",
+    "options": [
+      ": аморфное вещество",
+      ": коллагеновые волокна",
+      ": эластические волокна",
+      ": хондроциты",
+      ": хондробласты"
+    ],
+    "correctAnswers": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "cartilage_MULTI_CHOICE_62",
+    "sectionId": "cartilage",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "Для эластического хряща характерны следующие структуры",
+    "options": [
+      ": надхрящница",
+      ": хондробласты",
+      ": хондроциты",
+      ": изогенные группы хрящевых клеток",
+      ": пучки параллельно ориентированных коллагеновых волокон"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "cartilage_MULTI_CHOICE_63",
+    "sectionId": "cartilage",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Волокнистый хрящ в организме локализуется",
+    "options": [
+      ": межпозвоночные диски",
+      ": круглая связка бедра",
+      ": симфиз лобковых костей",
+      ": клиновидный хрящ гортани",
+      ": скелет трахеи"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "cartilage_SINGLE_CHOICE_64",
+    "sectionId": "cartilage",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Межклеточное вещество содержит грубые пучки параллельно ориентированных коллагеновых волокон в следующих видах хряща",
+    "options": [
+      ": волокнистый хрящ",
+      ": гиалиновый хрящ",
+      ": эластический хрящ",
+      ": все виды хряща",
+      ": хрящ, формирующий скелет зародыша"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "bone_MULTI_CHOICE_65",
+    "sectionId": "bone",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Функциями остеогенных клеток является",
+    "options": [
+      ": размножение",
+      ": дифференцировка",
+      ": пополнение запаса остеобластов",
+      ": пополнение запаса остеокластов",
+      ": трофика"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "bone_MULTI_CHOICE_66",
+    "sectionId": "bone",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Функции остеобластов",
+    "options": [
+      ": продуцирование коллагена",
+      ": продуцирование элементов межклеточного вещества",
+      ": трофическая",
+      ": терморегуляция",
+      ": защитная"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "bone_SINGLE_CHOICE_67",
+    "sectionId": "bone",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Место расположения остеоцитов",
+    "options": [
+      ": лакуны",
+      ": костные канальцы",
+      ": гаверсов канал",
+      ": ямки",
+      ": лунки"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "bone_MULTI_CHOICE_68",
+    "sectionId": "bone",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "Составные части костной ткани",
+    "options": [
+      ": остеоциты",
+      ": коллагеновые волокна",
+      ": аморфное вещество",
+      ": остеокласты",
+      ": эластические волокна"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "bone_MULTI_CHOICE_69",
+    "sectionId": "bone",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Межклеточное вещество костной ткани включает в себя",
+    "options": [
+      ": аморфное вещество",
+      ": коллагеновое волокно",
+      ": эластическое волокно",
+      ": поперечнополосатое волокно",
+      ": гаверсов канал"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "bone_MULTI_CHOICE_70",
+    "sectionId": "bone",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "Классификация костной ткани",
+    "options": [
+      ": грубоволокнистая",
+      ": компактная пластинчатая",
+      ": пластинчатая губчатая",
+      ": трубчатая",
+      ": складчатая"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "bone_SINGLE_CHOICE_71",
+    "sectionId": "bone",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Количество слоев пластинчатой компактной костной ткани",
+    "options": [
+      ": 3",
+      ": 2",
+      ": 4",
+      ": 5",
+      ": 7"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "bone_MULTI_CHOICE_72",
+    "sectionId": "bone",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "Пластинчатая компактная костная ткань включает следующие слои",
+    "options": [
+      ": наружная общая система пластинок",
+      ": Гаверсова система пластин",
+      ": внутренняя общая система пластинок",
+      ": остеогенный слой",
+      ": внутренний остеогенный слой"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "bone_SINGLE_CHOICE_73",
+    "sectionId": "bone",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Система трубкообразных костных пластинок, окружающих канал с сосудами и нервами называется",
+    "options": [
+      ": остеон",
+      ": надхрящница"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "bone_SINGLE_CHOICE_74",
+    "sectionId": "bone",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Место расположения отростков остеоцитов",
+    "options": [
+      ": костные канальцы",
+      ": лакуны",
+      ": ячейки",
+      ": лунки",
+      ": ямки"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "muscle_tissues_SINGLE_CHOICE_75",
+    "sectionId": "muscle_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Сократительный аппарат миоцита располагается",
+    "options": [
+      ": по периферии",
+      ": в центре",
+      ": вокруг ядра",
+      ": повсеместно",
+      ": с левой стороны"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "muscle_tissues_SINGLE_CHOICE_76",
+    "sectionId": "muscle_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Энергетический резерв миоцита составляет",
+    "options": [
+      ": гликоген",
+      ": митохондрии",
+      ": рибосомы",
+      ": э.п.с.",
+      ": комплекс Гольджи"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "muscle_tissues_MULTI_CHOICE_77",
+    "sectionId": "muscle_tissues",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Гладкомышечный пласт можно обнаружить в следующих органах",
+    "options": [
+      ": мочевой пузырь",
+      ": мочеточники",
+      ": желудок",
+      ": печень",
+      ": селезенка"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "muscle_tissues_MULTI_CHOICE_78",
+    "sectionId": "muscle_tissues",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "Компонентами мышечного волокна являются",
+    "options": [
+      ": сарколемма",
+      ": саркоплазма",
+      ": миофибриллы",
+      ": ядра",
+      ": миоциты"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "muscle_tissues_SINGLE_CHOICE_79",
+    "sectionId": "muscle_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Светлые диски миофибриллы называют",
+    "options": [
+      ": изотропные",
+      ": анизотропные",
+      ": миозиновые",
+      ": поляризованные",
+      ": диски А"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "muscle_tissues_SINGLE_CHOICE_80",
+    "sectionId": "muscle_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Высокая метаболическая активность скелетного мышечного волокна наблюдается благодаря органелле",
+    "options": [
+      ": митохондрии",
+      ": рибосоме",
+      ": центросоме",
+      ": э.п.с.",
+      ": ядру"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "muscle_tissues_SINGLE_CHOICE_81",
+    "sectionId": "muscle_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "hard",
+    "question": "Органелла мышечного волокна, которой присуща специфическая функция накопления ионов кальция",
+    "options": [
+      ": незернистая э.п.с.",
+      ": зернистая э.п.с.",
+      ": аппарат Гольджи",
+      ": митохондрии",
+      ": лизосомы"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "muscle_tissues_MULTI_CHOICE_82",
+    "sectionId": "muscle_tissues",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Источником АТФ, необходимой для сокращения мышечного волокна, являются",
+    "options": [
+      ": глюкоза",
+      ": гликоген",
+      ": жирные кислоты",
+      ": белки",
+      ": пигменты"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "muscle_tissues_SINGLE_CHOICE_83",
+    "sectionId": "muscle_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Наружная оболочка, объединяющая несколько мышечных пучков в мышцу, называется",
+    "options": [
+      ": эпимизий",
+      ": перимизий",
+      ": эндомизий",
+      ": метамизий",
+      ": амфимизий"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "muscle_tissues_SINGLE_CHOICE_84",
+    "sectionId": "muscle_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Граница между соседними кардиомиоцитами называется",
+    "options": [
+      ": вставочный диск",
+      ": актиновый диск",
+      ": миозиновый диск",
+      ": изотропный диск",
+      ": анизотропный диск"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "muscle_tissues_SINGLE_CHOICE_85",
+    "sectionId": "muscle_tissues",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "hard",
+    "question": "Характерное свойство кардиомицитов рабочей сердечной ткани",
+    "options": [
+      ": отсутствие триад",
+      ": отсутствие миозиновых дисков",
+      ": отсутствие актиновых дисков",
+      ": отсутствие Z линий",
+      ": отсутствие М линий"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "nervous_tissue_MULTI_CHOICE_86",
+    "sectionId": "nervous_tissue",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "При развитии нервной ткани нервная пластинка в процессе развития дифференцируется в",
+    "options": [
+      ": нервная трубка",
+      ": нейральные гребни",
+      ": нейральные плакоды",
+      ": нервные волокна",
+      ": нейральные отростки"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "nervous_tissue_SINGLE_CHOICE_87",
+    "sectionId": "nervous_tissue",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Нейроны, которые генерируют нервный импульс и передают его на эфферентный нейроцит называются",
+    "options": [
+      ": афферентные",
+      ": эфферентные",
+      ": ассоциативные",
+      ": двигательные",
+      ": вставочные"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "nervous_tissue_SINGLE_CHOICE_88",
+    "sectionId": "nervous_tissue",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Нервные клетки, имеющие 3 и более отростков называются",
+    "options": [
+      ": мультиполярные",
+      ": псевдоуниполярные"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "nervous_tissue_SINGLE_CHOICE_89",
+    "sectionId": "nervous_tissue",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "В состав тигроида входят",
+    "options": [
+      ": гранулярная э.п.с.",
+      ": комплекс Гольджи",
+      ": митохондрии",
+      ": центросома",
+      ": агранулярная э.п.с."
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "nervous_tissue_SINGLE_CHOICE_90",
+    "sectionId": "nervous_tissue",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Клетки макроглии коротколучистые и длиннолучистые называются",
+    "options": [
+      ": астроциты",
+      ": олигодендроциты"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "nervous_tissue_SINGLE_CHOICE_91",
+    "sectionId": "nervous_tissue",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Леммоциты в составе безмиелинового нервного волокна расположены",
+    "options": [
+      ": плотно прилежат друг к другу",
+      ": разграничены друг от друга",
+      ": неплотно прилежат друг с другом",
+      ": пересекаются друг с другом",
+      ": имеют щелевидный контакт"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "nervous_tissue_SINGLE_CHOICE_92",
+    "sectionId": "nervous_tissue",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "hard",
+    "question": "Сдвоенная мембрана леммоцита, на которой подвешен осевой цилиндр безмиелинового нервного волокна называется",
+    "options": [
+      ": мезаксон",
+      ": ретикулоцит"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "nervous_tissue_SINGLE_CHOICE_93",
+    "sectionId": "nervous_tissue",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Оболочка миелинового нервного волокна образована клетками",
+    "options": [
+      ": леммоциты",
+      ": эпендимоциты",
+      ": ретикулоциты",
+      ": коротколучистые астроциты",
+      ": длиннолучистые астроциты"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "nervous_tissue_SINGLE_CHOICE_94",
+    "sectionId": "nervous_tissue",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "hard",
+    "question": "Внутренний слой оболочки миелинового нервного волокна называется",
+    "options": [
+      ": миелиновая оболочка",
+      ": без миелиновая оболочка"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "nervous_tissue_MULTI_CHOICE_95",
+    "sectionId": "nervous_tissue",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Моторная бляшка морфологически состоит из",
+    "options": [
+      ": нервный полюс",
+      ": мышечный полюс",
+      ": эпителиальный полюс",
+      ": ретикулярный полюс",
+      ": хрящевой полюс"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "nervous_system_SINGLE_CHOICE_96",
+    "sectionId": "nervous_system",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Основная ткань образующая органы нервной системы",
+    "options": [
+      ": нервная",
+      ": соединительная",
+      ": ретикулярная",
+      ": железистая",
+      ": жировая"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "nervous_system_MULTI_CHOICE_97",
+    "sectionId": "nervous_system",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Стромой спинного мозга являются",
+    "options": [
+      ": оболочки",
+      ": глиальные перегородки",
+      ": сосуды",
+      ": трабекулы",
+      ": выводные протоки"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "nervous_system_SINGLE_CHOICE_98",
+    "sectionId": "nervous_system",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Группы нервных клеток однородные по происхождению и функции образуют … серого вещества",
+    "options": [
+      ": ядра",
+      ": волокна"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "nervous_system_MULTI_CHOICE_99",
+    "sectionId": "nervous_system",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "Серое вещество спинного мозга состоит из трех видов клеток",
+    "options": [
+      ": корешковые",
+      ": внутренние",
+      ": пучковые",
+      ": ганглиозные",
+      ": грушевидные"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "nervous_system_MULTI_CHOICE_100",
+    "sectionId": "nervous_system",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "В дорсальных рогах серого вещества выделяют",
+    "options": [
+      ": губчатый слой",
+      ": желатинозное вещество",
+      ": собственное ядро",
+      ": ядро Кларка",
+      ": комиссуральное ядро"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "nervous_system_MULTI_CHOICE_101",
+    "sectionId": "nervous_system",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "В коре мозжечка три слоя",
+    "options": [
+      ": молекулярный",
+      ": ганглиозный",
+      ": зернистый",
+      ": пирамидальный"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "nervous_system_SINGLE_CHOICE_102",
+    "sectionId": "nervous_system",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Ганглиозный слой коры мозжечка состоит из  клеток",
+    "options": [
+      ": ганглиозных",
+      ": корзинчатых"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "nervous_system_MULTI_CHOICE_103",
+    "sectionId": "nervous_system",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Молекулярный слой коры мозжечка состоит из клеток … и …",
+    "options": [
+      ": корзинчатые",
+      ": звездчатые",
+      ": ганглиозные"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "nervous_system_MULTI_CHOICE_104",
+    "sectionId": "nervous_system",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "В зернистом слое коры мозжечка различают",
+    "options": [
+      ": клетки-зерна",
+      ": звездчатые клетки Гольджи",
+      ": клетки Пуркинье",
+      ": грушевидные",
+      ": корзинчатые"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "nervous_system_MULTI_CHOICE_105",
+    "sectionId": "nervous_system",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "В кору мозжечка поступает два вида афферентных волокон",
+    "options": [
+      ": моховидные",
+      ": лазающие",
+      ": бермановские",
+      ": мякотные",
+      ": безмякотные"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "nervous_system_MULTI_CHOICE_106",
+    "sectionId": "nervous_system",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Строма головного мозга состоит",
+    "options": [
+      ": прослойка",
+      ": оболочки",
+      ": сосуды",
+      ": выводные протоки",
+      ": опорные элементы"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "nervous_system_ORDER_107",
+    "sectionId": "nervous_system",
+    "type": "ORDERING",
+    "difficulty": "medium",
+    "question": "Последовательность расположения слоев серого вещества головного мозга начиная снаружи",
+    "options": [
+      "молекулярный",
+      "наружный зернистый",
+      "пирамидальный",
+      "внутренний зернистый",
+      "ганглиозный",
+      "слой полиморфных клеток"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "nervous_system_SINGLE_CHOICE_108",
+    "sectionId": "nervous_system",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "hard",
+    "question": "Самые крупные клетки коры головного мозга – это клетки Беца расположенные в",
+    "options": [
+      ": ганглиозный слой",
+      ": молекулярный слой",
+      ": наружный зернистый",
+      ": пирамидальный",
+      ": внутренний зернистый"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "sense_organs_MULTI_CHOICE_109",
+    "sectionId": "sense_organs",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "В состав наружной оболочки глаза входит … и …",
+    "options": [
+      ": роговица",
+      ": склера",
+      ": сетчатка"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "sense_organs_ORDER_110",
+    "sectionId": "sense_organs",
+    "type": "ORDERING",
+    "difficulty": "medium",
+    "question": "Правильная последовательность расположения слоев роговицы глаза",
+    "options": [
+      "передний эпителий",
+      "базальная мембрана",
+      "передняя пограничная мембрана",
+      "собственное вещество роговицы",
+      "задняя пограничная мембрана",
+      "задний эпителий роговицы"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "sense_organs_SINGLE_CHOICE_111",
+    "sectionId": "sense_organs",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Передний эпителий роговицы глаза образован тканью",
+    "options": [
+      ": многослойный плоский неороговевающий эпителий",
+      ": многослойный плоский ороговевающий эпителий",
+      ": переходный эпителий",
+      ": однослойный плоский эпителий",
+      ": однослойный цилиндрический эпителий"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "sense_organs_MULTI_CHOICE_112",
+    "sectionId": "sense_organs",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Собственное вещество роговицы включает в себя",
+    "options": [
+      ": соединительнотканные пластинки",
+      ": аморфное вещество",
+      ": уплощенные фибробласты",
+      ": гистиоциты",
+      ": моноциты"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "sense_organs_SINGLE_CHOICE_113",
+    "sectionId": "sense_organs",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "hard",
+    "question": "Склеру глаза образует ткань –",
+    "options": [
+      ": плотная соединительная",
+      ": рыхлая соединительная",
+      ": ретикулярная",
+      ": мышечная",
+      ": эпителиальная"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "sense_organs_MULTI_CHOICE_114",
+    "sectionId": "sense_organs",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "В основе радужки глаза находятся",
+    "options": [
+      ": миоциты",
+      ": пигментоциты",
+      ": сосудистые сплетения",
+      ": кардиомиоциты",
+      ": хондроциты"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "sense_organs_MULTI_CHOICE_115",
+    "sectionId": "sense_organs",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Сосудистая оболочка глаза имеет 4 слоя",
+    "options": [
+      ": надсосудистый",
+      ": сосудистый",
+      ": хориокапиллярный",
+      ": базальный",
+      ": пигментный"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "sense_organs_ORDER_116",
+    "sectionId": "sense_organs",
+    "type": "ORDERING",
+    "difficulty": "hard",
+    "question": "Правильная последовательность расположения слоев сетчатки",
+    "options": [
+      "пигментный слой",
+      "слой палочек и колбочек",
+      "наружная пограничная мембрана",
+      "наружный ядерный слой",
+      "наружный сетчатый",
+      "внутренний ядерный",
+      "внутренний сетчатый",
+      "ганглиозный слой",
+      "слой нервных волокон",
+      "внутренняя пограничная мембрана"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "sense_organs_MULTI_CHOICE_117",
+    "sectionId": "sense_organs",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "Палочки и колбочки сетчатки глаза имеют 4 участка",
+    "options": [
+      ": наружный сегмент",
+      ": перетяжка",
+      ": внутренний сегмент",
+      ": синаптическая область",
+      ": пограничная мембрана"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "sense_organs_SINGLE_CHOICE_118",
+    "sectionId": "sense_organs",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Йодопсин  в колбочках сетчатки глаза расположен в",
+    "options": [
+      ": наружный сегмент",
+      ": перетяжка",
+      ": внутренний сегмент",
+      ": синаптическая область",
+      ": пограничная мембрана"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "sense_organs_SINGLE_CHOICE_119",
+    "sectionId": "sense_organs",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Основу ушной раковины составляет хрящ",
+    "options": [
+      ": эластический",
+      ": волокнистый",
+      ": гиалиновый",
+      ": смешанный",
+      ": волокнисто-эластический"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "cardiovascular_SINGLE_CHOICE_120",
+    "sectionId": "cardiovascular",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Наружная оболочка артерий эластического типа состоит из ткани",
+    "options": [
+      "однослойный эпителий"
+    ],
+    "correctAnswers": []
+  },
+  {
+    "id": "cardiovascular_ORDER_121",
+    "sectionId": "cardiovascular",
+    "type": "ORDERING",
+    "difficulty": "medium",
+    "question": "Последовательность расположения элементов стенки кровеносных капилляров начиная от внутренней выстилки",
+    "options": [
+      "эндотелиальные клетки",
+      "базальная мембрана с перицитами",
+      "адвентициальные клетки",
+      "ретикулярные волокна",
+      "эндотелий",
+      "подэндотелиальный слой",
+      "пучки клеток гладкой мышечной ткани",
+      "волокнистая соединительная ткань"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "id": "hematopoietic_SINGLE_CHOICE_122",
+    "sectionId": "hematopoietic",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "К периферическим органам гемопоэза у млекопитающих относятся",
+    "options": [
+      ": эритробласты"
+    ],
+    "correctAnswers": []
+  },
+  {
+    "id": "skin_MULTI_CHOICE_123",
+    "sectionId": "skin",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Соответствие между эмбриональными зачатками и слоями кожи",
+    "options": [
+      ": многослойный плоский ороговевающий эпителий",
+      ": многослойный плоский неороговевающий эпителий",
+      ": переходный эпителий",
+      ": однослойный кубический эпителий",
+      ": однослойный плоский эпителий",
+      ": рыхлая неоформленная соединительная с большим содержанием липоцитов",
+      ": рыхлая неоформленная соединительная  с большим содержанием гистиоцитов",
+      ": плотная неоформленная соединительная ткань",
+      ": плотная оформленная соединительная ткань",
+      ": ретикулярная",
+      ": волосяная луковица",
+      ": волосяной мешочек",
+      ": волосяной фолликул",
+      ": корневое влагалище",
+      ": волосяная сумка",
+      ": корковое вещество",
+      ": мозговое вещество",
+      ": кутикула",
+      ": волосяная сумка",
+      ": корневое влагалище",
+      ": выводные протоки",
+      ": концевые секреторные отделы",
+      ": дольки",
+      ": кровеносные сосуды",
+      ": междольковые выводные протоки",
+      ": лактоциты",
+      ": лимфоциты",
+      ": лактоциты",
+      ": миоэпителиальные корзинчатые клетки",
+      ": тироциты",
+      ": эпендимоциты",
+      ": питуициты",
+      ": однослойный кубический эпителий",
+      ": переходный эпителий",
+      ": многослойный неороговевающий эпителий",
+      ": многослойный ороговевающий эпителий",
+      ": соединительная",
+      ": 4",
+      ": 3",
+      ": 2",
+      ": 5",
+      ": 7"
+    ],
+    "correctAnswers": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      21,
+      22,
+      25,
+      27,
+      28,
+      32,
+      37
+    ]
+  },
+  {
+    "id": "digestive_MULTI_CHOICE_124",
+    "sectionId": "digestive",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Наружная оболочка в шейной части пищевода, построенная из рыхлой соединительной ткани называется",
+    "options": [
+      ": адвентицией",
+      ": серозной оболочкой",
+      ": главные",
+      ": обкладочные",
+      ": слизистые",
+      ": эндокринные",
+      ": мезокринные",
+      ": многослойный ороговевающий",
+      ": многослойный неороговевающий",
+      ": однослойный кубический",
+      ": однослойный призматический",
+      ": переходный",
+      ": складки",
+      ": ворсинки",
+      ": крипты",
+      ": исчерченная каемка эпителиоцитов",
+      ": ямки",
+      ": все слои слизистой оболочки",
+      ": только подслизистая основа",
+      ": только мышечный и  эпителиальный слои",
+      ": только эпителиальный слой",
+      ": только мышечный слой",
+      ": основной пластинки",
+      ": мышечной пластинки",
+      ": подслизистой основы",
+      ": циркулярного слоя",
+      ": продолговатого слоя",
+      ": дуоденальные",
+      ": кишечные",
+      ": эпителиальный слой",
+      ": основная пластинка",
+      ": мышечная пластинка",
+      ": подслизистый слой",
+      ": циркулярный слой",
+      ": долька",
+      ": балка",
+      ": перегородка",
+      ": капсула",
+      ": вена"
+    ],
+    "correctAnswers": [
+      0,
+      2,
+      3,
+      4,
+      7,
+      8,
+      12,
+      13,
+      14,
+      15,
+      17,
+      22,
+      27,
+      29,
+      30,
+      31,
+      32,
+      34
+    ]
+  },
+  {
+    "id": "respiratory_MULTI_CHOICE_125",
+    "sectionId": "respiratory",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "По строению органы воздухопроводящего отдела дыхательной системы – это  органы",
+    "options": [
+      ": слоистые",
+      ": трубчатые",
+      ": паренхиматозные"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "respiratory_MULTI_CHOICE_126",
+    "sectionId": "respiratory",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "Периферический отдел обонятельного анализатора состоит из трех видов клеток",
+    "options": [
+      ": рецепторные",
+      ": поддерживающие",
+      ": базальные",
+      ": бокаловидные",
+      ": кератиноциты"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "respiratory_MULTI_CHOICE_127",
+    "sectionId": "respiratory",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "В строении стенки трахеи нет следующих оболочек",
+    "options": [
+      ": серозная",
+      ": перикард",
+      ": слизистая",
+      ": волокнисто-хрящевая",
+      ": адвентиция"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "respiratory_MULTI_CHOICE_128",
+    "sectionId": "respiratory",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "В состав паренхимы легких входят",
+    "options": [
+      ": ацинус",
+      ": бронхиальное дерево",
+      ": фолликулы",
+      ": секреторный отдел",
+      ": сосуды"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "respiratory_SINGLE_CHOICE_129",
+    "sectionId": "respiratory",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Структурной единицей респираторного отдела легких является",
+    "options": [
+      ": ацинус",
+      ": синцитий"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "respiratory_ORDER_130",
+    "sectionId": "respiratory",
+    "type": "ORDERING",
+    "difficulty": "hard",
+    "question": "Правильная последовательность ветвления бронхиального дерева легких",
+    "options": [
+      "главный бронх",
+      "крупный бронх",
+      "средний бронх",
+      "мелкий бронх",
+      "респираторная бронхиола",
+      "альвеолярный ход",
+      "альвеолярный мешок",
+      "альвеола"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "id": "respiratory_SINGLE_CHOICE_131",
+    "sectionId": "respiratory",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "hard",
+    "question": "Стенка альвеолы легкого внутри выстлана тонким слоем",
+    "options": [
+      ": сурфактанта",
+      ": эпителиоцитами"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "respiratory_SINGLE_CHOICE_132",
+    "sectionId": "respiratory",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Газообмен в легких осуществляется через",
+    "options": [
+      ": аэрогематический барьер",
+      ": фильтрационный барьер",
+      ": гематотимусный барьер",
+      ": гематоплацентарный барьер",
+      ": гематоэнцефалический барьер"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "respiratory_ORDER_133",
+    "sectionId": "respiratory",
+    "type": "ORDERING",
+    "difficulty": "hard",
+    "question": "Правильная последовательность составляющих аэрогематического барьера в легких",
+    "options": [
+      "респираторные альвеолоциты",
+      "базальная мембрана",
+      "межальвеолярная строма",
+      "базальная мембрана капилляра",
+      "эндотелий"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "respiratory_MULTI_CHOICE_134",
+    "sectionId": "respiratory",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Стенка воздухоносных мешков у птиц состоит из",
+    "options": [
+      ": соединительной ткани",
+      ": однослойный кубический эпителий",
+      ": серозная оболочка",
+      ": адвентиция",
+      ": костная ткань"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "urinary_MULTI_CHOICE_135",
+    "sectionId": "urinary",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Четыре вида клеток образующих почечное тельце нефрона",
+    "options": [
+      ": подоциты",
+      ": мезангиальные",
+      ":  эндотелиоциты",
+      ": плоские эпителиоциты",
+      ": глиоциты"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "urinary_MULTI_CHOICE_136",
+    "sectionId": "urinary",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "Морфология подоцитов, выстилающих капсулу нефрона почки",
+    "options": [
+      ": отростчатая клетка",
+      ": развита гранулярная э.п.с.",
+      ": развит комплекс Гольджи",
+      ": зернистость",
+      ": нет ядра"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "urinary_MULTI_CHOICE_137",
+    "sectionId": "urinary",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "Фильтрационный барьер нефрона почки состоит",
+    "options": [
+      ": слой подоцитов",
+      ": базальная мембрана",
+      ": эндотелиальная выстилка",
+      ": интима",
+      ": слизистая"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "urinary_MULTI_CHOICE_138",
+    "sectionId": "urinary",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Эпителиоцит проксимального отдела нефрона в своем строении имеет",
+    "options": [
+      ": микроворсинки",
+      ": митохондрии",
+      ": базальная исчерченность",
+      ": вакуоли и лизосомы",
+      ": миофибриллы"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "urinary_MULTI_CHOICE_139",
+    "sectionId": "urinary",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Функции петли нефрона почки",
+    "options": [
+      ": всасывание воды",
+      ": всасывание электролитов",
+      ": всасывание белка",
+      ": всасывание углеводов",
+      ": подкисление мочи"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "urinary_SINGLE_CHOICE_140",
+    "sectionId": "urinary",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Юкстагломерулярный комплекс нефрона почки находится",
+    "options": [
+      ": между приносящей и выносящей артерией",
+      ": мочевой полюс",
+      ": мозговое вещество",
+      ": корковое вещество",
+      ": мозговой луч"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "urinary_MULTI_CHOICE_141",
+    "sectionId": "urinary",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Слизистая оболочка мочеточника имеет слои",
+    "options": [
+      ": эпителиальный",
+      ": собственный",
+      ": подслизистый",
+      ": мышечный",
+      ": подсерозный"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "urinary_MULTI_CHOICE_142",
+    "sectionId": "urinary",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Слизистая оболочка мочевого пузыря имеет слои",
+    "options": [
+      ": эпителиальный",
+      ": собственный",
+      ": подслизистый",
+      ": мышечный",
+      ": подсерозный"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "urinary_SINGLE_CHOICE_143",
+    "sectionId": "urinary",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Мышечная оболочка органов мочеотводящих путей состоит из",
+    "options": [
+      ": миоцитов",
+      ": мышечных волокон",
+      ": симпласта",
+      ": кардиомицитов",
+      ": миобластов"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "urinary_SINGLE_CHOICE_144",
+    "sectionId": "urinary",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "hard",
+    "question": "Отличием в строении мочеточников птиц является наличие",
+    "options": [
+      ": многорядный мерцательный эпителий",
+      ": многослойный ороговевающий эпителий",
+      ": однослойный кубический эпителий",
+      ": лимфоидная ткань",
+      ": железистый эпителий"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "male_reproductive_MULTI_CHOICE_145",
+    "sectionId": "male_reproductive",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Элементы стромы семенника состоят из ткани",
+    "options": [
+      ": соединительная",
+      ": рыхлая соединительная",
+      ": жировая"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "male_reproductive_MULTI_CHOICE_146",
+    "sectionId": "male_reproductive",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "Стенка извитого канальца состоит из",
+    "options": [
+      ": соединительнотканная оболочка",
+      ": базальная мембрана",
+      ": сперматогенный эпителий",
+      ": однослойный призматический эпителий",
+      ": интерстициальная ткань"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "male_reproductive_MULTI_CHOICE_147",
+    "sectionId": "male_reproductive",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Морфологические признаки клеток Сертоли в извитых канальцах семенника",
+    "options": [
+      ": вытянутая форма",
+      ": ядро – треугольное",
+      ": развита агранулярная э.п.с.",
+      ": много рибосом",
+      ": отростчатая форма"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "male_reproductive_SINGLE_CHOICE_148",
+    "sectionId": "male_reproductive",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Интерстициальные клетки семенника лежат",
+    "options": [
+      ": между канальцами",
+      ": внутри канальцев",
+      ": в септах",
+      ": в средостении",
+      ": в дольках"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "male_reproductive_MULTI_CHOICE_149",
+    "sectionId": "male_reproductive",
+    "type": "MULTI_CHOICE",
+    "difficulty": "medium",
+    "question": "Стенка выносящего извитого канальца придатка семенника состоит из",
+    "options": [
+      ": однослойный эпителий",
+      ": базальная мембрана",
+      ": соединительнотканная оболочка",
+      ": миоциты",
+      ": хрящевые островки"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "male_reproductive_MULTI_CHOICE_150",
+    "sectionId": "male_reproductive",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "Стенка семявыносящего протока состоит",
+    "options": [
+      ": слизистая",
+      ": мышечная",
+      ": серозная",
+      ": строма",
+      ": паренхима"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "male_reproductive_MULTI_CHOICE_151",
+    "sectionId": "male_reproductive",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "В слизистой оболочке семявыносящего протока выделяют",
+    "options": [
+      ": эпителиальный слой",
+      ": собственный слой",
+      ": мышечный слой",
+      ": подслизистый слой",
+      ": подсерозный слой"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "male_reproductive_MULTI_CHOICE_152",
+    "sectionId": "male_reproductive",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "Слизистая оболочка мочеиспускательного канала имеет слои",
+    "options": [
+      ": эпителиальный",
+      ": собственный",
+      ": сосудистый",
+      ": железистый",
+      ": мышечный"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "male_reproductive_SINGLE_CHOICE_153",
+    "sectionId": "male_reproductive",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Внутри пещеристого тела полового члена выстлано клетками",
+    "options": [
+      ": эндотелий",
+      ": мезотелий",
+      ": слизистая",
+      ": интима",
+      ": медиа"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "male_reproductive_SINGLE_CHOICE_154",
+    "sectionId": "male_reproductive",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Интерстициальные клетки семенника иначе называются",
+    "options": [
+      ": клетки Лейдига",
+      ": клетки Сертоли",
+      ": клетки Гольджи",
+      ": клетки Пуркинье",
+      ": клетки Беца"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "male_reproductive_SINGLE_CHOICE_155",
+    "sectionId": "male_reproductive",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Клетки Лейдига вырабатывают гормон",
+    "options": [
+      ": тестостерон",
+      ": окситоцин",
+      ": вазопрессин",
+      ": прогестерон",
+      ": эстроген"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "female_reproductive_ORDER_156",
+    "sectionId": "female_reproductive",
+    "type": "ORDERING",
+    "difficulty": "medium",
+    "question": "Последовательность роста фолликулов",
+    "options": [
+      "примордиальный",
+      "первичный",
+      "вторичный",
+      "третичный"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "female_reproductive_MULTI_CHOICE_157",
+    "sectionId": "female_reproductive",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "Примордиальный фолликул яичника состоит",
+    "options": [
+      ": плоские фолликулярные клетки",
+      ": базальная мембрана",
+      ": соединительнотканная капсула",
+      ": сосуды",
+      ": выводные протоки"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "female_reproductive_SINGLE_CHOICE_158",
+    "sectionId": "female_reproductive",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Яйцеклетка в примордиальном фолликуле яичника называется",
+    "options": [
+      ": овогония",
+      ": овоцит I порядка",
+      ": овоцит II порядка",
+      ": редукционное тельце",
+      ": овобласт"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "female_reproductive_SINGLE_CHOICE_159",
+    "sectionId": "female_reproductive",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Первичный фолликул яичника внутри выстлан",
+    "options": [
+      ": кубический эпителий",
+      ": цилиндрический эпителий",
+      ": многорядный реснитчатый эпителий",
+      ": плоский эпителий",
+      ": переходный эпителий"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "female_reproductive_SINGLE_CHOICE_160",
+    "sectionId": "female_reproductive",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Вторичный фолликул яичника внутри выстлан",
+    "options": [
+      ": цилиндрический эпителий",
+      ": плоский эпителий",
+      ": кубический эпителий",
+      ": многослойный эпителий",
+      ": многорядный реснитчатый эпителий"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "female_reproductive_MULTI_CHOICE_161",
+    "sectionId": "female_reproductive",
+    "type": "MULTI_CHOICE",
+    "difficulty": "hard",
+    "question": "Стенка третичного фолликула яичника состоит",
+    "options": [
+      ": соединительнотканная тека",
+      ": базальная мембрана",
+      ": сосудистый слой",
+      ": многослойный эпителий",
+      ": фолликулярная жидкость"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "female_reproductive_SINGLE_CHOICE_162",
+    "sectionId": "female_reproductive",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "В граафовом пузыре яйцеклетка находится",
+    "options": [
+      ": яйценосный холмик (бугорок)",
+      ": полость",
+      ": соединительнотканная тека",
+      ": вегетативный полюс",
+      ": апикальный полюс"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "female_reproductive_SINGLE_CHOICE_163",
+    "sectionId": "female_reproductive",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Фолликулярные клетки зернистого слоя фолликула вырабатывают",
+    "options": [
+      ": эстроген",
+      ": фоликулостимулирующий"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "female_reproductive_SINGLE_CHOICE_164",
+    "sectionId": "female_reproductive",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "Разрыв стенки зрелого фолликула и выход яйцеклетки из яичника называется",
+    "options": [
+      ": овуляция",
+      ": оплодотворение"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "female_reproductive_SINGLE_CHOICE_165",
+    "sectionId": "female_reproductive",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "Желтое тело – это временная эндокринная железа яичника, вырабатывающая гормон",
+    "options": [
+      ": прогестерон",
+      ": эстроген"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "female_reproductive_MULTI_CHOICE_166",
+    "sectionId": "female_reproductive",
+    "type": "MULTI_CHOICE",
+    "difficulty": "easy",
+    "question": "Прогестерон – это гормон яичника, под действием которого изменяется",
+    "options": [
+      ": слизистая матки",
+      ": угнетается рост фолликулов",
+      ": развиваются спермии",
+      ": сокращается миометрий",
+      ": наступает овуляция"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "female_reproductive_SINGLE_CHOICE_167",
+    "sectionId": "female_reproductive",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "easy",
+    "question": "На месте лопнувшего фолликула яичника развивается",
+    "options": [
+      ": желтое тело",
+      ": атретическое тело",
+      ": белое тело",
+      ": беременность",
+      ": плод"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "female_reproductive_SINGLE_CHOICE_168",
+    "sectionId": "female_reproductive",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "medium",
+    "question": "В яичнике гормон прогестерон продуцируют клетки",
+    "options": [
+      ": лютеиновые",
+      ": эстрогеновые",
+      ": фолликулярные",
+      ": гландулоциты",
+      ": эндокриноциты"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  }
+]
