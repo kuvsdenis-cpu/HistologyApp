@@ -14,7 +14,7 @@ class AuthManager(private val context: Context) {
 
     companion object {
         // ===== ИСПРАВЛЕНО: совпадает с манифестом =====
-        private const val CLIENT_ID = "your_client_id_here"   // замените на свой
+        private const val CLIENT_ID = "2d9d34716d6f41b9951a7e8188cb09e1"   // замените на свой
         private const val REDIRECT_URI = "histojourney://auth"
         private const val AUTH_URL = "https://oauth.yandex.ru/authorize"
         private const val TOKEN_URL = "https://oauth.yandex.ru/token"

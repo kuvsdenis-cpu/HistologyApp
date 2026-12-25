@@ -15,6 +15,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.material3.windowsizeclass.WindowWidthSizeClass
@@ -109,14 +110,28 @@ fun MainScreen(navController: NavController) {
                         color = MaterialTheme.colorScheme.primary,
                         fontWeight = FontWeight.Bold
                     )
-                    IconButton(
-                        onClick = { navController.navigate(Screen.Search.route) },
-                        modifier = Modifier.clickWithFeedback { }
+                    Row(
+                        horizontalArrangement = Arrangement.spacedBy(4.dp),
+                        verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Icon(
-                            Icons.Default.Search,
-                            contentDescription = stringResource(R.string.search_description)
-                        )
+                        IconButton(
+                            onClick = { navController.navigate(Screen.Search.route) },
+                            modifier = Modifier.clickWithFeedback { }
+                        ) {
+                            Icon(
+                                Icons.Default.Search,
+                                contentDescription = stringResource(R.string.search_description)
+                            )
+                        }
+                        IconButton(
+                            onClick = { navController.navigate(Screen.Settings.route) },
+                            modifier = Modifier.clickWithFeedback { }
+                        ) {
+                            Icon(
+                                Icons.Default.Settings,
+                                contentDescription = stringResource(R.string.main_button_settings)
+                            )
+                        }
                     }
                 }
             }
@@ -339,11 +354,6 @@ fun MainScreen(navController: NavController) {
                                     text = stringResource(R.string.main_button_certificates),
                                     route = Screen.CertificatesList.route,
                                     color = Color(0xFF00BCD4)
-                                ),
-                                MainButtonData(
-                                    text = stringResource(R.string.main_button_settings),
-                                    route = Screen.Settings.route,
-                                    color = Color(0xFF795548)
                                 )
                             ),
                             onButtonClick = { navController.navigate(it.route) }
