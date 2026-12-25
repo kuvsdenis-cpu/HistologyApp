@@ -18,6 +18,8 @@ import com.vet.histology.manager.ComponentShopManager
 import com.vet.histology.manager.DailyQuestManager
 import com.vet.histology.manager.GameNotificationHelper
 import com.vet.histology.manager.PetManager
+import com.vet.histology.manager.AchievementManager
+import com.vet.histology.manager.GameStatsManager
 import com.vet.histology.manager.WisdomManager
 import com.vet.histology.sync.DataSyncClient
 import com.vet.histology.sync.SyncManager
@@ -59,6 +61,8 @@ class VetApplication : Application() {
         // ===== ИГРОВЫЕ МЕНЕДЖЕРЫ =====
         @SuppressLint("StaticFieldLeak")
         lateinit var petManager: PetManager
+        lateinit var achievementManager: AchievementManager
+        lateinit var gameStatsManager: GameStatsManager
             private set
 
         @SuppressLint("StaticFieldLeak")
@@ -98,7 +102,9 @@ class VetApplication : Application() {
         certificateRepository = CertificateRepository(this, prefs)
 
         // Инициализация игровых менеджеров
-        petManager = PetManager(this, gamePrefs)
+        petManager = PetManager(this, GamePreferences(this))
+        achievementManager = AchievementManager(this)
+        gameStatsManager = GameStatsManager(this)
         wisdomManager = WisdomManager(this, gamePrefs)
         dailyQuestManager = DailyQuestManager(this, gamePrefs, petManager)
         gameNotificationHelper = GameNotificationHelper(this)

@@ -1,7 +1,22 @@
 {
   "version": 1,
   "seasons": [
-    { "id": "s1", "title": "Тайны старой лаборатории", "chapters": ["prologue", "chapter_01"], "status": "released" },
-    { "id": "s2", "title": "Орден Тканей", "chapters": [], "status": "upcoming" }
+    {
+      "id": "s1",
+      "title": "Тайны старой лаборатории",
+      "chapters": [
+        "prologue",
+        "chapter_01",
+        "chapter_02",
+        "chapter_03"
+      ],
+      "status": "released"
+    },
+    {
+      "id": "s2",
+      "title": "Орден Тканей",
+      "chapters": [],
+      "status": "upcoming"
+    }
   ]
 }

@@ -49,6 +49,14 @@ sealed class Screen(val route: String) {
     }
     object ColloquiumHistory : Screen("colloquium_history")
     object About : Screen("about")
+    // 🎮 МИНИ-ИГРЫ HistoPet
+    object MicroQuiz : Screen("micro_quiz")
+    object PairsGame : Screen("pairs_game")
+    object SequenceGame : Screen("sequence_game")
+    object ColoringGame : Screen("coloring_game")
+    object RunnerGame : Screen("runner_game")
+    object JigsawPuzzle : Screen("jigsaw_puzzle")
+    object Support : Screen("support")
     object Profile : Screen("profile")
     object ConceptMap : Screen("concept_map")
     object Glossary : Screen("glossary")

@@ -1,9 +1,11 @@
 package com.vet.histology.ui.screens
 
+import android.content.ActivityNotFoundException
+import android.content.Intent
+import android.net.Uri
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.*
@@ -44,6 +46,9 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlin.time.Duration.Companion.milliseconds
 
+private const val DONATION_URL =
+    "https://yoomoney.ru/quickpay/fundraise/button?billNumber=1MACPA651PD.261221&"
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun MainScreen(navController: NavController) {
@@ -54,6 +59,7 @@ fun MainScreen(navController: NavController) {
     val isLoading by atlasRepository.isLoading.collectAsState()
     val loadError by atlasRepository.loadError.collectAsState()
     val widthClass = LocalWindowWidthSizeClass.current
+
     var viewedCount by remember { mutableIntStateOf(0) }
     var totalCount by remember { mutableIntStateOf(0) }
     val coroutineScope = rememberCoroutineScope()
@@ -65,17 +71,20 @@ fun MainScreen(navController: NavController) {
             progressVisible = true
         }
     }
+
     LaunchedEffect(Unit) {
         if (atlasRepository.sections.value.isEmpty() && loadError == null) {
             atlasRepository.loadDataAsync()
         }
     }
+
     LaunchedEffect(Unit) {
         prefs.progress.getViewedSlidesFlow().collect { viewed ->
             viewedCount = viewed.size
             totalCount = atlasRepository.getAllSlides().size
         }
     }
+
     LaunchedEffect(Unit) {
         totalCount = atlasRepository.getAllSlides().size
     }
@@ -193,6 +202,72 @@ fun MainScreen(navController: NavController) {
                             }
                             Spacer(modifier = Modifier.height(Dimensions.paddingMedium))
                         }
+
+                        // 💜 КНОПКА ПОДДЕРЖКИ (нативная, открывает ЮMoney в браузере)
+                        Card(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .animateContentSize(animationSpec = Animations.defaultTween),
+                            elevation = CardDefaults.cardElevation(4.dp),
+                            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+                            shape = RoundedCornerShape(16.dp)
+                        ) {
+                            Column(
+                                modifier = Modifier
+                                    .padding(Dimensions.paddingExtraLarge)
+                                    .fillMaxWidth(),
+                                horizontalAlignment = Alignment.CenterHorizontally
+                            ) {
+                                Row(
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.spacedBy(12.dp)
+                                ) {
+                                    Icon(
+                                        Icons.Outlined.Favorite,
+                                        contentDescription = null,
+                                        tint = Color(0xFF9C27B0),
+                                        modifier = Modifier.size(32.dp)
+                                    )
+                                    Column(Modifier.weight(1f)) {
+                                        Text(
+                                            "Поддержать проект",
+                                            style = MaterialTheme.typography.titleMedium,
+                                            fontWeight = FontWeight.Bold,
+                                            color = MaterialTheme.colorScheme.onSurface
+                                        )
+                                        Text(
+                                            "Помогите развивать приложение",
+                                            style = MaterialTheme.typography.bodySmall,
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                                        )
+                                    }
+                                }
+                                Spacer(modifier = Modifier.height(12.dp))
+                                Button(
+                                    onClick = {
+                                        try {
+                                            context.startActivity(
+                                                Intent(Intent.ACTION_VIEW, Uri.parse(DONATION_URL))
+                                            )
+                                        } catch (_: ActivityNotFoundException) {
+                                            // Браузер не найден — молча игнорируем
+                                        }
+                                    },
+                                    colors = ButtonDefaults.buttonColors(
+                                        containerColor = Color(0xFF9C27B0),
+                                        contentColor = Color.White
+                                    ),
+                                    shape = RoundedCornerShape(12.dp),
+                                    modifier = Modifier.fillMaxWidth()
+                                ) {
+                                    Icon(Icons.Outlined.Favorite, contentDescription = null)
+                                    Spacer(Modifier.width(8.dp))
+                                    Text("Поддержать", fontWeight = FontWeight.Bold)
+                                }
+                            }
+                        }
+                        Spacer(modifier = Modifier.height(Dimensions.paddingMedium))
+
                         MainSection(
                             title = stringResource(R.string.main_section_training),
                             buttons = listOf(
@@ -224,6 +299,7 @@ fun MainScreen(navController: NavController) {
                             ),
                             onButtonClick = { navController.navigate(it.route) }
                         )
+
                         MainSection(
                             title = stringResource(R.string.main_section_testing),
                             buttons = listOf(
@@ -245,6 +321,7 @@ fun MainScreen(navController: NavController) {
                             ),
                             onButtonClick = { navController.navigate(it.route) }
                         )
+
                         MainSection(
                             title = stringResource(R.string.main_section_progress),
                             buttons = listOf(
@@ -271,7 +348,7 @@ fun MainScreen(navController: NavController) {
                             ),
                             onButtonClick = { navController.navigate(it.route) }
                         )
-                        // ===== 🧬 HISTOPET - ИГРОВОЙ МОДУЛЬ =====
+
                         MainSection(
                             title = "🧬 HistoPet",
                             buttons = listOf(
@@ -281,7 +358,6 @@ fun MainScreen(navController: NavController) {
                                     route = Screen.Pet.route,
                                     color = Color(0xFF9C27B0)
                                 ),
-                                // 🔤 НОВОЕ: кнопка филвордов на главном экране
                                 MainButtonData(
                                     text = "🔤 Филворды",
                                     route = Screen.Filword.route,
@@ -292,9 +368,40 @@ fun MainScreen(navController: NavController) {
                                     route = Screen.Quest.route,
                                     color = Color(0xFF673AB7)
                                 ),
+                                MainButtonData(
+                                    text = "🎯 Микро-тест",
+                                    route = Screen.MicroQuiz.route,
+                                    color = Color(0xFFE91E63)
+                                ),
+                                MainButtonData(
+                                    text = "🃏 Пары",
+                                    route = Screen.PairsGame.route,
+                                    color = Color(0xFF00BCD4)
+                                ),
+                                MainButtonData(
+                                    text = "🧩 Гисто-пазл",
+                                    route = Screen.SequenceGame.route,
+                                    color = Color(0xFFFF5722)
+                                ),
+                                MainButtonData(
+                                    text = "🎨 Раскраска",
+                                    route = Screen.ColoringGame.route,
+                                    color = Color(0xFFAB47BC)
+                                ),
+                                MainButtonData(
+                                    text = "🏃 Раннер",
+                                    route = Screen.RunnerGame.route,
+                                    color = Color(0xFF26A69A)
+                                ),
+                                MainButtonData(
+                                    text = "🧩 Классический пазл",
+                                    route = Screen.JigsawPuzzle.route,
+                                    color = Color(0xFF8E24AA)
+                                )
                             ),
                             onButtonClick = { navController.navigate(it.route) }
                         )
+
                         Spacer(modifier = Modifier.height(16.dp))
                     }
                 }

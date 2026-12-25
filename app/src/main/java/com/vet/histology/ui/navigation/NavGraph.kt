@@ -24,6 +24,15 @@ import com.vet.histology.ui.screens.settings.PetSettingsScreen
 import com.vet.histology.ui.screens.stats.PetStatisticsScreen
 import com.vet.histology.ui.screens.filword.FilwordScreen
 import com.vet.histology.ui.screens.lectures.LecturesListScreen
+import com.vet.histology.ui.screens.games.MicroQuizScreen
+import com.vet.histology.ui.screens.games.PairsGameScreen
+import com.vet.histology.ui.screens.games.SequenceGameScreen
+import com.vet.histology.ui.screens.games.ColoringScreen
+import com.vet.histology.ui.screens.games.RunnerScreen
+import com.vet.histology.ui.screens.games.JigsawPuzzleScreen
+import com.vet.histology.ui.screens.support.SupportScreen
+import com.vet.histology.ui.screens.achievements.AchievementsScreen
+import com.vet.histology.ui.screens.achievements.StatisticsScreen
 import com.vet.histology.ui.screens.lectures.LectureDetailScreen
 import com.vet.histology.quest.ui.QuestMenuScreen
 import com.vet.histology.quest.ui.QuestCharacterScreen
@@ -194,6 +203,14 @@ fun NavGraph(
         composable(route = Screen.Filword.route) { FilwordScreen(navController = navController) }
         // 📚 ЛЕКЦИИ
         composable(route = Screen.LecturesList.route) { LecturesListScreen(navController) }
+        // 🎮 МИНИ-ИГРЫ
+        composable(route = Screen.MicroQuiz.route) { MicroQuizScreen(navController) }
+        composable(route = Screen.PairsGame.route) { PairsGameScreen(navController) }
+        composable(route = Screen.SequenceGame.route) { SequenceGameScreen(navController) }
+        composable(route = Screen.ColoringGame.route) { ColoringScreen(navController) }
+        composable(route = Screen.RunnerGame.route) { RunnerScreen(navController) }
+        composable(route = Screen.JigsawPuzzle.route) { JigsawPuzzleScreen(navController) }
+        composable(route = Screen.Support.route) { SupportScreen(navController) }
         composable(
             route = Screen.LectureDetail.route,
             arguments = listOf(navArgument("lectureId") { type = NavType.StringType })
