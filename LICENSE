@@ -1,19 +1,18 @@
-Copyright (c) 2026 Denis. Все права защищены.
 
-Данное программное обеспечение и связанные с ним файлы (далее "Программное обеспечение") 
-являются проприетарной собственностью автора.
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
 
-ЗАПРЕЩАЕТСЯ:
-- Копирование, модификация, слияние, публикация, распространение, сублицензирование 
-  и/или продажа копий Программного обеспечения
-- Декомпиляция, дизассемблирование или обратная разработка
-- Использование в коммерческих целях без письменного разрешения автора
-- Удаление или изменение уведомлений об авторских правах
+   Copyright 2024 Denis Kuvshinov
 
-РАЗРЕШАЕТСЯ:
-- Просмотр исходного кода в образовательных целях
-- Использование в личных некоммерческих целях
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
 
-Программное обеспечение предоставляется "КАК ЕСТЬ", без каких-либо гарантий.
+       http://www.apache.org/licenses/LICENSE-2.0
 
-Для получения коммерческой лицензии свяжитесь с автором.
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
