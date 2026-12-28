@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-feature android:name="android.hardware.sensor.gyroscope" android:required="false"/>
+    <uses-feature android:glEsVersion="0x00020000" android:required="true"/>
+    <application>
+        <activity android:name=".RunnerActivity" android:exported="false"
+                  android:screenOrientation="landscape"/>
+    </application>
+</manifest>
