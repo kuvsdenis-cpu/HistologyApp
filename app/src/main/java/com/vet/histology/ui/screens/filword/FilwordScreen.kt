@@ -51,6 +51,7 @@ import androidx.navigation.NavController
 import com.vet.histology.VetApplication
 import com.vet.histology.ui.viewmodel.FilwordViewModel
 import com.vet.histology.utils.FilwordPuzzle
+import com.vet.histology.data.repository.CloudContentRepository
 
 private val GREEN = Color(0xFF4CAF50)
 private val GOLD = Color(0xFFFFD700)
@@ -71,7 +72,7 @@ fun FilwordScreen(navController: NavController) {
         val json = try {
             context.assets.open("glossary.json").bufferedReader().use { it.readText() }
         } catch (_: Exception) {
-            context.assets.open("glossary.dat").bufferedReader().use { it.readText() }
+            com.vet.histology.data.repository.CloudContentRepository.localFile(context, "glossary.dat")?.readText() ?: context.assets.open("glossary.dat").bufferedReader().use { it.readText() }
         }
         vm.start(json, diff)
     }

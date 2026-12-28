@@ -11,6 +11,7 @@ import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import org.json.JSONObject
+import com.vet.histology.data.repository.CloudContentRepository
 
 data class CombineResult(
     val success: Boolean,
@@ -232,7 +233,7 @@ class PetManager(
 
     private fun loadRecipesFromAssets(): List<CraftRecipe> {
         return try {
-            val json = context.assets.open("craft_recipes.dat").bufferedReader().use { it.readText() }
+            val json = com.vet.histology.data.repository.CloudContentRepository.localFile(context, "craft_recipes.dat")?.readText() ?: context.assets.open("craft_recipes.dat").bufferedReader().use { it.readText() }
             val arr = JSONObject(json).getJSONArray("recipes")
             (0 until arr.length()).map { i ->
                 val o = arr.getJSONObject(i)

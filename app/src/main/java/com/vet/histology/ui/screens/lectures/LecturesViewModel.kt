@@ -4,6 +4,7 @@ import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.vet.histology.VetApplication
+import com.vet.histology.data.repository.CloudContentRepository
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -53,11 +54,17 @@ class LecturesViewModel(app: Application) : AndroidViewModel(app) {
     private fun loadMeta() {
         viewModelScope.launch {
             try {
-                val json = getApplication<Application>().assets
-                    .open("content/lectures/lectures_meta.json")
-                    .bufferedReader()
-                    .readText()
-                val obj = JSONObject(json)
+                // ИСПРАВЛЕНО: сначала проверяем локальную папку files/content/
+                val metaFile = CloudContentRepository.localFile(getApplication(), "content/lectures/lectures_meta.json")
+                
+                val jsonText = if (metaFile != null) {
+                    metaFile.readText()
+                } else {
+                    // Fallback на assets, если файл еще не скачан
+                    com.vet.histology.data.repository.CloudContentRepository.localFile(getApplication(), "content/lectures/lectures_meta.json")?.readText() ?: getApplication<Application>().assets.open("content/lectures/lectures_meta.json").bufferedReader().readText()
+                }
+                
+                val obj = JSONObject(jsonText)
                 val sectionsArr = obj.getJSONArray("sections")
                 val result = mutableListOf<LectureSection>()
                 
@@ -91,14 +98,20 @@ class LecturesViewModel(app: Application) : AndroidViewModel(app) {
         }
     }
     
-    private fun loadLectureJson(id: String): JSONObject? {
+    private suspend fun loadLectureJson(id: String): JSONObject? {
         return try {
-            val json = getApplication<Application>().assets
-                .open("content/lectures/$id.json")
-                .bufferedReader()
-                .readText()
-            JSONObject(json)
+            // ИСПРАВЛЕНО: сначала проверяем локальную папку files/content/
+            val lectureFile = CloudContentRepository.localFile(getApplication(), "content/lectures/$id.json")
+            
+            val jsonText = if (lectureFile != null) {
+                lectureFile.readText()
+            } else {
+                // Fallback на assets
+                com.vet.histology.data.repository.CloudContentRepository.localFile(getApplication(), "content/lectures/$id.json")?.readText() ?: getApplication<Application>().assets.open("content/lectures/$id.json").bufferedReader().readText()
+            }
+            JSONObject(jsonText)
         } catch (e: Exception) {
+            android.util.Log.e("LecturesVM", "Ошибка загрузки лекции $id", e)
             null
         }
     }

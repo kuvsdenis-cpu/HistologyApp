@@ -8,6 +8,7 @@ import com.vet.histology.quest.model.QuestNode
 import com.vet.histology.quest.model.QuestRequirement
 import org.json.JSONArray
 import org.json.JSONObject
+import com.vet.histology.data.repository.CloudContentRepository
 
 class QuestRepository(private val context: Context) {
 
@@ -16,7 +17,7 @@ class QuestRepository(private val context: Context) {
     fun loadChapter(id: String): QuestChapter? {
         cache[id]?.let { return it }
         val raw = try {
-            context.assets.open("content/quest/$id.json").bufferedReader().use { it.readText() }
+            com.vet.histology.data.repository.CloudContentRepository.localFile(context, "content/quest/$id.json")?.readText() ?: context.assets.open("content/quest/$id.json").bufferedReader().use { it.readText() }
         } catch (_: Exception) { null } ?: return null
         val chapter = parseChapter(raw) ?: return null
         cache[id] = chapter
@@ -24,7 +25,7 @@ class QuestRepository(private val context: Context) {
     }
 
     fun chapterOrder(): List<String> = try {
-        val raw = context.assets.open("content/quest/quest_meta.json")
+        val raw = com.vet.histology.data.repository.CloudContentRepository.localFile(context, "content/quest/quest_meta.json")?.readText() ?: context.assets.open("content/quest/quest_meta.json")
             .bufferedReader().use { it.readText() }
         val obj = JSONObject(raw)
         val seasons = obj.getJSONArray("seasons")

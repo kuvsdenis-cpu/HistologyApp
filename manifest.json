@@ -1,816 +1,816 @@
 {
-  "version": 630681,
-  "updatedAt": "2026-12-28T00:00:00Z",
-  "files": [
-    {
-      "path": "images/adipose_tissue.jpg",
-      "sizeBytes": 234578,
-      "version": 6963916
-    },
-    {
-      "path": "images/adrenal_gland.jpg",
-      "sizeBytes": 575095,
-      "version": 8985349
-    },
-    {
-      "path": "images/alveolar_gland.jpg",
-      "sizeBytes": 129984,
-      "version": 5229269
-    },
-    {
-      "path": "images/amitosis.jpg",
-      "sizeBytes": 15500,
-      "version": 7272255
-    },
-    {
-      "path": "images/amniotic_fold.jpg",
-      "sizeBytes": 62843,
-      "version": 9754358
-    },
-    {
-      "path": "images/arterioles_venules_capillaries.jpg",
-      "sizeBytes": 488594,
-      "version": 7648720
-    },
-    {
-      "path": "images/blood_frog.jpg",
-      "sizeBytes": 38709,
-      "version": 2194123
-    },
-    {
-      "path": "images/blood_mammal.jpg",
-      "sizeBytes": 350592,
-      "version": 4749270
-    },
-    {
-      "path": "images/bone_cells.jpg",
-      "sizeBytes": 11950,
-      "version": 8420229
-    },
-    {
-      "path": "images/bone_marrow_smear.jpg",
-      "sizeBytes": 56653,
-      "version": 6736396
-    },
-    {
-      "path": "images/cat_ovum.jpg",
-      "sizeBytes": 126471,
-      "version": 3859503
-    },
-    {
-      "path": "images/centrosome.jpg",
-      "sizeBytes": 48165,
-      "version": 4221802
-    },
-    {
-      "path": "images/cerebellum.jpg",
-      "sizeBytes": 509246,
-      "version": 367561
-    },
-    {
-      "path": "images/certificate_template.pdf",
-      "sizeBytes": 65388,
-      "version": 5740235
-    },
-    {
-      "path": "images/chorionic_villus.jpg",
-      "sizeBytes": 116273,
-      "version": 2408418
-    },
-    {
-      "path": "images/ciliated_epithelium.jpg",
-      "sizeBytes": 242392,
-      "version": 1289888
-    },
-    {
-      "path": "images/cleavage_ascaris.jpg",
-      "sizeBytes": 140667,
-      "version": 3394894
-    },
-    {
-      "path": "images/cleavage_bird.jpg",
-      "sizeBytes": 490243,
-      "version": 6718359
-    },
-    {
-      "path": "images/compact_bone.jpg",
-      "sizeBytes": 590816,
-      "version": 1868334
-    },
-    {
-      "path": "images/dense_connective.jpg",
-      "sizeBytes": 373638,
-      "version": 3561097
-    },
-    {
-      "path": "images/dense_connective_1.jpg",
-      "sizeBytes": 408595,
-      "version": 8191682
-    },
-    {
-      "path": "images/duodenum.jpg",
-      "sizeBytes": 30965,
-      "version": 3332955
-    },
-    {
-      "path": "images/elastic_cartilage.jpg",
-      "sizeBytes": 545008,
-      "version": 100763
-    },
-    {
-      "path": "images/epididymis.jpg",
-      "sizeBytes": 540928,
-      "version": 8777584
-    },
-    {
-      "path": "images/esophagus.jpg",
-      "sizeBytes": 650010,
-      "version": 2875454
-    },
-    {
-      "path": "images/femoral_vein.jpg",
-      "sizeBytes": 552874,
-      "version": 5393944
-    },
-    {
-      "path": "images/fibrous_cartilage.jpg",
-      "sizeBytes": 92220,
-      "version": 6061775
-    },
-    {
-      "path": "images/foliate_papillae.jpg",
-      "sizeBytes": 40862,
-      "version": 889551
-    },
-    {
-      "path": "images/fundus_stomach.jpg",
-      "sizeBytes": 441260,
-      "version": 5696162
-    },
-    {
-      "path": "images/gastrulation_amphioxus.jpg",
-      "sizeBytes": 37970,
-      "version": 1467006
-    },
-    {
-      "path": "images/gastrulation_bird.jpg",
-      "sizeBytes": 16809,
-      "version": 5830670
-    },
-    {
-      "path": "images/glycogen.jpg",
-      "sizeBytes": 150750,
-      "version": 7110172
-    },
-    {
-      "path": "images/golgi.jpg",
-      "sizeBytes": 96256,
-      "version": 4864817
-    },
-    {
-      "path": "images/heart_muscle.jpg",
-      "sizeBytes": 580752,
-      "version": 7434313
-    },
-    {
-      "path": "images/hyaline_cartilage.jpg",
-      "sizeBytes": 485232,
-      "version": 7697068
-    },
-    {
-      "path": "images/kidney.jpg",
-      "sizeBytes": 675720,
-      "version": 80490
-    },
-    {
-      "path": "images/large_intestine.jpg",
-      "sizeBytes": 82769,
-      "version": 9315221
-    },
-    {
-      "path": "images/liver_cell.jpg",
-      "sizeBytes": 3966070,
-      "version": 7737823
-    },
-    {
-      "path": "images/loose_connective.jpg",
-      "sizeBytes": 166166,
-      "version": 5407741
-    },
-    {
-      "path": "images/loose_connective_1.jpg",
-      "sizeBytes": 1168548,
-      "version": 8590779
-    },
-    {
-      "path": "images/loose_connective_fat.jpg",
-      "sizeBytes": 208765,
-      "version": 6828081
-    },
-    {
-      "path": "images/loose_connective_fat_1.jpg",
-      "sizeBytes": 72119,
-      "version": 1345174
-    },
-    {
-      "path": "images/lung.jpg",
-      "sizeBytes": 479708,
-      "version": 2254715
-    },
-    {
-      "path": "images/lymph_node.jpg",
-      "sizeBytes": 652979,
-      "version": 3410986
-    },
-    {
-      "path": "images/mammary_gland.jpg",
-      "sizeBytes": 523563,
-      "version": 590559
-    },
-    {
-      "path": "images/membranes_bird.jpg",
-      "sizeBytes": 35984,
-      "version": 9413334
-    },
-    {
-      "path": "images/mesenchyme_chick.jpg",
-      "sizeBytes": 732324,
-      "version": 2830504
-    },
-    {
-      "path": "images/Microsoft Word Document.pdf",
-      "sizeBytes": 218616,
-      "version": 1515018
-    },
-    {
-      "path": "images/mitochondria.jpg",
-      "sizeBytes": 76472,
-      "version": 2906232
-    },
-    {
-      "path": "images/mitosis_animal.jpg",
-      "sizeBytes": 167718,
-      "version": 8478250
-    },
-    {
-      "path": "images/mitosis_plant.jpg",
-      "sizeBytes": 71217,
-      "version": 9751363
-    },
-    {
-      "path": "images/muscle_fiber.jpg",
-      "sizeBytes": 430215,
-      "version": 2400142
-    },
-    {
-      "path": "images/muscular_artery.jpg",
-      "sizeBytes": 573173,
-      "version": 1898070
-    },
-    {
-      "path": "images/myelinated_fibers.jpg",
-      "sizeBytes": 62159,
-      "version": 6843399
-    },
-    {
-      "path": "images/nerve_cells.jpg",
-      "sizeBytes": 155545,
-      "version": 9375873
-    },
-    {
-      "path": "images/nerve_cross_section.jpg",
-      "sizeBytes": 61616,
-      "version": 8415191
-    },
-    {
-      "path": "images/organ_of_corti.jpg",
-      "sizeBytes": 421238,
-      "version": 1342642
-    },
-    {
-      "path": "images/ovary.jpg",
-      "sizeBytes": 577201,
-      "version": 5646774
-    },
-    {
-      "path": "images/palatine_tonsil.jpg",
-      "sizeBytes": 256509,
-      "version": 4056789
-    },
-    {
-      "path": "images/pancreas.jpg",
-      "sizeBytes": 621381,
-      "version": 3367371
-    },
-    {
-      "path": "images/pig_liver.jpg",
-      "sizeBytes": 513997,
-      "version": 3294701
-    },
-    {
-      "path": "images/pituitary_gland.jpg",
-      "sizeBytes": 714001,
-      "version": 2451940
-    },
-    {
-      "path": "images/posterior_eye.jpg",
-      "sizeBytes": 415623,
-      "version": 1076147
-    },
-    {
-      "path": "images/primitive_streak.jpg",
-      "sizeBytes": 44495,
-      "version": 9295031
-    },
-    {
-      "path": "images/purkinje_fibers.jpg",
-      "sizeBytes": 463177,
-      "version": 2581276
-    },
-    {
-      "path": "images/pyloric_stomach.jpg",
-      "sizeBytes": 30115,
-      "version": 1850803
-    },
-    {
-      "path": "images/quest/c1_alcove.webp",
-      "sizeBytes": 712233,
-      "version": 6722170
-    },
-    {
-      "path": "images/quest/c1_case.webp",
-      "sizeBytes": 727540,
-      "version": 8675725
-    },
-    {
-      "path": "images/quest/c1_door.webp",
-      "sizeBytes": 771174,
-      "version": 1725137
-    },
-    {
-      "path": "images/quest/c1_evening.webp",
-      "sizeBytes": 345031,
-      "version": 2940693
-    },
-    {
-      "path": "images/quest/c1_hall.webp",
-      "sizeBytes": 617043,
-      "version": 8460115
-    },
-    {
-      "path": "images/quest/c1_micro.webp",
-      "sizeBytes": 794766,
-      "version": 4695312
-    },
-    {
-      "path": "images/quest/c1_shadow.webp",
-      "sizeBytes": 600410,
-      "version": 3306590
-    },
-    {
-      "path": "images/quest/c1_slide7.webp",
-      "sizeBytes": 581662,
-      "version": 9895443
-    },
-    {
-      "path": "images/quest/c2_alcove.webp",
-      "sizeBytes": 698573,
-      "version": 4059812
-    },
-    {
-      "path": "images/quest/c2_case.webp",
-      "sizeBytes": 683030,
-      "version": 1137479
-    },
-    {
-      "path": "images/quest/c2_door.webp",
-      "sizeBytes": 790455,
-      "version": 6314732
-    },
-    {
-      "path": "images/quest/c2_evening.webp",
-      "sizeBytes": 480597,
-      "version": 9072936
-    },
-    {
-      "path": "images/quest/c2_formula.webp",
-      "sizeBytes": 802647,
-      "version": 2579295
-    },
-    {
-      "path": "images/quest/c2_hall.webp",
-      "sizeBytes": 640078,
-      "version": 1606957
-    },
-    {
-      "path": "images/quest/c2_micro.webp",
-      "sizeBytes": 768894,
-      "version": 4172897
-    },
-    {
-      "path": "images/quest/c2_shadow.webp",
-      "sizeBytes": 595440,
-      "version": 1969351
-    },
-    {
-      "path": "images/quest/c2_slide.webp",
-      "sizeBytes": 579951,
-      "version": 2072482
-    },
-    {
-      "path": "images/quest/c3_alcove.webp",
-      "sizeBytes": 571252,
-      "version": 7362543
-    },
-    {
-      "path": "images/quest/c3_case.webp",
-      "sizeBytes": 645780,
-      "version": 3500913
-    },
-    {
-      "path": "images/quest/c3_door.webp",
-      "sizeBytes": 776509,
-      "version": 4526922
-    },
-    {
-      "path": "images/quest/c3_evening.webp",
-      "sizeBytes": 675645,
-      "version": 2658217
-    },
-    {
-      "path": "images/quest/c3_hall.webp",
-      "sizeBytes": 778906,
-      "version": 3779933
-    },
-    {
-      "path": "images/quest/c3_micro.webp",
-      "sizeBytes": 853821,
-      "version": 3140154
-    },
-    {
-      "path": "images/quest/c3_skeleton.webp",
-      "sizeBytes": 354385,
-      "version": 1077968
-    },
-    {
-      "path": "images/quest/c3_slide.webp",
-      "sizeBytes": 611621,
-      "version": 6231919
-    },
-    {
-      "path": "images/quest/p_lena.webp",
-      "sizeBytes": 693250,
-      "version": 8161967
-    },
-    {
-      "path": "images/quest/p_stepanych.webp",
-      "sizeBytes": 7020857,
-      "version": 5580242
-    },
-    {
-      "path": "images/quest/p_vlasov.webp",
-      "sizeBytes": 614723,
-      "version": 956215
-    },
-    {
-      "path": "images/quest/p_zimina.webp",
-      "sizeBytes": 551884,
-      "version": 1016602
-    },
-    {
-      "path": "images/quest/s01_letter.webp",
-      "sizeBytes": 6621475,
-      "version": 6694340
-    },
-    {
-      "path": "images/quest/s02_facade.webp",
-      "sizeBytes": 7411941,
-      "version": 6475340
-    },
-    {
-      "path": "images/quest/s03_yard.webp",
-      "sizeBytes": 8518779,
-      "version": 1070300
-    },
-    {
-      "path": "images/quest/s04_dean.webp",
-      "sizeBytes": 6379968,
-      "version": 7985017
-    },
-    {
-      "path": "images/quest/s05_door.webp",
-      "sizeBytes": 6406831,
-      "version": 9441591
-    },
-    {
-      "path": "images/quest/s06_window.webp",
-      "sizeBytes": 6934697,
-      "version": 9408976
-    },
-    {
-      "path": "images/quest/s07_study.webp",
-      "sizeBytes": 7145536,
-      "version": 3641568
-    },
-    {
-      "path": "images/quest/s08_safe_open.webp",
-      "sizeBytes": 6835323,
-      "version": 750863
-    },
-    {
-      "path": "images/quest/s09_tile.webp",
-      "sizeBytes": 7419070,
-      "version": 1074135
-    },
-    {
-      "path": "images/quest/s10_library.webp",
-      "sizeBytes": 485634,
-      "version": 195219
-    },
-    {
-      "path": "images/quest/s11_night_window.webp",
-      "sizeBytes": 578421,
-      "version": 1345366
-    },
-    {
-      "path": "images/reticular_tissue.jpg",
-      "sizeBytes": 381773,
-      "version": 9370376
-    },
-    {
-      "path": "images/skin_hair.jpg",
-      "sizeBytes": 323476,
-      "version": 5084574
-    },
-    {
-      "path": "images/small_intestine.jpg",
-      "sizeBytes": 66562,
-      "version": 4064735
-    },
-    {
-      "path": "images/smooth_muscle.jpg",
-      "sizeBytes": 395476,
-      "version": 2744863
-    },
-    {
-      "path": "images/somites_notochord.jpg",
-      "sizeBytes": 27623,
-      "version": 8013877
-    },
-    {
-      "path": "images/sperm.jpg",
-      "sizeBytes": 18899,
-      "version": 6410844
-    },
-    {
-      "path": "images/spinal_cord.jpg",
-      "sizeBytes": 41042,
-      "version": 1562930
-    },
-    {
-      "path": "images/spinal_ganglion_dog.jpg",
-      "sizeBytes": 546107,
-      "version": 15966
-    },
-    {
-      "path": "images/spleen.jpg",
-      "sizeBytes": 507614,
-      "version": 5376270
-    },
-    {
-      "path": "images/stratified_squamous.jpg",
-      "sizeBytes": 401054,
-      "version": 3616527
-    },
-    {
-      "path": "images/striated_muscle.jpg",
-      "sizeBytes": 27582,
-      "version": 6915616
-    },
-    {
-      "path": "images/sublingual_gland.jpg",
-      "sizeBytes": 679786,
-      "version": 3194777
-    },
-    {
-      "path": "images/testis.jpg",
-      "sizeBytes": 495713,
-      "version": 9742464
-    },
-    {
-      "path": "images/thymus.jpg",
-      "sizeBytes": 676852,
-      "version": 9366420
-    },
-    {
-      "path": "images/thyroid_gland.jpg",
-      "sizeBytes": 466337,
-      "version": 8533181
-    },
-    {
-      "path": "images/tigroid.jpg",
-      "sizeBytes": 1873216,
-      "version": 8412843
-    },
-    {
-      "path": "images/tongue.jpg",
-      "sizeBytes": 345897,
-      "version": 1564944
-    },
-    {
-      "path": "images/tooth_development_1.jpg",
-      "sizeBytes": 34444,
-      "version": 6325977
-    },
-    {
-      "path": "images/tooth_development_2.jpg",
-      "sizeBytes": 38511,
-      "version": 2376708
-    },
-    {
-      "path": "images/trachea.jpg",
-      "sizeBytes": 257787,
-      "version": 5547124
-    },
-    {
-      "path": "images/transitional_epithelium.jpg",
-      "sizeBytes": 579407,
-      "version": 8265146
-    },
-    {
-      "path": "images/unmyelinated_fibers.jpg",
-      "sizeBytes": 69396,
-      "version": 6212028
-    },
-    {
-      "path": "images/ureter.jpg",
-      "sizeBytes": 521971,
-      "version": 14406
-    },
-    {
-      "path": "images/urinary_bladder.jpg",
-      "sizeBytes": 676170,
-      "version": 4797901
-    },
-    {
-      "path": "images/uterus.jpg",
-      "sizeBytes": 539443,
-      "version": 6470045
-    },
-    {
-      "path": "images/мелкий бронх.png",
-      "sizeBytes": 521400,
-      "version": 4087170
-    },
-    {
-      "path": "images/средний бронх.png",
-      "sizeBytes": 401241,
-      "version": 5588331
-    },
-    {
-      "path": "content/lectures/lecture_01.json",
-      "sizeBytes": 26498,
-      "version": 8072069
-    },
-    {
-      "path": "content/lectures/lecture_02.json",
-      "sizeBytes": 23681,
-      "version": 6428780
-    },
-    {
-      "path": "content/lectures/lecture_03.json",
-      "sizeBytes": 25673,
-      "version": 1207653
-    },
-    {
-      "path": "content/lectures/lecture_04.json",
-      "sizeBytes": 22913,
-      "version": 911086
-    },
-    {
-      "path": "content/lectures/lecture_05.json",
-      "sizeBytes": 25437,
-      "version": 5291185
-    },
-    {
-      "path": "content/lectures/lecture_06.json",
-      "sizeBytes": 24343,
-      "version": 6645362
-    },
-    {
-      "path": "content/lectures/lecture_07.json",
-      "sizeBytes": 23292,
-      "version": 8937375
-    },
-    {
-      "path": "content/lectures/lecture_08.json",
-      "sizeBytes": 24763,
-      "version": 9036431
-    },
-    {
-      "path": "content/lectures/lecture_09.json",
-      "sizeBytes": 24716,
-      "version": 3491823
-    },
-    {
-      "path": "content/lectures/lecture_10.json",
-      "sizeBytes": 22615,
-      "version": 3756033
-    },
-    {
-      "path": "content/lectures/lecture_11.json",
-      "sizeBytes": 24629,
-      "version": 8562257
-    },
-    {
-      "path": "content/lectures/lecture_12.json",
-      "sizeBytes": 22362,
-      "version": 5277217
-    },
-    {
-      "path": "content/lectures/lecture_13.json",
-      "sizeBytes": 22374,
-      "version": 4226662
-    },
-    {
-      "path": "content/lectures/lecture_14.json",
-      "sizeBytes": 23344,
-      "version": 7614760
-    },
-    {
-      "path": "content/lectures/lectures_meta.json",
-      "sizeBytes": 911,
-      "version": 9245
-    },
-    {
-      "path": "content/quest/chapter_01.json",
-      "sizeBytes": 29942,
-      "version": 7016403
-    },
-    {
-      "path": "content/quest/chapter_02.json",
-      "sizeBytes": 28092,
-      "version": 7895348
-    },
-    {
-      "path": "content/quest/chapter_03.json",
-      "sizeBytes": 22686,
-      "version": 3485164
-    },
-    {
-      "path": "content/quest/prologue.json",
-      "sizeBytes": 17606,
-      "version": 6261763
-    },
-    {
-      "path": "content/quest/quest_meta.json",
-      "sizeBytes": 417,
-      "version": 9207978
-    },
-    {
-      "path": "content/quest/quest_meta.json.pre_ch23.bak",
-      "sizeBytes": 280,
-      "version": 7466876
-    },
-    {
-      "path": "histology_data.dat",
-      "sizeBytes": 39162,
-      "version": 4575840
-    },
-    {
-      "path": "descriptions.dat",
-      "sizeBytes": 251773,
-      "version": 5237960
-    },
-    {
-      "path": "theory_questions.json",
-      "sizeBytes": 95749,
-      "version": 3170714
-    },
-    {
-      "path": "test_questions.json",
-      "sizeBytes": 10381,
-      "version": 2919423
-    },
-    {
-      "path": "colloquium_questions.json",
-      "sizeBytes": 2814,
-      "version": 3690259
-    },
-    {
-      "path": "glossary.dat",
-      "sizeBytes": 95628,
-      "version": 4927079
-    },
-    {
-      "path": "craft_recipes.dat",
-      "sizeBytes": 36300,
-      "version": 7794938
-    },
-    {
-      "path": "pet_facts.dat",
-      "sizeBytes": 2280,
-      "version": 8858698
-    }
-  ]
+ "version": 630681,
+ "updatedAt": "2026-12-28T00:00:00Z",
+ "files": [
+  {
+   "path": "images/adipose_tissue.jpg",
+   "sizeBytes": 234578,
+   "version": 6963916
+  },
+  {
+   "path": "images/adrenal_gland.jpg",
+   "sizeBytes": 575095,
+   "version": 8985349
+  },
+  {
+   "path": "images/alveolar_gland.jpg",
+   "sizeBytes": 129984,
+   "version": 5229269
+  },
+  {
+   "path": "images/amitosis.jpg",
+   "sizeBytes": 15500,
+   "version": 7272255
+  },
+  {
+   "path": "images/amniotic_fold.jpg",
+   "sizeBytes": 62843,
+   "version": 9754358
+  },
+  {
+   "path": "images/arterioles_venules_capillaries.jpg",
+   "sizeBytes": 488594,
+   "version": 7648720
+  },
+  {
+   "path": "images/blood_frog.jpg",
+   "sizeBytes": 38709,
+   "version": 2194123
+  },
+  {
+   "path": "images/blood_mammal.jpg",
+   "sizeBytes": 350592,
+   "version": 4749270
+  },
+  {
+   "path": "images/bone_cells.jpg",
+   "sizeBytes": 11950,
+   "version": 8420229
+  },
+  {
+   "path": "images/bone_marrow_smear.jpg",
+   "sizeBytes": 56653,
+   "version": 6736396
+  },
+  {
+   "path": "images/cat_ovum.jpg",
+   "sizeBytes": 126471,
+   "version": 3859503
+  },
+  {
+   "path": "images/centrosome.jpg",
+   "sizeBytes": 48165,
+   "version": 4221802
+  },
+  {
+   "path": "images/cerebellum.jpg",
+   "sizeBytes": 509246,
+   "version": 367561
+  },
+  {
+   "path": "images/certificate_template.pdf",
+   "sizeBytes": 65388,
+   "version": 5740235
+  },
+  {
+   "path": "images/chorionic_villus.jpg",
+   "sizeBytes": 116273,
+   "version": 2408418
+  },
+  {
+   "path": "images/ciliated_epithelium.jpg",
+   "sizeBytes": 242392,
+   "version": 1289888
+  },
+  {
+   "path": "images/cleavage_ascaris.jpg",
+   "sizeBytes": 140667,
+   "version": 3394894
+  },
+  {
+   "path": "images/cleavage_bird.jpg",
+   "sizeBytes": 490243,
+   "version": 6718359
+  },
+  {
+   "path": "images/compact_bone.jpg",
+   "sizeBytes": 590816,
+   "version": 1868334
+  },
+  {
+   "path": "images/dense_connective.jpg",
+   "sizeBytes": 373638,
+   "version": 3561097
+  },
+  {
+   "path": "images/dense_connective_1.jpg",
+   "sizeBytes": 408595,
+   "version": 8191682
+  },
+  {
+   "path": "images/duodenum.jpg",
+   "sizeBytes": 30965,
+   "version": 3332955
+  },
+  {
+   "path": "images/elastic_cartilage.jpg",
+   "sizeBytes": 545008,
+   "version": 100763
+  },
+  {
+   "path": "images/epididymis.jpg",
+   "sizeBytes": 540928,
+   "version": 8777584
+  },
+  {
+   "path": "images/esophagus.jpg",
+   "sizeBytes": 650010,
+   "version": 2875454
+  },
+  {
+   "path": "images/femoral_vein.jpg",
+   "sizeBytes": 552874,
+   "version": 5393944
+  },
+  {
+   "path": "images/fibrous_cartilage.jpg",
+   "sizeBytes": 92220,
+   "version": 6061775
+  },
+  {
+   "path": "images/foliate_papillae.jpg",
+   "sizeBytes": 40862,
+   "version": 889551
+  },
+  {
+   "path": "images/fundus_stomach.jpg",
+   "sizeBytes": 441260,
+   "version": 5696162
+  },
+  {
+   "path": "images/gastrulation_amphioxus.jpg",
+   "sizeBytes": 37970,
+   "version": 1467006
+  },
+  {
+   "path": "images/gastrulation_bird.jpg",
+   "sizeBytes": 16809,
+   "version": 5830670
+  },
+  {
+   "path": "images/glycogen.jpg",
+   "sizeBytes": 150750,
+   "version": 7110172
+  },
+  {
+   "path": "images/golgi.jpg",
+   "sizeBytes": 96256,
+   "version": 4864817
+  },
+  {
+   "path": "images/heart_muscle.jpg",
+   "sizeBytes": 580752,
+   "version": 7434313
+  },
+  {
+   "path": "images/hyaline_cartilage.jpg",
+   "sizeBytes": 485232,
+   "version": 7697068
+  },
+  {
+   "path": "images/kidney.jpg",
+   "sizeBytes": 675720,
+   "version": 80490
+  },
+  {
+   "path": "images/large_intestine.jpg",
+   "sizeBytes": 82769,
+   "version": 9315221
+  },
+  {
+   "path": "images/liver_cell.jpg",
+   "sizeBytes": 3966070,
+   "version": 7737823
+  },
+  {
+   "path": "images/loose_connective.jpg",
+   "sizeBytes": 166166,
+   "version": 5407741
+  },
+  {
+   "path": "images/loose_connective_1.jpg",
+   "sizeBytes": 1168548,
+   "version": 8590779
+  },
+  {
+   "path": "images/loose_connective_fat.jpg",
+   "sizeBytes": 208765,
+   "version": 6828081
+  },
+  {
+   "path": "images/loose_connective_fat_1.jpg",
+   "sizeBytes": 72119,
+   "version": 1345174
+  },
+  {
+   "path": "images/lung.jpg",
+   "sizeBytes": 479708,
+   "version": 2254715
+  },
+  {
+   "path": "images/lymph_node.jpg",
+   "sizeBytes": 652979,
+   "version": 3410986
+  },
+  {
+   "path": "images/mammary_gland.jpg",
+   "sizeBytes": 523563,
+   "version": 590559
+  },
+  {
+   "path": "images/membranes_bird.jpg",
+   "sizeBytes": 35984,
+   "version": 9413334
+  },
+  {
+   "path": "images/mesenchyme_chick.jpg",
+   "sizeBytes": 732324,
+   "version": 2830504
+  },
+  {
+   "path": "images/Microsoft Word Document.pdf",
+   "sizeBytes": 218616,
+   "version": 1515018
+  },
+  {
+   "path": "images/mitochondria.jpg",
+   "sizeBytes": 76472,
+   "version": 2906232
+  },
+  {
+   "path": "images/mitosis_animal.jpg",
+   "sizeBytes": 167718,
+   "version": 8478250
+  },
+  {
+   "path": "images/mitosis_plant.jpg",
+   "sizeBytes": 71217,
+   "version": 9751363
+  },
+  {
+   "path": "images/muscle_fiber.jpg",
+   "sizeBytes": 430215,
+   "version": 2400142
+  },
+  {
+   "path": "images/muscular_artery.jpg",
+   "sizeBytes": 573173,
+   "version": 1898070
+  },
+  {
+   "path": "images/myelinated_fibers.jpg",
+   "sizeBytes": 62159,
+   "version": 6843399
+  },
+  {
+   "path": "images/nerve_cells.jpg",
+   "sizeBytes": 155545,
+   "version": 9375873
+  },
+  {
+   "path": "images/nerve_cross_section.jpg",
+   "sizeBytes": 61616,
+   "version": 8415191
+  },
+  {
+   "path": "images/organ_of_corti.jpg",
+   "sizeBytes": 421238,
+   "version": 1342642
+  },
+  {
+   "path": "images/ovary.jpg",
+   "sizeBytes": 577201,
+   "version": 5646774
+  },
+  {
+   "path": "images/palatine_tonsil.jpg",
+   "sizeBytes": 256509,
+   "version": 4056789
+  },
+  {
+   "path": "images/pancreas.jpg",
+   "sizeBytes": 621381,
+   "version": 3367371
+  },
+  {
+   "path": "images/pig_liver.jpg",
+   "sizeBytes": 513997,
+   "version": 3294701
+  },
+  {
+   "path": "images/pituitary_gland.jpg",
+   "sizeBytes": 714001,
+   "version": 2451940
+  },
+  {
+   "path": "images/posterior_eye.jpg",
+   "sizeBytes": 415623,
+   "version": 1076147
+  },
+  {
+   "path": "images/primitive_streak.jpg",
+   "sizeBytes": 44495,
+   "version": 9295031
+  },
+  {
+   "path": "images/purkinje_fibers.jpg",
+   "sizeBytes": 463177,
+   "version": 2581276
+  },
+  {
+   "path": "images/pyloric_stomach.jpg",
+   "sizeBytes": 30115,
+   "version": 1850803
+  },
+  {
+   "path": "images/quest/c1_alcove.webp",
+   "sizeBytes": 712233,
+   "version": 6722170
+  },
+  {
+   "path": "images/quest/c1_case.webp",
+   "sizeBytes": 727540,
+   "version": 8675725
+  },
+  {
+   "path": "images/quest/c1_door.webp",
+   "sizeBytes": 771174,
+   "version": 1725137
+  },
+  {
+   "path": "images/quest/c1_evening.webp",
+   "sizeBytes": 345031,
+   "version": 2940693
+  },
+  {
+   "path": "images/quest/c1_hall.webp",
+   "sizeBytes": 617043,
+   "version": 8460115
+  },
+  {
+   "path": "images/quest/c1_micro.webp",
+   "sizeBytes": 794766,
+   "version": 4695312
+  },
+  {
+   "path": "images/quest/c1_shadow.webp",
+   "sizeBytes": 600410,
+   "version": 3306590
+  },
+  {
+   "path": "images/quest/c1_slide7.webp",
+   "sizeBytes": 581662,
+   "version": 9895443
+  },
+  {
+   "path": "images/quest/c2_alcove.webp",
+   "sizeBytes": 698573,
+   "version": 4059812
+  },
+  {
+   "path": "images/quest/c2_case.webp",
+   "sizeBytes": 683030,
+   "version": 1137479
+  },
+  {
+   "path": "images/quest/c2_door.webp",
+   "sizeBytes": 790455,
+   "version": 6314732
+  },
+  {
+   "path": "images/quest/c2_evening.webp",
+   "sizeBytes": 480597,
+   "version": 9072936
+  },
+  {
+   "path": "images/quest/c2_formula.webp",
+   "sizeBytes": 802647,
+   "version": 2579295
+  },
+  {
+   "path": "images/quest/c2_hall.webp",
+   "sizeBytes": 640078,
+   "version": 1606957
+  },
+  {
+   "path": "images/quest/c2_micro.webp",
+   "sizeBytes": 768894,
+   "version": 4172897
+  },
+  {
+   "path": "images/quest/c2_shadow.webp",
+   "sizeBytes": 595440,
+   "version": 1969351
+  },
+  {
+   "path": "images/quest/c2_slide.webp",
+   "sizeBytes": 579951,
+   "version": 2072482
+  },
+  {
+   "path": "images/quest/c3_alcove.webp",
+   "sizeBytes": 571252,
+   "version": 7362543
+  },
+  {
+   "path": "images/quest/c3_case.webp",
+   "sizeBytes": 645780,
+   "version": 3500913
+  },
+  {
+   "path": "images/quest/c3_door.webp",
+   "sizeBytes": 776509,
+   "version": 4526922
+  },
+  {
+   "path": "images/quest/c3_evening.webp",
+   "sizeBytes": 675645,
+   "version": 2658217
+  },
+  {
+   "path": "images/quest/c3_hall.webp",
+   "sizeBytes": 778906,
+   "version": 3779933
+  },
+  {
+   "path": "images/quest/c3_micro.webp",
+   "sizeBytes": 853821,
+   "version": 3140154
+  },
+  {
+   "path": "images/quest/c3_skeleton.webp",
+   "sizeBytes": 354385,
+   "version": 1077968
+  },
+  {
+   "path": "images/quest/c3_slide.webp",
+   "sizeBytes": 611621,
+   "version": 6231919
+  },
+  {
+   "path": "images/quest/p_lena.webp",
+   "sizeBytes": 693250,
+   "version": 8161967
+  },
+  {
+   "path": "images/quest/p_stepanych.webp",
+   "sizeBytes": 7020857,
+   "version": 5580242
+  },
+  {
+   "path": "images/quest/p_vlasov.webp",
+   "sizeBytes": 614723,
+   "version": 956215
+  },
+  {
+   "path": "images/quest/p_zimina.webp",
+   "sizeBytes": 551884,
+   "version": 1016602
+  },
+  {
+   "path": "images/quest/s01_letter.webp",
+   "sizeBytes": 6621475,
+   "version": 6694340
+  },
+  {
+   "path": "images/quest/s02_facade.webp",
+   "sizeBytes": 7411941,
+   "version": 6475340
+  },
+  {
+   "path": "images/quest/s03_yard.webp",
+   "sizeBytes": 8518779,
+   "version": 1070300
+  },
+  {
+   "path": "images/quest/s04_dean.webp",
+   "sizeBytes": 6379968,
+   "version": 7985017
+  },
+  {
+   "path": "images/quest/s05_door.webp",
+   "sizeBytes": 6406831,
+   "version": 9441591
+  },
+  {
+   "path": "images/quest/s06_window.webp",
+   "sizeBytes": 6934697,
+   "version": 9408976
+  },
+  {
+   "path": "images/quest/s07_study.webp",
+   "sizeBytes": 7145536,
+   "version": 3641568
+  },
+  {
+   "path": "images/quest/s08_safe_open.webp",
+   "sizeBytes": 6835323,
+   "version": 750863
+  },
+  {
+   "path": "images/quest/s09_tile.webp",
+   "sizeBytes": 7419070,
+   "version": 1074135
+  },
+  {
+   "path": "images/quest/s10_library.webp",
+   "sizeBytes": 485634,
+   "version": 195219
+  },
+  {
+   "path": "images/quest/s11_night_window.webp",
+   "sizeBytes": 578421,
+   "version": 1345366
+  },
+  {
+   "path": "images/reticular_tissue.jpg",
+   "sizeBytes": 381773,
+   "version": 9370376
+  },
+  {
+   "path": "images/skin_hair.jpg",
+   "sizeBytes": 323476,
+   "version": 5084574
+  },
+  {
+   "path": "images/small_intestine.jpg",
+   "sizeBytes": 66562,
+   "version": 4064735
+  },
+  {
+   "path": "images/smooth_muscle.jpg",
+   "sizeBytes": 395476,
+   "version": 2744863
+  },
+  {
+   "path": "images/somites_notochord.jpg",
+   "sizeBytes": 27623,
+   "version": 8013877
+  },
+  {
+   "path": "images/sperm.jpg",
+   "sizeBytes": 18899,
+   "version": 6410844
+  },
+  {
+   "path": "images/spinal_cord.jpg",
+   "sizeBytes": 41042,
+   "version": 1562930
+  },
+  {
+   "path": "images/spinal_ganglion_dog.jpg",
+   "sizeBytes": 546107,
+   "version": 15966
+  },
+  {
+   "path": "images/spleen.jpg",
+   "sizeBytes": 507614,
+   "version": 5376270
+  },
+  {
+   "path": "images/stratified_squamous.jpg",
+   "sizeBytes": 401054,
+   "version": 3616527
+  },
+  {
+   "path": "images/striated_muscle.jpg",
+   "sizeBytes": 27582,
+   "version": 6915616
+  },
+  {
+   "path": "images/sublingual_gland.jpg",
+   "sizeBytes": 679786,
+   "version": 3194777
+  },
+  {
+   "path": "images/testis.jpg",
+   "sizeBytes": 495713,
+   "version": 9742464
+  },
+  {
+   "path": "images/thymus.jpg",
+   "sizeBytes": 676852,
+   "version": 9366420
+  },
+  {
+   "path": "images/thyroid_gland.jpg",
+   "sizeBytes": 466337,
+   "version": 8533181
+  },
+  {
+   "path": "images/tigroid.jpg",
+   "sizeBytes": 1873216,
+   "version": 8412843
+  },
+  {
+   "path": "images/tongue.jpg",
+   "sizeBytes": 345897,
+   "version": 1564944
+  },
+  {
+   "path": "images/tooth_development_1.jpg",
+   "sizeBytes": 34444,
+   "version": 6325977
+  },
+  {
+   "path": "images/tooth_development_2.jpg",
+   "sizeBytes": 38511,
+   "version": 2376708
+  },
+  {
+   "path": "images/trachea.jpg",
+   "sizeBytes": 257787,
+   "version": 5547124
+  },
+  {
+   "path": "images/transitional_epithelium.jpg",
+   "sizeBytes": 579407,
+   "version": 8265146
+  },
+  {
+   "path": "images/unmyelinated_fibers.jpg",
+   "sizeBytes": 69396,
+   "version": 6212028
+  },
+  {
+   "path": "images/ureter.jpg",
+   "sizeBytes": 521971,
+   "version": 14406
+  },
+  {
+   "path": "images/urinary_bladder.jpg",
+   "sizeBytes": 676170,
+   "version": 4797901
+  },
+  {
+   "path": "images/uterus.jpg",
+   "sizeBytes": 539443,
+   "version": 6470045
+  },
+  {
+   "path": "images/мелкий бронх.png",
+   "sizeBytes": 521400,
+   "version": 4087170
+  },
+  {
+   "path": "images/средний бронх.png",
+   "sizeBytes": 401241,
+   "version": 5588331
+  },
+  {
+   "path": "content/lectures/lecture_01.json",
+   "sizeBytes": 26498,
+   "version": 8072069
+  },
+  {
+   "path": "content/lectures/lecture_02.json",
+   "sizeBytes": 23681,
+   "version": 6428780
+  },
+  {
+   "path": "content/lectures/lecture_03.json",
+   "sizeBytes": 25673,
+   "version": 1207653
+  },
+  {
+   "path": "content/lectures/lecture_04.json",
+   "sizeBytes": 22913,
+   "version": 911086
+  },
+  {
+   "path": "content/lectures/lecture_05.json",
+   "sizeBytes": 25437,
+   "version": 5291185
+  },
+  {
+   "path": "content/lectures/lecture_06.json",
+   "sizeBytes": 24343,
+   "version": 6645362
+  },
+  {
+   "path": "content/lectures/lecture_07.json",
+   "sizeBytes": 23292,
+   "version": 8937375
+  },
+  {
+   "path": "content/lectures/lecture_08.json",
+   "sizeBytes": 24763,
+   "version": 9036431
+  },
+  {
+   "path": "content/lectures/lecture_09.json",
+   "sizeBytes": 24716,
+   "version": 3491823
+  },
+  {
+   "path": "content/lectures/lecture_10.json",
+   "sizeBytes": 22615,
+   "version": 3756033
+  },
+  {
+   "path": "content/lectures/lecture_11.json",
+   "sizeBytes": 24629,
+   "version": 8562257
+  },
+  {
+   "path": "content/lectures/lecture_12.json",
+   "sizeBytes": 22362,
+   "version": 5277217
+  },
+  {
+   "path": "content/lectures/lecture_13.json",
+   "sizeBytes": 22374,
+   "version": 4226662
+  },
+  {
+   "path": "content/lectures/lecture_14.json",
+   "sizeBytes": 23344,
+   "version": 7614760
+  },
+  {
+   "path": "content/lectures/lectures_meta.json",
+   "sizeBytes": 911,
+   "version": 9245
+  },
+  {
+   "path": "content/quest/chapter_01.json",
+   "sizeBytes": 29942,
+   "version": 7016403
+  },
+  {
+   "path": "content/quest/chapter_02.json",
+   "sizeBytes": 28092,
+   "version": 7895348
+  },
+  {
+   "path": "content/quest/chapter_03.json",
+   "sizeBytes": 22686,
+   "version": 3485164
+  },
+  {
+   "path": "content/quest/prologue.json",
+   "sizeBytes": 17606,
+   "version": 6261763
+  },
+  {
+   "path": "content/quest/quest_meta.json",
+   "sizeBytes": 417,
+   "version": 9207978
+  },
+  {
+   "path": "content/quest/quest_meta.json.pre_ch23.bak",
+   "sizeBytes": 280,
+   "version": 7466876
+  },
+  {
+   "path": "histology_data.dat",
+   "sizeBytes": 39162,
+   "version": 4575840
+  },
+  {
+   "path": "descriptions.dat",
+   "sizeBytes": 251773,
+   "version": 5237960
+  },
+  {
+   "path": "theory_questions.json",
+   "sizeBytes": 95749,
+   "version": 3170714
+  },
+  {
+   "path": "test_questions.json",
+   "sizeBytes": 10381,
+   "version": 2919423
+  },
+  {
+   "path": "colloquium_questions.json",
+   "sizeBytes": 2814,
+   "version": 3690259
+  },
+  {
+   "path": "glossary.dat",
+   "sizeBytes": 95628,
+   "version": 4927079
+  },
+  {
+   "path": "craft_recipes.dat",
+   "sizeBytes": 36300,
+   "version": 7794938
+  },
+  {
+   "path": "pet_facts.dat",
+   "sizeBytes": 2280,
+   "version": 8858698
+  }
+ ]
 }

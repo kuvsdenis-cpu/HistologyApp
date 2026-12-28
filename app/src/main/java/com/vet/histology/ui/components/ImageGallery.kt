@@ -23,6 +23,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -30,6 +31,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
 import com.vet.histology.R
+import com.vet.histology.data.repository.CloudContentRepository
 import kotlinx.coroutines.launch
 import java.io.File
 
@@ -40,6 +42,7 @@ fun ImageGallery(
     modifier: Modifier = Modifier,
     onPageChanged: (Int) -> Unit = {}
 ) {
+    val context = LocalContext.current
     val allImages = remember(originalImages, userImages) {
         val list = mutableListOf<String>()
         originalImages.forEach { list.add("original:${it.url}") }
@@ -72,7 +75,6 @@ fun ImageGallery(
         }
     } else {
         Column(modifier = modifier) {
-            // Основной пейджер
             HorizontalPager(
                 state = pagerState,
                 modifier = Modifier
@@ -83,19 +85,13 @@ fun ImageGallery(
                 val isUser = imageData.startsWith("user:")
                 val path = imageData.substringAfter(":")
 
-                // Анимация смены страницы
-                val transition = updateTransition(
-                    targetState = page,
-                    label = "page_transition"
-                )
-
                 Box(
                     modifier = Modifier
                         .fillMaxSize()
                         .background(MaterialTheme.colorScheme.surfaceVariant)
                 ) {
                     AsyncImage(
-                        model = if (isUser) File(path) else "file:///android_asset/images/$path",
+                        model = if (isUser) File(path) else CloudContentRepository.resolveMediaPath(context, path),
                         contentDescription = null,
                         contentScale = ContentScale.Fit,
                         modifier = Modifier.fillMaxSize(),
@@ -103,7 +99,6 @@ fun ImageGallery(
                         placeholder = painterResource(R.mipmap.ic_launcher)
                     )
 
-                    // Маркер пользовательского изображения
                     if (isUser) {
                         Surface(
                             modifier = Modifier
@@ -124,7 +119,6 @@ fun ImageGallery(
                         }
                     }
 
-                    // Индикатор номера страницы
                     if (allImages.size > 1) {
                         Surface(
                             modifier = Modifier
@@ -145,7 +139,6 @@ fun ImageGallery(
                 }
             }
 
-            // Миниатюры снизу
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -160,6 +153,7 @@ fun ImageGallery(
                     val path = imageData.substringAfter(":")
 
                     ThumbnailItem(
+                        context = context,
                         imageData = imageData,
                         isUser = isUser,
                         path = path,
@@ -178,6 +172,7 @@ fun ImageGallery(
 
 @Composable
 private fun ThumbnailItem(
+    context: android.content.Context,
     imageData: String,
     isUser: Boolean,
     path: String,
@@ -203,10 +198,7 @@ private fun ThumbnailItem(
             .clip(RoundedCornerShape(8.dp))
             .border(
                 width = if (isSelected) 3.dp else 1.dp,
-                color = if (isSelected)
-                    MaterialTheme.colorScheme.primary
-                else
-                    MaterialTheme.colorScheme.onSurface.copy(alpha = 0.15f),
+                color = if (isSelected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface.copy(alpha = 0.15f),
                 shape = RoundedCornerShape(8.dp)
             )
             .clickable(
@@ -218,7 +210,7 @@ private fun ThumbnailItem(
         contentAlignment = Alignment.Center
     ) {
         AsyncImage(
-            model = if (isUser) File(path) else "file:///android_asset/images/$path",
+            model = if (isUser) File(path) else CloudContentRepository.resolveMediaPath(context, path),
             contentDescription = null,
             contentScale = ContentScale.Crop,
             modifier = Modifier
@@ -226,7 +218,6 @@ private fun ThumbnailItem(
                 .clip(RoundedCornerShape(8.dp))
         )
 
-        // Индикатор пользовательского изображения
         AnimatedVisibility(
             visible = isUser,
             enter = fadeIn(animationSpec = tween(300)),
@@ -241,26 +232,16 @@ private fun ThumbnailItem(
                     .background(MaterialTheme.colorScheme.primary.copy(alpha = 0.9f)),
                 contentAlignment = Alignment.Center
             ) {
-                Text(
-                    text = "📷",
-                    fontSize = 9.sp,
-                    color = Color.White
-                )
+                Text(text = "📷", fontSize = 9.sp, color = Color.White)
             }
         }
 
-        // Индикатор выбранного слайда (подсветка)
         if (isSelected) {
             Box(
                 modifier = Modifier
                     .fillMaxSize()
-                    .border(
-                        width = 3.dp,
-                        color = MaterialTheme.colorScheme.primary,
-                        shape = RoundedCornerShape(8.dp)
-                    )
+                    .border(width = 3.dp, color = MaterialTheme.colorScheme.primary, shape = RoundedCornerShape(8.dp))
             )
-            // Маленький индикатор в углу
             Box(
                 modifier = Modifier
                     .align(Alignment.BottomEnd)

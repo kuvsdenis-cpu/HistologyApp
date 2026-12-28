@@ -61,6 +61,7 @@ import com.vet.histology.VetApplication
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.sqrt
+import com.vet.histology.data.repository.CloudContentRepository
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -85,7 +86,12 @@ fun JigsawPuzzleScreen(navController: NavController) {
 
             val file = files.random()
             currentImageFile = file
-            val stream = context.assets.open("images/$file")
+            val localFile = com.vet.histology.data.repository.CloudContentRepository.localFile(context, "images/$file")
+                val stream = if (localFile != null) {
+                    localFile.inputStream()
+                } else {
+                    context.assets.open("images/$file")
+                }
             val bmp = BitmapFactory.decodeStream(stream)
             stream.close()
 

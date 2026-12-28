@@ -51,6 +51,7 @@ import com.vet.histology.quest.model.QuestBranch
 import com.vet.histology.ui.navigation.Screen
 import com.vet.histology.quest.model.QuestState
 import com.vet.histology.quest.viewmodel.QuestViewModel
+import com.vet.histology.data.repository.CloudContentRepository
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -171,7 +172,13 @@ private fun QuestImage(name: String) {
     val context = LocalContext.current
     val bitmap = remember(name) {
         runCatching {
-            context.assets.open("images/quest/$name.webp").use { BitmapFactory.decodeStream(it) }
+            val localFile = com.vet.histology.data.repository.CloudContentRepository.localFile(context, "images/quest/$name.webp")
+                val bitmap = if (localFile != null) {
+                    BitmapFactory.decodeFile(localFile.absolutePath)
+                } else {
+                    context.assets.open("images/quest/$name.webp").use { BitmapFactory.decodeStream(it) }
+                }
+                bitmap
         }.getOrNull()
     }
     if (bitmap != null) {

@@ -248,7 +248,15 @@ fun SlideDetailScreen(
             coroutineScope.launch(IO_DISPATCHER) {
                 try {
                     val bitmap = withContext(IO_DISPATCHER) {
-                        val inputStream = context.assets.open("images/$imageUrl")
+                        val mediaSource = com.vet.histology.data.repository.CloudContentRepository.resolveMediaPath(context, imageUrl)
+                        val inputStream = when (mediaSource) {
+                            is File -> mediaSource.inputStream()
+                            is String -> {
+                                val assetPath = mediaSource.removePrefix("file:///android_asset/")
+                                context.assets.open(assetPath)
+                            }
+                            else -> throw IllegalArgumentException("Неизвестный тип источника: $mediaSource")
+                        }
                         BitmapFactory.decodeStream(inputStream)
                     }
                     if (bitmap == null) {

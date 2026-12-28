@@ -15,6 +15,7 @@ import com.vet.histology.VetApplication
 import kotlinx.coroutines.*
 import kotlinx.coroutines.flow.first
 import kotlin.time.Duration.Companion.seconds
+import com.vet.histology.data.repository.CloudContentRepository
 
 class WidgetUpdateService : Service() {
 
@@ -73,7 +74,12 @@ class WidgetUpdateService : Service() {
                             if (appWidgetIds.isNotEmpty()) {
                                 val views = RemoteViews(packageName, R.layout.widget_layout)
 
-                                val inputStream = assets.open("images/$imageUrl")
+                                val localFile = com.vet.histology.data.repository.CloudContentRepository.localFile(this@WidgetUpdateService, "images/$imageUrl")
+                val inputStream = if (localFile != null) {
+                    localFile.inputStream()
+                } else {
+                    assets.open("images/$imageUrl")
+                }
                                 val options = BitmapFactory.Options().apply {
                                     inSampleSize = 2
                                 }

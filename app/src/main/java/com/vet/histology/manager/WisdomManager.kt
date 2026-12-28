@@ -4,6 +4,7 @@ import android.content.Context
 import com.vet.histology.data.datastore.GamePreferences
 import kotlinx.coroutines.flow.first
 import org.json.JSONObject
+import com.vet.histology.data.repository.CloudContentRepository
 
 class WisdomManager(
     private val context: Context,
@@ -23,7 +24,7 @@ class WisdomManager(
     suspend fun loadFacts(): List<Fact> {
         val facts = mutableListOf<Fact>()
         try {
-            val jsonString = context.assets.open("pet_facts.dat").bufferedReader().use { it.readText() }
+            val jsonString = com.vet.histology.data.repository.CloudContentRepository.localFile(context, "pet_facts.dat")?.readText() ?: context.assets.open("pet_facts.dat").bufferedReader().use { it.readText() }
             val jsonObject = JSONObject(jsonString)
             val jsonArray = jsonObject.getJSONArray("facts")
 
