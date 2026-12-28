@@ -28,6 +28,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import okhttp3.OkHttpClient
+import com.vet.histology.data.repository.CloudContentRepository
 class VetApplication : Application() {
 
     companion object {
@@ -147,9 +148,26 @@ class VetApplication : Application() {
         // ===== СОЗДАНИЕ КАНАЛОВ УВЕДОМЛЕНИЙ =====
         NotificationHelper.createNotificationChannels(this)
 
-        // Фоновая загрузка данных атласа
+        // Фоновая загрузка данных атласа + синхронизация с облаком
         CoroutineScope(Dispatchers.IO).launch {
-            atlasRepository.loadDataAsync()
+            // 1. Сначала пробуем синхронизировать контент с облаком
+            val syncResult = try {
+                CloudContentRepository.syncIfNeeded(applicationContext)
+            } catch (e: Exception) {
+                android.util.Log.e("CloudSync", "sync failed", e)
+                null
+            }
+
+            if (syncResult != null) {
+                android.util.Log.d(
+                    "CloudSync",
+                    "downloaded=${syncResult.downloaded}, " +
+                        "skipped=${syncResult.skipped}, error=${syncResult.error}"
+                )
+            }
+
+            // 2. Загружаем атлас (если sync что-то скачал — force = true)
+            atlasRepository.loadDataAsync(force = syncResult?.downloaded ?: 0 > 0)
         }
     }
 }

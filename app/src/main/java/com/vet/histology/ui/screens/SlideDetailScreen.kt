@@ -623,9 +623,23 @@ private fun SlideDetailContent(
                     ) {
                         Column {
                             val exoPlayer = remember {
+                                    // скачать видео в фоне, если ещё нет
+                                    kotlinx.coroutines.GlobalScope.launch(
+                                        kotlinx.coroutines.Dispatchers.IO
+                                    ) {
+                                        com.vet.histology.data.repository.CloudContentRepository
+                                            .ensureFile(context, slide.videoUrl)
+                                    }
+
                                 ExoPlayer.Builder(context).build().apply {
                                     try {
-                                        val uri = Uri.parse("asset:///${slide.videoUrl}")
+                                        val localFile = com.vet.histology.data.repository.CloudContentRepository
+                                            .localFile(context, slide.videoUrl)
+                                        val uri = if (localFile != null) {
+                                            Uri.fromFile(localFile)
+                                        } else {
+                                            Uri.parse("https://storage.yandexcloud.net/histology-content/${slide.videoUrl}")
+                                        }
                                         setMediaItem(MediaItem.fromUri(uri))
                                         prepare()
                                         Log.d("SlideDetailVideo", "Видео загружено: ${slide.videoUrl}")

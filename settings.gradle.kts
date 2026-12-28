@@ -1,4 +1,8 @@
 pluginManagement {
+    plugins {
+        id("com.google.devtools.ksp") version "2.3.14"
+    }
+
     repositories {
         google()
         mavenCentral()
@@ -14,3 +18,4 @@ dependencyResolutionManagement {
 }
 rootProject.name = "HistologyApp"
 include(":app")
+include(":runner")

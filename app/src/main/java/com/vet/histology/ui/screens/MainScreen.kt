@@ -46,6 +46,7 @@ import com.vet.histology.utils.clickWithFeedback
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlin.time.Duration.Companion.milliseconds
+import com.example.game.RunnerActivity
 
 private const val DONATION_URL =
     "https://yoomoney.ru/quickpay/fundraise/button?billNumber=1MACPA651PD.261221&"
@@ -409,7 +410,15 @@ fun MainScreen(navController: NavController) {
                                     color = Color(0xFF8E24AA)
                                 )
                             ),
-                            onButtonClick = { navController.navigate(it.route) }
+                            onButtonClick = {
+                                if (it.route == Screen.RunnerGame.route) {
+                                    context.startActivity(
+                                        Intent(context, com.example.game.RunnerActivity::class.java)
+                                    )
+                                } else {
+                                    navController.navigate(it.route)
+                                }
+                            }
                         )
 
                         Spacer(modifier = Modifier.height(16.dp))

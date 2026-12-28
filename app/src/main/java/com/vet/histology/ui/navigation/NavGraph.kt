@@ -1,7 +1,10 @@
+@file:OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
+
 package com.vet.histology.ui.navigation
 
 import androidx.compose.animation.*
 import androidx.compose.animation.core.tween
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
@@ -186,7 +189,6 @@ fun NavGraph(
         composable(route = Screen.Profile.route) { ProfileScreen(navController = navController) }
         composable(route = Screen.About.route) { AboutScreen(navController = navController) }
         composable(route = Screen.Instructions.route) { InstructionsScreen(navController = navController) }
-        // 🧬 HISTOPET
         composable(route = Screen.Pet.route) {
             PetScreen(navController = navController, onBack = { navController.popBackStack() })
         }
@@ -199,18 +201,8 @@ fun NavGraph(
         }
         composable(route = Screen.PetSettings.route) { PetSettingsScreen(navController = navController) }
         composable(route = Screen.PetStatistics.route) { PetStatisticsScreen(navController = navController) }
-        // 🔤 НОВОЕ: ФИЛВОРДЫ
         composable(route = Screen.Filword.route) { FilwordScreen(navController = navController) }
-        // 📚 ЛЕКЦИИ
         composable(route = Screen.LecturesList.route) { LecturesListScreen(navController) }
-        // 🎮 МИНИ-ИГРЫ
-        composable(route = Screen.MicroQuiz.route) { MicroQuizScreen(navController) }
-        composable(route = Screen.PairsGame.route) { PairsGameScreen(navController) }
-        composable(route = Screen.SequenceGame.route) { SequenceGameScreen(navController) }
-        composable(route = Screen.ColoringGame.route) { ColoringScreen(navController) }
-        composable(route = Screen.RunnerGame.route) { RunnerScreen(navController) }
-        composable(route = Screen.JigsawPuzzle.route) { JigsawPuzzleScreen(navController) }
-        composable(route = Screen.Support.route) { SupportScreen(navController) }
         composable(
             route = Screen.LectureDetail.route,
             arguments = listOf(navArgument("lectureId") { type = NavType.StringType })
@@ -220,7 +212,13 @@ fun NavGraph(
                 navController = navController
             )
         }
-        // 📖 ГИСТОКВЕСТ
+        composable(route = Screen.MicroQuiz.route) { MicroQuizScreen(navController) }
+        composable(route = Screen.PairsGame.route) { PairsGameScreen(navController) }
+        composable(route = Screen.SequenceGame.route) { SequenceGameScreen(navController) }
+        composable(route = Screen.ColoringGame.route) { ColoringScreen(navController) }
+        composable(route = Screen.RunnerGame.route) { RunnerScreen(navController) }
+        composable(route = Screen.JigsawPuzzle.route) { JigsawPuzzleScreen(navController) }
+        composable(route = Screen.Support.route) { SupportScreen(navController) }
         composable(route = Screen.Quest.route) { QuestMenuScreen(navController) }
         composable(route = Screen.QuestCharacter.route) { QuestCharacterScreen(navController) }
         composable(route = Screen.QuestGame.route) { QuestGameScreen(navController) }

@@ -1,334 +1,227 @@
 package com.vet.histology.ui.screens.games
 
+import android.graphics.Typeface
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectDragGestures
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Refresh
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
-import androidx.compose.material3.TopAppBar
-import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableFloatStateOf
-import androidx.compose.runtime.mutableIntStateOf
-import androidx.compose.runtime.mutableStateListOf
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Canvas
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.DrawScope
-import androidx.compose.ui.graphics.drawscope.Fill
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.rotate
+import androidx.compose.ui.graphics.drawscope.translate
+import androidx.compose.ui.graphics.drawscope.drawIntoCanvas
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import com.vet.histology.VetApplication
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import kotlin.math.PI
 import kotlin.math.abs
 import kotlin.math.cos
-import kotlin.math.min
 import kotlin.math.sin
+import kotlin.random.Random
 
-// ============================== МОДЕЛИ ==============================
+// ==================== ТИПЫ ====================
 
-private enum class Biome(val title: String, val topColor: Color, val bottomColor: Color, val fiberColor: Color) {
-    CYTOPLASM("Цитоплазма", Color(0xFFEDE7F6), Color(0xFFD1C4E9), Color(0xFFB39DDB)),
-    BLOOD("Кровь", Color(0xFFFFEBEE), Color(0xFFFFCDD2), Color(0xFFEF9A9A)),
-    LYMPH("Лимфа", Color(0xFFE8F5E9), Color(0xFFC8E6C9), Color(0xFFA5D6A7)),
-    NERVOUS("Нервная ткань", Color(0xFFE3F2FD), Color(0xFFBBDEFB), Color(0xFF90CAF9))
-}
+private enum class ObjType { ATP, MITO, NUCLEUS, RIBO, HARMFUL, SHIELD, MAGNET }
 
-private enum class EnemyType(val emoji: String) {
-    LYSOSOME("🔴"),       // летит прямо
-    VIRUS("🟣"),          // зигзаг
-    ANTIBODY("🟡"),       // самонаводящееся
-    MACROPHAGE("🟤")      // большое, медленное
-}
-
-private enum class BonusType(val emoji: String) {
-    ATP("⚡"),            // +очки
-    MITOCHONDRIA("🟢"),  // неуязвимость 5 сек
-    RIBOSOME("🔵"),      // щит на 1 удар
-    MAGNET("🧲")          // магнит АТФ 10 сек
-}
-
-private data class GameObject(
+private data class FallingObj(
+    val type: ObjType,
     var x: Float,
     var y: Float,
-    val type: Int,         // 0-3 враги, 4-7 бонусы
-    val subtype: Int = 0,  // для зигзага: фаза
-    var speed: Float = 0.012f,
-    var amplitude: Float = 0f,  // для зигзага
-    var homing: Boolean = false // для самонаводящихся
+    val speed: Float,
+    var angle: Float = 0f,
+    var alive: Boolean = true
 )
 
-// ============================== ЭКРАН ==============================
+private data class Particle(
+    var x: Float, var y: Float,
+    var vx: Float, var vy: Float,
+    var life: Int, val maxLife: Int,
+    val color: Color, val size: Float
+)
 
-@OptIn(ExperimentalMaterial3Api::class)
+private data class Popup(
+    val text: String, var x: Float, var y: Float,
+    var life: Int, val color: Color
+)
+
+private val BIOMES = listOf(
+    Triple("Цитоплазма", Color(0xFFE8E0F0), Color(0xFFC9B8E8)),
+    Triple("Митохондриальная зона", Color(0xFF2A1B3D), Color(0xFF44318D)),
+    Triple("Ядерный лабиринт", Color(0xFF1B2A4A), Color(0xFF2E4A7A)),
+    Triple("Плазматическая мембрана", Color(0xFF0F2E2E), Color(0xFF1F5A5A))
+)
+
+// ==================== ЭКРАН ====================
+
+@androidx.compose.material3.ExperimentalMaterial3Api
 @Composable
 fun RunnerScreen(navController: NavController) {
     val petManager = VetApplication.petManager
+    val scope = rememberCoroutineScope()
+    val textMeasurer = rememberTextMeasurer()
 
-    var objects by remember { mutableStateOf<List<GameObject>>(emptyList()) }
+    var objects by remember { mutableStateOf(listOf<FallingObj>()) }
     var playerX by remember { mutableFloatStateOf(0.5f) }
     var score by remember { mutableIntStateOf(0) }
     var atpCollected by remember { mutableIntStateOf(0) }
-    var combo by remember { mutableIntStateOf(0) }
-    var maxCombo by remember { mutableIntStateOf(0) }
-    var shieldHits by remember { mutableIntStateOf(0) }       // рибосомный щит
-    var invulnFrames by remember { mutableIntStateOf(0) }    // митохондриальная неуязвимость
-    var magnetFrames by remember { mutableIntStateOf(0) }    // магнит
-    var isRunning by remember { mutableStateOf(false) }
+    var combo by remember { mutableIntStateOf(1) }
+    var maxCombo by remember { mutableIntStateOf(1) }
+    var shieldHits by remember { mutableIntStateOf(0) }
+    var invulnFrames by remember { mutableIntStateOf(0) }
+    var magnetFrames by remember { mutableIntStateOf(0) }
+    var isRunning by remember { mutableStateOf(true) }
     var gameOver by remember { mutableStateOf(false) }
     var frameCount by remember { mutableIntStateOf(0) }
-    var difficulty by remember { mutableIntStateOf(1) }
+    var difficulty by remember { mutableFloatStateOf(1f) }
     var biomeIndex by remember { mutableIntStateOf(0) }
-    var particles by remember { mutableStateOf<List<Triple<Float, Float, Color>>>(emptyList()) }
+    var particles by remember { mutableStateOf(listOf<Particle>()) }
+    var popups by remember { mutableStateOf(listOf<Popup>()) }
+    var spawnTimer by remember { mutableIntStateOf(0) }
+    var rewardDone by remember { mutableStateOf(false) }
+    var frameTime by remember { mutableFloatStateOf(0f) }
 
-    val currentBiome = Biome.values()[biomeIndex % Biome.values().size]
+    val level = 1 + frameCount / 1200
 
-    // ============================== ИГРОВОЙ ЦИКЛ ==============================
-    LaunchedEffect(isRunning) {
+    // ===== ИГРОВОЙ ЦИКЛ =====
+    LaunchedEffect(isRunning, gameOver) {
         while (isRunning && !gameOver) {
-            delay(16) // ~60 FPS
+            delay(16)
             frameCount++
-
-            // Увеличение сложности каждые 30 секунд (1800 кадров)
-            difficulty = 1 + (frameCount / 1800)
-            // Смена биома каждые 500 очков
-            biomeIndex = score / 500
-
-            // Скорость растёт со сложностью
-            val baseSpeed = 0.010f + difficulty * 0.003f
-
-            // Двигаем объекты
-            objects = objects.map { obj ->
-                val newObj = obj.copy()
-                newObj.y += newObj.speed + baseSpeed * 0.5f
-
-                // Зигзаг для вирусов
-                if (obj.type == 1) {
-                    newObj.amplitude += 0.15f
-                    newObj.x += sin(newObj.amplitude) * 0.02f
-                }
-
-                // Самонаведение для антител
-                if (obj.type == 2 && obj.homing) {
-                    val dx = playerX - newObj.x
-                    newObj.x += dx * 0.03f
-                }
-
-                // Магнит притягивает АТФ
-                if (magnetFrames > 0 && obj.type == 4) {
-                    val dx = playerX - newObj.x
-                    val dy = 0.85f - newObj.y
-                    newObj.x += dx * 0.05f
-                    newObj.y += dy * 0.05f
-                }
-
-                newObj
-            }.filter { it.y < 1.1f && it.y > -0.1f }
-
-            // Спавн врагов
-            val enemyChance = 0.02f + difficulty * 0.008f
-            if (Math.random() < enemyChance) {
-                val type = when {
-                    difficulty >= 4 && Math.random() < 0.15 -> 3 // макрофаг
-                    difficulty >= 3 && Math.random() < 0.20 -> 2 // антитело
-                    difficulty >= 2 && Math.random() < 0.25 -> 1 // вирус
-                    else -> 0 // лизосома
-                }
-                objects = objects + GameObject(
-                    x = Math.random().toFloat() * 0.8f + 0.1f,
-                    y = -0.05f,
-                    type = type,
-                    speed = when (type) {
-                        3 -> baseSpeed * 0.6f // макрофаг медленный
-                        2 -> baseSpeed * 1.1f // антитело быстрее
-                        else -> baseSpeed
-                    },
-                    homing = type == 2
-                )
-            }
-
-            // Спавн бонусов
-            val bonusChance = 0.015f - difficulty * 0.001f
-            if (Math.random() < bonusChance.coerceAtLeast(0.008f)) {
-                val bonusType = when {
-                    Math.random() < 0.50 -> 4 // АТФ
-                    Math.random() < 0.20 -> 5 // Митохондрия
-                    Math.random() < 0.20 -> 6 // Рибосома
-                    else -> 7 // Магнит
-                }
-                objects = objects + GameObject(
-                    x = Math.random().toFloat() * 0.8f + 0.1f,
-                    y = -0.05f,
-                    type = bonusType,
-                    speed = baseSpeed * 0.8f
-                )
-            }
-
-            // Коллизии
-            val playerRect = Rect(
-                left = playerX - 0.04f,
-                top = 0.81f,
-                right = playerX + 0.04f,
-                bottom = 0.89f
-            )
-
-            val newParticles = mutableListOf<Triple<Float, Float, Color>>()
-
-            objects = objects.filter { obj ->
-                val objRect = Rect(
-                    left = obj.x - 0.03f,
-                    top = obj.y - 0.03f,
-                    right = obj.x + 0.03f,
-                    bottom = obj.y + 0.03f
-                )
-
-                if (playerRect.overlaps(objRect)) {
-                    when (obj.type) {
-                        in 0..3 -> { // Враги
-                            if (invulnFrames > 0) {
-                                newParticles.add(Triple(obj.x, obj.y, Color(0xFF00BCD4)))
-                                false
-                            } else if (shieldHits > 0) {
-                                shieldHits--
-                                newParticles.add(Triple(obj.x, obj.y, Color(0xFF2196F3)))
-                                false
-                            } else {
-                                gameOver = true
-                                isRunning = false
-                                false
-                            }
-                        }
-                        4 -> { // АТФ
-                            atpCollected++
-                            combo++
-                            if (combo > maxCombo) maxCombo = combo
-                            val comboMultiplier = 1 + (combo / 5)
-                            score += 10 * comboMultiplier
-                            newParticles.add(Triple(obj.x, obj.y, Color(0xFFFFC107)))
-                            false
-                        }
-                        5 -> { // Митохондрия
-                            invulnFrames = 300 // 5 секунд
-                            newParticles.add(Triple(obj.x, obj.y, Color(0xFF4CAF50)))
-                            false
-                        }
-                        6 -> { // Рибосома
-                            shieldHits++
-                            newParticles.add(Triple(obj.x, obj.y, Color(0xFF2196F3)))
-                            false
-                        }
-                        7 -> { // Магнит
-                            magnetFrames = 600 // 10 секунд
-                            newParticles.add(Triple(obj.x, obj.y, Color(0xFF9C27B0)))
-                            false
-                        }
-                        else -> true
-                    }
-                } else {
-                    true
-                }
-            }
-
-            // Добавляем частицы
-            if (newParticles.isNotEmpty()) {
-                particles = particles + newParticles
-            }
-
-            // Устаревание частиц
-            particles = particles.dropLast(maxOf(0, particles.size - 30))
-
-            // Уменьшение таймеров
+            frameTime += 0.05f
+            difficulty = 1f + frameCount / 1800f
+            biomeIndex = (frameCount / 2400) % BIOMES.size
             if (invulnFrames > 0) invulnFrames--
             if (magnetFrames > 0) magnetFrames--
 
-            // Сброс комбо если долго не собираем
-            if (frameCount % 180 == 0 && combo > 0) {
-                combo = 0
+            // спавн
+            spawnTimer--
+            if (spawnTimer <= 0) {
+                spawnTimer = (34 - (difficulty * 4).toInt()).coerceAtLeast(14)
+                objects = objects + makeObj(difficulty)
             }
 
-            // Пассивные очки
-            score += 1
-        }
-    }
+            // движение + столкновения
+            val playerY = 0.86f
+            val hitR = 0.075f
+            val newParts = particles.toMutableList()
+            val newPops = popups.toMutableList()
+            var lost = false
 
-    // ============================== НАГРАДА ==============================
-    LaunchedEffect(gameOver) {
-        if (gameOver) {
-            val exp = score / 10 + atpCollected * 2 + maxCombo * 5
-            petManager.addPetExp(exp)
+            objects = objects.mapNotNull { o ->
+                if (!o.alive) return@mapNotNull null
+                var ox = o.x
+                if (magnetFrames > 0 && o.type != ObjType.HARMFUL) {
+                    ox += (playerX - ox) * 0.06f
+                }
+                val ny = o.y + o.speed
+                val hit = abs(ny - playerY) < 0.06f && abs(ox - playerX) < hitR
+                when {
+                    hit && o.type == ObjType.HARMFUL -> {
+                        if (invulnFrames == 0) {
+                            if (shieldHits > 0) {
+                                shieldHits--
+                                invulnFrames = 70
+                                burst(newParts, ox, ny, Color(0xFF4FC3F7))
+                                newPops += Popup("ЩИТ!", ox, ny, 45, Color(0xFF4FC3F7))
+                            } else {
+                                lost = true
+                            }
+                        }
+                        null
+                    }
+                    hit -> {
+                        val pts = when (o.type) {
+                            ObjType.ATP -> { atpCollected++; combo++; 5 }
+                            ObjType.MITO -> { combo++; 10 }
+                            ObjType.NUCLEUS -> { combo++; 25 }
+                            ObjType.RIBO -> { combo++; 2 }
+                            ObjType.SHIELD -> { shieldHits = 2; 0 }
+                            ObjType.MAGNET -> { magnetFrames = 360; 0 }
+                            ObjType.HARMFUL -> 0
+                        }
+                        if (pts > 0) {
+                            score += pts * combo
+                            newPops += Popup("+$pts", ox, ny, 40, Color(0xFFFFD54F))
+                            burst(newParts, ox, ny, colorFor(o.type))
+                        }
+                        if (o.type == ObjType.SHIELD) newPops += Popup("🛡 x2", ox, ny, 45, Color(0xFF4FC3F7))
+                        if (o.type == ObjType.MAGNET) newPops += Popup("🧲", ox, ny, 45, Color(0xFF66BB6A))
+                        maxCombo = maxOf(maxCombo, combo)
+                        null
+                    }
+                    ny > 1.08f -> {
+                        if (o.type != ObjType.HARMFUL && o.type != ObjType.SHIELD && o.type != ObjType.MAGNET)
+                            combo = 1
+                        null
+                    }
+                    else -> o.copy(x = ox, y = ny, angle = o.angle + 3f)
+                }
+            }
+
+            if (lost) gameOver = true
+
+            particles = newParts.mapNotNull { p ->
+                val nl = p.life - 1
+                if (nl <= 0) null
+                else p.copy(x = p.x + p.vx, y = p.y + p.vy, vy = p.vy + 0.0012f, life = nl)
+            }
+            popups = newPops.mapNotNull { if (it.life <= 0) null else it.copy(y = it.y - 0.008f, life = it.life - 1) }
+        }
+
+        if (gameOver && !rewardDone) {
+            rewardDone = true
+            val exp = score / 2 + atpCollected * 2
             val timeSec = frameCount / 60
-            VetApplication.gameStatsManager.recordRunnerGame(score, timeSec, atpCollected)
-            if (timeSec >= 60) VetApplication.achievementManager.setProgress("rn_survivor", 1)
-            if (atpCollected >= 50) VetApplication.achievementManager.setProgress("rn_collector", atpCollected)
-            if (timeSec >= 180) VetApplication.achievementManager.setProgress("rn_marathon", 1)
-            VetApplication.achievementManager.incrementProgress("gn_gamer", 1)
-            petManager.addPetFood(atpCollected / 5 + 1)
-            petManager.addPetEnergy(10)
+            scope.launch {
+                petManager.addPetExp(exp)
+                if (atpCollected > 0) petManager.addPetEnergy(minOf(30, atpCollected))
+                VetApplication.gameStatsManager.recordRunnerGame(score, timeSec, atpCollected)
+                if (timeSec >= 60) VetApplication.achievementManager.setProgress("rn_survivor", 1)
+                if (atpCollected >= 50) VetApplication.achievementManager.incrementProgress("rn_collector", atpCollected)
+                if (timeSec >= 180) VetApplication.achievementManager.setProgress("rn_marathon", 1)
+                VetApplication.achievementManager.incrementProgress("gn_gamer", 1)
+            }
         }
     }
 
-    fun reset() {
-        objects = emptyList()
-        playerX = 0.5f
-        score = 0
-        atpCollected = 0
-        combo = 0
-        maxCombo = 0
-        shieldHits = 0
-        invulnFrames = 0
-        magnetFrames = 0
-        isRunning = false
-        gameOver = false
-        frameCount = 0
-        difficulty = 1
-        biomeIndex = 0
-        particles = emptyList()
+    fun restart() {
+        objects = emptyList(); particles = emptyList(); popups = emptyList()
+        score = 0; atpCollected = 0; combo = 1; maxCombo = 1
+        shieldHits = 0; invulnFrames = 0; magnetFrames = 0
+        frameCount = 0; difficulty = 1f; spawnTimer = 20
+        playerX = 0.5f; gameOver = false; isRunning = true; rewardDone = false
+        frameTime = 0f
     }
 
-    // ============================== UI ==============================
     Scaffold(topBar = {
         TopAppBar(
-            title = { Text("🏃 Органелла-раннер", fontWeight = FontWeight.Bold) },
+            title = { Text("🏃 Органелла-раннер", fontWeight = FontWeight.Bold, fontSize = 16.sp) },
             navigationIcon = {
                 IconButton(onClick = { navController.popBackStack() }) {
                     Icon(Icons.AutoMirrored.Filled.ArrowBack, "Назад")
@@ -336,331 +229,359 @@ fun RunnerScreen(navController: NavController) {
             },
             actions = {
                 IconButton(onClick = { if (!gameOver) isRunning = !isRunning }) {
-                    Icon(
-                        if (isRunning) Icons.Default.Pause else Icons.Default.PlayArrow,
-                        contentDescription = "Пауза/Старт"
-                    )
+                    Icon(if (isRunning) Icons.Default.Pause else Icons.Default.PlayArrow, "Пауза")
                 }
-                IconButton(onClick = { reset() }) {
-                    Icon(Icons.Default.Refresh, "Перезапуск")
+                IconButton(onClick = { restart() }) {
+                    Icon(Icons.Default.Refresh, "Заново")
                 }
             }
         )
-    }) { padding ->
-        Column(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(padding)
-                .padding(horizontal = 8.dp, vertical = 4.dp),
-            horizontalAlignment = Alignment.CenterHorizontally
-        ) {
-            // HUD
+    }) { pad ->
+        Column(Modifier.fillMaxSize().padding(pad)) {
             Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween
+                Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 6.dp),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
             ) {
-                Text("🏆 $score", fontWeight = FontWeight.Bold, fontSize = 14.sp)
-                Text("⚡ $atpCollected", color = Color(0xFFFFA000), fontSize = 14.sp)
-                Text("🔥 x${1 + combo / 5}", color = Color(0xFFFF5722), fontSize = 14.sp)
-                Text("📊 Ур.$difficulty", fontSize = 14.sp)
+                HudChip("🏆", "$score", Color(0xFFFFC107))
+                HudChip("⚡", "$atpCollected", Color(0xFFFFEB3B))
+                HudChip("🔥", "x$combo", Color(0xFFFF5722))
+                HudChip("📊", "Ур.$level", Color(0xFF4FC3F7))
             }
 
-            // Активные бонусы
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.Center
-            ) {
-                if (invulnFrames > 0) Text("🟢 ${invulnFrames / 60}с  ", fontSize = 12.sp)
-                if (shieldHits > 0) Text("🔵 x$shieldHits  ", fontSize = 12.sp)
-                if (magnetFrames > 0) Text("🧲 ${magnetFrames / 60}с  ", fontSize = 12.sp)
-            }
-
-            Spacer(Modifier.height(4.dp))
-
-            // Игровое поле
-            Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .weight(1f)
-                    .background(
-                        Brush.verticalGradient(
-                            colors = listOf(currentBiome.topColor, currentBiome.bottomColor)
-                        )
-                    )
-                    .pointerInput(Unit) {
-                        detectDragGestures { change, dragAmount ->
-                            change.consume()
-                            val screenWidth = size.width
-                            val deltaX = dragAmount.x / screenWidth
-                            playerX = (playerX + deltaX).coerceIn(0.08f, 0.92f)
+            val (bName, bTop, bBot) = BIOMES[biomeIndex]
+            Box(Modifier.fillMaxWidth().weight(1f)) {
+                Canvas(
+                    Modifier.fillMaxSize()
+                        .pointerInput(Unit) {
+                            detectTapGestures { off ->
+                                playerX = (off.x / size.width).coerceIn(0.08f, 0.92f)
+                            }
                         }
-                    }
-            ) {
-                Canvas(modifier = Modifier.fillMaxSize()) {
-                    // Волокна фона
-                    for (i in 0 until 5) {
-                        val yy = size.height * (0.15f + i * 0.18f)
-                        drawLine(
-                            color = currentBiome.fiberColor.copy(alpha = 0.3f),
-                            start = Offset(0f, yy),
-                            end = Offset(size.width, yy + 15f),
-                            strokeWidth = 4f
-                        )
-                    }
-
-                    // Объекты
-                    objects.forEach { obj ->
-                        when (obj.type) {
-                            0 -> drawLysosome(obj.x, obj.y)
-                            1 -> drawVirus(obj.x, obj.y)
-                            2 -> drawAntibody(obj.x, obj.y)
-                            3 -> drawMacrophage(obj.x, obj.y)
-                            4 -> drawATPBonus(obj.x, obj.y)
-                            5 -> drawMitochondriaBonus(obj.x, obj.y)
-                            6 -> drawRibosomeBonus(obj.x, obj.y)
-                            7 -> drawMagnetBonus(obj.x, obj.y)
+                        .pointerInput(Unit) {
+                            detectDragGestures { change, _ ->
+                                change.consume()
+                                playerX = (change.position.x / size.width).coerceIn(0.08f, 0.92f)
+                            }
                         }
-                    }
+                ) {
+                    val w = size.width; val h = size.height
+                    val shake = if (invulnFrames in 1..10) Random.nextFloat() * 6f - 3f else 0f
+                    translate(shake, shake) {
 
-                    // Частицы
-                    particles.forEach { (px, py, color) ->
-                        drawCircle(
-                            color = color.copy(alpha = 0.6f),
-                            radius = 8f,
-                            center = Offset(px * size.width, py * size.height)
-                        )
-                    }
+                        drawRect(brush = Brush.verticalGradient(listOf(bTop, bBot)))
 
-                    // Игрок
-                    drawPlayer(playerX, 0.85f, invulnFrames > 0, shieldHits > 0)
-                }
-
-                // Подсказка при старте
-                if (!isRunning && !gameOver && frameCount == 0) {
-                    Card(
-                        modifier = Modifier
-                            .align(Alignment.Center)
-                            .fillMaxWidth(0.9f),
-                        colors = CardDefaults.cardColors(
-                            containerColor = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.95f)
-                        )
-                    ) {
-                        Column(
-                            modifier = Modifier.padding(16.dp),
-                            horizontalAlignment = Alignment.CenterHorizontally
-                        ) {
-                            Text("🏃 Органелла-раннер", fontSize = 18.sp, fontWeight = FontWeight.Bold)
-                            Spacer(Modifier.height(8.dp))
-                            Text(
-                                "Ты — митохондрия! Веди пальцем влево-вправо.\n\n" +
-                                "🔴 Лизосомы — летят прямо\n" +
-                                "🟣 Вирусы — зигзагом (с уровня 2)\n" +
-                                "🟡 Антитела — самонаводятся (с уровня 3)\n" +
-                                "🟤 Макрофаги — большие и медленные (с уровня 4)\n\n" +
-                                "⚡ АТФ — очки с комбо-множителем\n" +
-                                "🟢 Митохондрия — неуязвимость 5 сек\n" +
-                                "🔵 Рибосома — щит на 1 удар\n" +
-                                "🧲 Магнит — притягивает АТФ 10 сек",
-                                fontSize = 13.sp,
-                                textAlign = TextAlign.Center
+                        val scroll = (frameCount * 1.2f) % (h / 5f)
+                        for (i in 0..6) {
+                            val ly = i * (h / 5f) + scroll - h / 5f
+                            drawLine(
+                                color = Color.White.copy(alpha = 0.10f),
+                                start = Offset(0f, ly),
+                                end = Offset(w, ly + sin(ly * 0.02f) * 8f),
+                                strokeWidth = 2f
                             )
-                            Spacer(Modifier.height(12.dp))
-                            Text("Нажми ▶ для старта", fontWeight = FontWeight.SemiBold)
                         }
+
+                        for (i in 0..10) {
+                            val bx = ((i * 137.5f + frameCount * (0.3f + i % 3 * 0.15f)) % w)
+                            val by = (h - (i * 91f + frameCount * (0.6f + i % 4 * 0.2f)) % h)
+                            drawCircle(
+                                color = Color.White.copy(alpha = 0.07f),
+                                radius = 6f + i % 4 * 4f,
+                                center = Offset(bx, by)
+                            )
+                        }
+
+                        objects.forEach { o ->
+                            val cx = o.x * w; val cy = o.y * h
+                            when (o.type) {
+                                ObjType.ATP -> drawAtp(cx, cy, 16f, o.angle)
+                                ObjType.MITO -> drawMito(cx, cy, 22f, o.angle)
+                                ObjType.NUCLEUS -> drawNucleus(cx, cy, 26f)
+                                ObjType.RIBO -> drawRibosome(cx, cy, 8f)
+                                ObjType.HARMFUL -> drawHarmful(cx, cy, 18f, o.angle)
+                                ObjType.SHIELD -> drawShield(cx, cy, 18f)
+                                ObjType.MAGNET -> drawMagnet(cx, cy, 16f)
+                            }
+                        }
+
+                        particles.forEach { p ->
+                            drawCircle(
+                                color = p.color.copy(alpha = p.life.toFloat() / p.maxLife),
+                                radius = p.size * (p.life.toFloat() / p.maxLife),
+                                center = Offset(p.x * w, p.y * h)
+                            )
+                        }
+
+                        drawPlayerCell(w * playerX, h * 0.86f, minOf(w, h) * 0.06f, shieldHits, magnetFrames, frameTime)
+
+                        
+                    }
+                }
+
+                if (!isRunning && !gameOver) {
+                    OverlayBox("⏸ Пауза", "Веди клетку пальцем")
+                }
+                if (gameOver) {
+                    OverlayBox(
+                        "💥 Клетка повреждена!",
+                        "Счёт: $score · АТФ: $atpCollected · Комбо: x$maxCombo"
+                    ) {
+                        Button(onClick = { restart() }) { Text("🔄 Ещё раз") }
+                        Spacer(Modifier.width(10.dp))
+                        OutlinedButton(onClick = { navController.popBackStack() }) { Text("В меню") }
                     }
                 }
             }
 
-            Spacer(Modifier.height(4.dp))
-
-            // Название биома
             Text(
-                text = "📍 ${currentBiome.title} · Сложность: $difficulty",
-                style = MaterialTheme.typography.bodySmall,
+                "📍 $bName · Сложность: ${"%.1f".format(difficulty)}",
+                Modifier.fillMaxWidth().padding(8.dp),
+                textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+                fontSize = 12.sp,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
         }
+    }
+}
 
-        // Диалог game over
-        if (gameOver) {
-            AlertDialog(
-                onDismissRequest = { },
-                title = { Text("💀 Game Over!", fontWeight = FontWeight.Bold, fontSize = 20.sp) },
-                text = {
-                    Column {
-                        Text("🏆 Очки: $score")
-                        Text("⚡ АТФ собрано: $atpCollected")
-                        Text("🔥 Макс. комбо: x${1 + maxCombo / 5}")
-                        Text("📊 Уровень сложности: $difficulty")
-                        Text("📍 Биом: ${Biome.values()[biomeIndex % Biome.values().size].name}")
-                        Spacer(Modifier.height(8.dp))
-                        val exp = score / 10 + atpCollected * 2 + maxCombo * 5
-                        Text(
-                            "Награда: +$exp XP, +${atpCollected / 5 + 1} 🍖, +10 ATP",
-                            color = MaterialTheme.colorScheme.primary,
-                            fontWeight = FontWeight.Bold
-                        )
-                    }
-                },
-                confirmButton = {
-                    Button(onClick = { reset() }) { Text("Ещё раз") }
-                },
-                dismissButton = {
-                    TextButton(onClick = { navController.popBackStack() }) { Text("Выйти") }
-                }
-            )
+// ==================== ГЕНЕРАЦИЯ ОБЪЕКТОВ ====================
+
+private fun makeObj(diff: Float): FallingObj {
+    val r = Random.nextFloat()
+    val type = when {
+        r < 0.38 -> ObjType.ATP
+        r < 0.58 -> ObjType.HARMFUL
+        r < 0.72 -> ObjType.MITO
+        r < 0.86 -> ObjType.RIBO
+        r < 0.90 -> ObjType.NUCLEUS
+        r < 0.95 -> ObjType.SHIELD
+        else -> ObjType.MAGNET
+    }
+    return FallingObj(
+        type = type,
+        x = 0.1f + Random.nextFloat() * 0.8f,
+        y = -0.08f,
+        speed = (0.0045f + Random.nextFloat() * 0.003f) * diff
+    )
+}
+
+private fun colorFor(t: ObjType): Color = when (t) {
+    ObjType.ATP -> Color(0xFFFFD54F)
+    ObjType.MITO -> Color(0xFFCE93D8)
+    ObjType.NUCLEUS -> Color(0xFF64B5F6)
+    ObjType.RIBO -> Color(0xFFA1887F)
+    ObjType.HARMFUL -> Color(0xFFEF5350)
+    ObjType.SHIELD -> Color(0xFF4FC3F7)
+    ObjType.MAGNET -> Color(0xFF66BB6A)
+}
+
+private fun burst(list: MutableList<Particle>, x: Float, y: Float, c: Color) {
+    for (i in 0 until 10) {
+        val a = Random.nextFloat() * 2f * PI.toFloat()
+        val sp = 0.004f + Random.nextFloat() * 0.01f
+        list += Particle(x, y, cos(a) * sp, sin(a) * sp - 0.004f,
+            30 + Random.nextInt(20), 50, c, 4f + Random.nextFloat() * 5f)
+    }
+}
+
+// ==================== РИСОВАНИЕ ОБЪЕКТОВ ====================
+
+private fun DrawScope.drawGlow(cx: Float, cy: Float, r: Float, c: Color) {
+    drawCircle(c.copy(alpha = 0.18f), r * 2.1f, Offset(cx, cy))
+    drawCircle(c.copy(alpha = 0.30f), r * 1.5f, Offset(cx, cy))
+}
+
+private fun DrawScope.drawAtp(cx: Float, cy: Float, r: Float, angle: Float) {
+    drawGlow(cx, cy, r, Color(0xFFFFD54F))
+    rotate(angle, Offset(cx, cy)) {
+        drawCircle(
+            brush = Brush.radialGradient(
+                listOf(Color(0xFFFFF176), Color(0xFFFFB300)),
+                center = Offset(cx - r * 0.3f, cy - r * 0.3f),
+                radius = r * 1.6f
+            ),
+            radius = r, center = Offset(cx, cy)
+        )
+        drawCircle(Color(0xFFFF8F00), r, Offset(cx, cy), style = Stroke(2.5f))
+        drawCircle(Color.White.copy(alpha = 0.85f), r * 0.22f, Offset(cx - r * 0.35f, cy - r * 0.35f))
+        drawCircle(Color(0xFFE65100), r * 0.35f, Offset(cx, cy), style = Stroke(2f))
+    }
+}
+
+private fun DrawScope.drawMito(cx: Float, cy: Float, r: Float, angle: Float) {
+    drawGlow(cx, cy, r, Color(0xFFBA68C8))
+    rotate(angle * 0.5f, Offset(cx, cy)) {
+        drawRoundRect(
+            brush = Brush.linearGradient(listOf(Color(0xFFAB47BC), Color(0xFF6A1B9A))),
+            topLeft = Offset(cx - r, cy - r * 0.55f),
+            size = Size(r * 2f, r * 1.1f),
+            cornerRadius = CornerRadius(r * 0.55f, r * 0.55f)
+        )
+        val path = Path()
+        path.moveTo(cx - r * 0.7f, cy)
+        for (i in 1..5) {
+            path.lineTo(cx - r * 0.7f + i * r * 0.28f, if (i % 2 == 0) cy - r * 0.3f else cy + r * 0.3f)
+        }
+        drawPath(path, Color(0xFFE1BEE7), style = Stroke(2f, cap = StrokeCap.Round))
+        drawRoundRect(
+            color = Color(0xFF4A148C),
+            topLeft = Offset(cx - r, cy - r * 0.55f),
+            size = Size(r * 2f, r * 1.1f),
+            cornerRadius = CornerRadius(r * 0.55f, r * 0.55f),
+            style = Stroke(2f)
+        )
+    }
+}
+
+private fun DrawScope.drawNucleus(cx: Float, cy: Float, r: Float) {
+    drawGlow(cx, cy, r, Color(0xFF64B5F6))
+    drawCircle(
+        brush = Brush.radialGradient(listOf(Color(0xFF90CAF9), Color(0xFF1565C0)), Offset(cx, cy), r * 1.4f),
+        radius = r, center = Offset(cx, cy)
+    )
+    drawCircle(Color(0xFF0D47A1), r * 0.4f, Offset(cx + r * 0.15f, cy - r * 0.1f))
+    for (i in 0 until 6) {
+        val a = i * PI.toFloat() / 3f
+        drawCircle(Color(0xFFBBDEFB), r * 0.09f,
+            Offset(cx + cos(a) * r * 0.75f, cy + sin(a) * r * 0.75f))
+    }
+    drawCircle(Color(0xFF0D47A1), r, Offset(cx, cy), style = Stroke(2.5f))
+}
+
+private fun DrawScope.drawRibosome(cx: Float, cy: Float, r: Float) {
+    drawCircle(Color(0xFF8D6E63), r, Offset(cx, cy))
+    drawCircle(Color(0xFFD7CCC8), r * 0.45f, Offset(cx - r * 0.25f, cy - r * 0.25f))
+}
+
+private fun DrawScope.drawHarmful(cx: Float, cy: Float, r: Float, angle: Float) {
+    drawGlow(cx, cy, r, Color(0xFFEF5350))
+    val spikes = 9
+    val path = Path()
+    for (i in 0..spikes * 2) {
+        val a = PI.toFloat() * i / spikes + angle * PI.toFloat() / 180f
+        val rr = if (i % 2 == 0) r else r * 0.62f
+        val px = cx + cos(a) * rr; val py = cy + sin(a) * rr
+        if (i == 0) path.moveTo(px, py) else path.lineTo(px, py)
+    }
+    path.close()
+    drawPath(path, Brush.radialGradient(listOf(Color(0xFFE57373), Color(0xB30000)), Offset(cx, cy), r * 1.3f))
+    drawCircle(Color.White, r * 0.18f, Offset(cx - r * 0.3f, cy - r * 0.1f))
+    drawCircle(Color.White, r * 0.18f, Offset(cx + r * 0.3f, cy - r * 0.1f))
+    drawCircle(Color(0xFF4A0000), r * 0.08f, Offset(cx - r * 0.28f, cy - r * 0.08f))
+    drawCircle(Color(0xFF4A0000), r * 0.08f, Offset(cx + r * 0.32f, cy - r * 0.08f))
+    val mouth = Path().apply {
+        moveTo(cx - r * 0.35f, cy + r * 0.35f)
+        quadraticTo(cx, cy + r * 0.1f, cx + r * 0.35f, cy + r * 0.35f)
+    }
+    drawPath(mouth, Color(0xFF4A0000), style = Stroke(2f, cap = StrokeCap.Round))
+}
+
+private fun DrawScope.drawShield(cx: Float, cy: Float, r: Float) {
+    drawGlow(cx, cy, r, Color(0xFF4FC3F7))
+    val hex = Path()
+    for (i in 0 until 6) {
+        val a = PI.toFloat() / 3f * i - PI.toFloat() / 6f
+        val px = cx + cos(a) * r; val py = cy + sin(a) * r
+        if (i == 0) hex.moveTo(px, py) else hex.lineTo(px, py)
+    }
+    hex.close()
+    drawPath(hex, Color(0xFF0288D1))
+    drawPath(hex, Color(0xFFB3E5FC), style = Stroke(2.5f))
+    drawCircle(Color(0xFFE1F5FE), r * 0.28f, Offset(cx, cy))
+}
+
+private fun DrawScope.drawMagnet(cx: Float, cy: Float, r: Float) {
+    drawGlow(cx, cy, r, Color(0xFF66BB6A))
+    drawArc(
+        color = Color(0xFF43A047),
+        startAngle = 180f, sweepAngle = 180f,
+        useCenter = false,
+        topLeft = Offset(cx - r, cy - r * 0.5f),
+        size = Size(r * 2f, r * 1.6f),
+        style = Stroke(r * 0.55f, cap = StrokeCap.Round)
+    )
+    drawRect(Color(0xFFE53935), Offset(cx - r, cy + r * 0.15f), Size(r * 0.5f, r * 0.75f))
+    drawRect(Color(0xFFE53935), Offset(cx + r * 0.5f, cy + r * 0.15f), Size(r * 0.5f, r * 0.75f))
+}
+
+// ==================== ИГРОК ====================
+
+private fun DrawScope.drawPlayerCell(cx: Float, cy: Float, r: Float, shieldHits: Int, magnetFrames: Int, frameTime: Float) {
+    if (shieldHits > 0) {
+        drawCircle(Color(0xFF4FC3F7).copy(alpha = 0.25f), r * 1.9f, Offset(cx, cy))
+        drawCircle(Color(0xFF4FC3F7).copy(alpha = 0.6f), r * 1.5f, Offset(cx, cy), style = Stroke(3f))
+    }
+    if (magnetFrames > 0) {
+        drawCircle(Color(0xFF66BB6A).copy(alpha = 0.35f), r * 1.7f, Offset(cx, cy), style = Stroke(2.5f))
+    }
+    drawCircle(
+        brush = Brush.radialGradient(listOf(Color(0xFFF8BBD0), Color(0xFFEC407A)), Offset(cx, cy), r * 1.5f),
+        radius = r, center = Offset(cx, cy)
+    )
+    drawCircle(Color(0xFFAD1457), r, Offset(cx, cy), style = Stroke(3f))
+    drawCircle(Color(0xFF6A1B9A).copy(alpha = 0.7f), r * 0.42f, Offset(cx, cy - r * 0.1f))
+    for (i in 0 until 8) {
+        val a = PI.toFloat() * 2f / 8f * i + sin(frameTime) * 0.2f
+        val x1 = cx + cos(a) * r; val y1 = cy + sin(a) * r
+        val x2 = cx + cos(a) * (r + 7f + sin(frameTime * 3f + i) * 3f)
+        val y2 = cy + sin(a) * (r + 7f + sin(frameTime * 3f + i) * 3f)
+        drawLine(Color(0xFFF48FB1), Offset(x1, y1), Offset(x2, y2), 2.5f, StrokeCap.Round)
+    }
+    drawCircle(Color.White, r * 0.2f, Offset(cx - r * 0.32f, cy - r * 0.15f))
+    drawCircle(Color.White, r * 0.2f, Offset(cx + r * 0.32f, cy - r * 0.15f))
+    drawCircle(Color(0xFF212121), r * 0.09f, Offset(cx - r * 0.28f, cy - r * 0.12f))
+    drawCircle(Color(0xFF212121), r * 0.09f, Offset(cx + r * 0.36f, cy - r * 0.12f))
+    val smile = Path().apply {
+        moveTo(cx - r * 0.25f, cy + r * 0.3f)
+        quadraticTo(cx, cy + r * 0.55f, cx + r * 0.25f, cy + r * 0.3f)
+    }
+    drawPath(smile, Color(0xFF880E4F), style = Stroke(2f, cap = StrokeCap.Round))
+}
+
+// ==================== UI-МЕЛОЧИ ====================
+
+@Composable
+private fun HudChip(icon: String, value: String, color: Color) {
+    Surface(
+        shape = RoundedCornerShape(10.dp),
+        color = color.copy(alpha = 0.15f)
+    ) {
+        Row(Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
+            verticalAlignment = Alignment.CenterVertically) {
+            Text(icon, fontSize = 14.sp)
+            Spacer(Modifier.width(4.dp))
+            Text(value, fontWeight = FontWeight.Bold, color = color, fontSize = 14.sp)
         }
     }
 }
 
-// ============================== ОТРИСОВКА ==============================
-
-private fun DrawScope.drawPlayer(x: Float, y: Float, invuln: Boolean, shield: Boolean) {
-    val px = x * size.width
-    val py = y * size.height
-
-    // Аура неуязвимости
-    if (invuln) {
-        drawCircle(
-            color = Color(0xFF4CAF50).copy(alpha = 0.25f),
-            radius = 55f,
-            center = Offset(px, py)
-        )
-        drawCircle(
-            color = Color(0xFF4CAF50),
-            radius = 55f,
-            center = Offset(px, py),
-            style = Stroke(width = 3f)
-        )
+@Composable
+private fun OverlayBox(
+    title: String,
+    subtitle: String,
+    buttons: (@Composable () -> Unit)? = null
+) {
+    Box(
+        Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.55f)),
+        contentAlignment = Alignment.Center
+    ) {
+        Card(
+            shape = RoundedCornerShape(20.dp),
+            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
+        ) {
+            Column(
+                Modifier.padding(28.dp),
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                Text(title, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+                Spacer(Modifier.height(6.dp))
+                Text(subtitle, style = MaterialTheme.typography.bodyMedium)
+                if (buttons != null) {
+                    Spacer(Modifier.height(18.dp))
+                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { buttons() }
+                }
+            }
+        }
     }
-
-    // Щит рибосомы
-    if (shield) {
-        drawCircle(
-            color = Color(0xFF2196F3).copy(alpha = 0.2f),
-            radius = 48f,
-            center = Offset(px, py)
-        )
-        drawCircle(
-            color = Color(0xFF2196F3),
-            radius = 48f,
-            center = Offset(px, py),
-            style = Stroke(width = 2f)
-        )
-    }
-
-    // Тело митохондрии
-    drawOval(
-        color = Color(0xFF7B1FA2),
-        topLeft = Offset(px - 40f, py - 25f),
-        size = Size(80f, 50f)
-    )
-    drawOval(
-        color = Color(0xFF9C27B0),
-        topLeft = Offset(px - 35f, py - 20f),
-        size = Size(70f, 40f)
-    )
-
-    // Кристы
-    for (i in -1..1) {
-        drawLine(
-            color = Color(0xFF4A148C),
-            start = Offset(px + i * 20f, py - 15f),
-            end = Offset(px + i * 20f, py + 15f),
-            strokeWidth = 4f
-        )
-    }
-}
-
-private fun DrawScope.drawLysosome(x: Float, y: Float) {
-    val px = x * size.width
-    val py = y * size.height
-    drawCircle(Color(0xFFD32F2F), 25f, Offset(px, py))
-    drawCircle(Color(0xFFB71C1C), 15f, Offset(px, py))
-    drawCircle(Color(0xFFFFCDD2), 6f, Offset(px - 8f, py - 8f))
-}
-
-private fun DrawScope.drawVirus(x: Float, y: Float) {
-    val px = x * size.width
-    val py = y * size.height
-    drawCircle(Color(0xFF7B1FA2), 22f, Offset(px, py))
-    // Шипы
-    for (i in 0 until 8) {
-        val angle = i * 45 * Math.PI / 180
-        val sx = px + cos(angle).toFloat() * 22f
-        val sy = py + sin(angle).toFloat() * 22f
-        drawLine(
-            color = Color(0xFF9C27B0),
-            start = Offset(px, py),
-            end = Offset(sx, sy),
-            strokeWidth = 3f
-        )
-        drawCircle(Color(0xFFCE93D8), 4f, Offset(sx, sy))
-    }
-}
-
-private fun DrawScope.drawAntibody(x: Float, y: Float) {
-    val px = x * size.width
-    val py = y * size.height
-    // Y-образная форма
-    drawLine(Color(0xFFF57F17), Offset(px, py + 15f), Offset(px, py), strokeWidth = 6f)
-    drawLine(Color(0xFFF57F17), Offset(px, py), Offset(px - 12f, py - 15f), strokeWidth = 6f)
-    drawLine(Color(0xFFF57F17), Offset(px, py), Offset(px + 12f, py - 15f), strokeWidth = 6f)
-    drawCircle(Color(0xFFFFEB3B), 8f, Offset(px - 12f, py - 15f))
-    drawCircle(Color(0xFFFFEB3B), 8f, Offset(px + 12f, py - 15f))
-}
-
-private fun DrawScope.drawMacrophage(x: Float, y: Float) {
-    val px = x * size.width
-    val py = y * size.height
-    drawCircle(Color(0xFF795548), 35f, Offset(px, py))
-    drawCircle(Color(0xFF5D4037), 25f, Offset(px, py))
-    // Псевдоподии
-    for (i in 0 until 5) {
-        val angle = i * 72 * Math.PI / 180
-        val sx = px + cos(angle).toFloat() * 35f
-        val sy = py + sin(angle).toFloat() * 35f
-        drawCircle(Color(0xFF8D6E63), 8f, Offset(sx, sy))
-    }
-}
-
-private fun DrawScope.drawATPBonus(x: Float, y: Float) {
-    val px = x * size.width
-    val py = y * size.height
-    drawCircle(Color(0xFFFFC107), 18f, Offset(px, py))
-    drawCircle(Color(0xFFFFF176), 10f, Offset(px, py))
-    drawCircle(Color(0xFFFFF9C4), 4f, Offset(px, py))
-}
-
-private fun DrawScope.drawMitochondriaBonus(x: Float, y: Float) {
-    val px = x * size.width
-    val py = y * size.height
-    drawOval(Color(0xFF4CAF50), Offset(px - 20f, py - 12f), Size(40f, 24f))
-    drawOval(Color(0xFF66BB6A), Offset(px - 16f, py - 8f), Size(32f, 16f))
-    drawLine(Color(0xFF2E7D32), Offset(px - 8f, py - 6f), Offset(px - 8f, py + 6f), strokeWidth = 2f)
-    drawLine(Color(0xFF2E7D32), Offset(px + 8f, py - 6f), Offset(px + 8f, py + 6f), strokeWidth = 2f)
-}
-
-private fun DrawScope.drawRibosomeBonus(x: Float, y: Float) {
-    val px = x * size.width
-    val py = y * size.height
-    drawCircle(Color(0xFF2196F3), 16f, Offset(px, py))
-    drawCircle(Color(0xFF64B5F6), 10f, Offset(px, py))
-    drawCircle(Color(0xFFBBDEFB), 5f, Offset(px, py))
-}
-
-private fun DrawScope.drawMagnetBonus(x: Float, y: Float) {
-    val px = x * size.width
-    val py = y * size.height
-    drawCircle(Color(0xFF9C27B0), 16f, Offset(px, py))
-    // Подкова магнита
-    drawArc(
-        color = Color(0xFFE1BEE7),
-        startAngle = 0f,
-        sweepAngle = 180f,
-        useCenter = false,
-        topLeft = Offset(px - 10f, py - 10f),
-        size = Size(20f, 20f),
-        style = Stroke(width = 4f)
-    )
 }
